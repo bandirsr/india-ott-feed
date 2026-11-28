@@ -1,7 +1,9 @@
 # User reports - 2026-11-28
 
-108 reports, newest first.
+110 reports, newest first.
 
+- **Chhota Bheem and Hanuman** - Also in another language (2026-11-28; Hindi, android) [audio: hi]
+- **Hanuman Ansh** - Also in another language (2026-11-28; android) [audio: te]
 - **Thella Kaagitham** - Also in another language (2026-11-28; Telugu, android) [audio: te]
 - **Hanuman Ansh** - Also in another language (2026-11-27; android) [audio: te]
 - **Kla Kla Klee Klee Nazriya Thirinjunookki** - Also in another language (2026-11-27; android) - a [audio: kn]
