@@ -1,7 +1,9 @@
-# User reports - 2026-11-28
+# User reports - 2026-11-29
 
-110 reports, newest first.
+112 reports, newest first.
 
+- **Enemy Of The Smuggler** - Also in another language (2026-11-29; Tamil, android) [audio: ta]
+- **Scene** - Also in another language (2026-11-29; android) [audio: te]
 - **Chhota Bheem and Hanuman** - Also in another language (2026-11-28; Hindi, android) [audio: hi]
 - **Hanuman Ansh** - Also in another language (2026-11-28; android) [audio: te]
 - **Thella Kaagitham** - Also in another language (2026-11-28; Telugu, android) [audio: te]
