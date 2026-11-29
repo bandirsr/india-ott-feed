@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-11-28. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-11-29. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -47,6 +47,7 @@ Checked 2026-11-28. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Bengali Movies- Heart Entertainment @heartentertainmentkolkata | bn | 98 | 8.1M | 559K | IN | Superhit Bengali Blockbuster  Movie HD  l  Ashroy ; Superhit Bengali Blockbuster  Movie HD  l  Bhagya ; Superhit Bengali Dubbing Movie l  Ichchhadhari Naa | UCrNlibMKawzoZq35KOBevIQ |
 | Marathi Chitrapat (मराठी चित्रपट) @marathichitrapat | mr | 96 | 2.0M | 657K | IN | Bol Baby Bol New Comedy Marathi Movie 🤣; धाव मन्या धाव; जिजाऊंनी तलवार हाती घेऊन मुघलांवर धाडसी हल्ला केला | UCVbCd1MIXr23-44SJwg_z0g |
 | Bengali Movies - Entertainment Media @entertainmentmediabengalimovie | bn | 95 | 8.9M | 452K | IN | Superhit Blockbuster Action Romantic Bengali Movie; Superhit Bengali Full Movie; Lady Singham | UCrsAXt8tH2s5eg4nRd-UZng |
+| Raival Movies @raival_movies | bn | 95 | 23.2M | 568K | AE | Ronotabdob; কোটিপতি আম্মাজান; হঠাৎ তুফান,HOTATH TUFAN | UClOJLuJl2h6H1Hws4TjfpzQ |
 | NH Golden Plaza  @nhgoldenplaza | mr | 94 | 9.3M | 582K | IN | लक्ष्मीकांत बेर्डे, वर्षा उसगावकर यांचा सुपरहिट रो; अशोक सराफ, लक्ष्मीकांत बेर्डे, अश्विनी भावे यांचा ; अशोक सराफ, रीमा लागू, रेखा राव यांचा गाजलेला क्लास | UCMVH_msH5Ltc1bXck446LPA |
 | Punjabi Movie Tadka @punjabimovietadka6510 | pa | 94 | 11.3M | 132K | IN | Ishqan De Lekhe (Full Movie) Gurnam Bhullar; Lekh Full Punjabi Movie; Carry on Jatta 4 Full Punjabi Movie 2026 | UCT5KD-xmCykR-lqHtQTX2UQ |
 | Eagle Marathi Movies @eaglemarathimovies | mr | 93 | 1.9M | 245K | IN | पांच नार एक बेजार (मराठी); तमाशा हाच खेल उड़्या पुन्हा (मराठी) फुल मूवी; Maajhi Aayi Naaglaxmi | UC3LAZqpCUA6zfRPzqvhBMcw |
@@ -87,6 +88,7 @@ Checked 2026-11-28. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Kathiyawadi Moj @kathiyawadi_moj | gu | 55 | 3.5M | 17K |  | Dikri No Mandwo - Gujarati Movie; Mena Gurjari Full Gujarati Movie; Garvo Garasiyo (1979) ગરવો ગરાસિયો Upendra Trivedi | UC54VzZKOrhpAvCN_W2fL4Lw |
 | Bengali Movies- Angel Digital @bengalimoviesangeldigital | bn | 54 | 10.6M | 8.3M | IN | Bhoy Peona - Bengali Full Movie; Sunday Double Dhamaka; Annaya Attayachar - Bengali Full Movie | UCiCnPY--pbn5S8JkJdV2PbQ |
 | Web Flix @webflixshows | mr | 54 | 1.8M | 143K | IN | The Hunter 2026 Latest Hindi Dubbed Movie In Hindi; Safarchand; Dharavi Bank | UCRB2DEi2T3M-oLQGnT2l98Q |
+| ScreenSaga @screensaga00 | mr | 53 | 443K | 533 |  | পরিবার Bangla Paribar Bengali Movie; আমার মায়ের শপথ; Ram Ram Gangaram (1977)Marathi Movie | UCOIBP8pWnSq_T4a_1sUeybg |
 | Sankhnath Entertainment @sankhnathentertainment-yf8sh | pa | 52 | 34.6M | 107K | IN | New Punjabi Movie 2021; PANGE; New Punjabi Movie 2021 | UCzO64opxtObtdbTZLVCcMHw |
 | Anupam Movies @anupammovies | bn | 50 | 65.7M | 6.8M | BD | Deadbody; Sukher Ghore Dukher Agun; Jodi Bou Sajogo | UCBkBeEMx8lGmqhTpZgx_a2w |
 | Latest One 2026 @latestone2026 | pa | 50 | 3.3M | 29K | IN | Oye Bhole Oye 2 (Full Movie) Jagjeet Sandhu; ISHQNAMA (Full Movie) Jai Randhhawa; CHAALI DIN Full Movie Gurpreet Ghuggi | UCwVT7NKkTd4ii_gxl79k62w |
@@ -277,6 +279,7 @@ Checked 2026-11-28. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Ammyvirk_Diaries @ammyvirk.fangirl | pa | 3 | 2.1M | 3K |  | Saukan Saukane Full Movie; Sher Bagga: Ammy Virk & Sonam Bajwa; Qismat (Full Movie) | UCp9Ycg4r1mYyWGHhpcP3xgQ |
 | Cinefinity @cinefinity5561 | gu | 3 | 26K | 32 |  | Char Fera Nu Chakdol 2023; Family Circus 2023; Dhabkaaro 2026 | UCLqw01YEbsO0lwTTj8ltppA |
 | Dr. Sanjib Malik @sanjibmalik | bn | 3 | 510K | 66K | IN | Open Tee Bioscope (2015)  ''ওপেন টি বায়োস্কোপ'' Be; Ek Doctor Ki Maut (1990) by Tapan Sinha [ Full Mov; Sister Nivedita (ভগিনী নিবেদিতা) - an Inspiration | UCubhc2TDvcI3FfJ5fXJ8AyQ |
+| SHF TV BD @shf_tv_bd | bn | 3 | 3.6M | 26K | BD | Ki Kore Toke Bolbo Full Movie HD; সঙ্গী (2003); FREE FIRE LIVE STREAM | UCUOnp_g5UqalasfAFnmHcgw |
 | Bangla films @banglafilms-s8r | bn | 2 | 427K | 880 |  | Mon Je Kore Uru Uru (2010) Bengali full move Kolka; Prem amar bangla full move (2009) romantic move so | UCP-CpGwYAZiNyieYEYwf1yQ |
 | Habijabi Talkies @habijabitalkies | bn | 2 | 2.9M | 10K |  | Suryatapa (1965) - Bengali Cinema । Story, Context; Mayamriga (মায়ামৃগ) | UCaEXLZuvHdkKoLB8hderftQ |
 | EpicFlicks🎬 @illuminatii22 | mr | 2 | 55K | 46 |  | Ti Sadhya Kay Karte Marathi Full Movie; Chi Va Chi Sau Ka | UCP7Q7PtQUWIVlpjHayKWOrA |
@@ -313,6 +316,7 @@ Checked 2026-11-28. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | sidhu moosewala @kidscartoontv00857 | pa | 2 | 1.3M | 2K | IN | OYE BHOLE OYE 2 ( FULL MOVIE ) JAGJEET SANDHU; sidhu moosewala subscribers count #sidhumoosewala | UCyCF0i79ML8eBKFXTdxRf6A |
 | Stellar Studios @stellarstudios01 | pa | 2 | 62K | 15K | IN | HOSTELLERS; Boo Main Dargi (Full Movie) | UCNvJLy9Abz-skj5L0Y7aAfA |
 | Music Waves @musicwavesproductions | pa | 2 | 21.9M | 1.3M | CA | Mitti Wajaan Maardi I Full Punjabi Movie; Jag Jeondeyan De Mele | UCDxaC1zOQyWkXCIPlD8XoOw |
+| Filmy Dabba @filmydabbaa | pa | 2 | 5.4M | 12K | IN | Latest Comedy Movie 2026; Latest Punjabi Movie 2026 | UCv7-0KuaKslSmw_Yu8nWFEQ |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |

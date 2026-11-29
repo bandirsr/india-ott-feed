@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-11-28",
+ "_ran": "2026-11-29",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -5985,5 +5985,68 @@
    "Varshangalkku Shesham"
   ],
   "found": "2026-11-28"
+ },
+ "UClOJLuJl2h6H1Hws4TjfpzQ": {
+  "id": "UClOJLuJl2h6H1Hws4TjfpzQ",
+  "name": "Raival Movies",
+  "handle": "@raival_movies",
+  "subs": 568000,
+  "country": "AE",
+  "langs": "bn",
+  "movies": 95,
+  "views": 23173464,
+  "sample": [
+   "Ronotabdob",
+   "কোটিপতি আম্মাজান",
+   "হঠাৎ তুফান,HOTATH TUFAN"
+  ],
+  "found": "2026-11-29"
+ },
+ "UCUOnp_g5UqalasfAFnmHcgw": {
+  "id": "UCUOnp_g5UqalasfAFnmHcgw",
+  "name": "SHF TV BD",
+  "handle": "@shf_tv_bd",
+  "subs": 25800,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 3,
+  "views": 3552842,
+  "sample": [
+   "Ki Kore Toke Bolbo Full Movie HD",
+   "সঙ্গী (2003)",
+   "FREE FIRE LIVE STREAM"
+  ],
+  "found": "2026-11-29"
+ },
+ "UCOIBP8pWnSq_T4a_1sUeybg": {
+  "id": "UCOIBP8pWnSq_T4a_1sUeybg",
+  "name": "ScreenSaga",
+  "handle": "@screensaga00",
+  "subs": 533,
+  "country": "",
+  "langs": "mr",
+  "movies": 53,
+  "views": 443392,
+  "sample": [
+   "পরিবার Bangla Paribar Bengali Movie",
+   "আমার মায়ের শপথ",
+   "Ram Ram Gangaram (1977)Marathi Movie"
+  ],
+  "found": "2026-11-29"
+ },
+ "UCv7-0KuaKslSmw_Yu8nWFEQ": {
+  "id": "UCv7-0KuaKslSmw_Yu8nWFEQ",
+  "name": "Filmy Dabba",
+  "handle": "@filmydabbaa",
+  "subs": 11900,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 2,
+  "views": 5422113,
+  "sample": [
+   "Latest Comedy Movie 2026",
+   "Latest Punjabi Movie 2026"
+  ],
+  "found": "2026-11-29"
  }
 }
