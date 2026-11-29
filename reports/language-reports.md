@@ -3,7 +3,7 @@
 56 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Hanuman Ansh (movie:1709391) +te from 2 reports
+- none
 
 ## Waiting for more reports
 - Chhota Bheem and Hanuman (movie:256863) +hi: 1/2
