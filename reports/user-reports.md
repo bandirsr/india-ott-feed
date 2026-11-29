@@ -1,7 +1,13 @@
 # User reports - 2026-11-29
 
-112 reports, newest first.
+118 reports, newest first.
 
+- **Aadarsha Kutumbam House No: 47 - AK47** - Also in another language (2026-11-29; android) [audio: te]
+- **Aadarsha Kutumbam House No: 47 - AK47** - Also in another language (2026-11-29; android) - 👋 [audio: te]
+- **Aadarsha Kutumbam House No: 47 - AK47** - Also in another language (2026-11-29; Telugu, android) [audio: te]
+- **Hanuman Ansh** - Also in another language (2026-11-29; android) [audio: kn]
+- **Mahesh Babu all movie** - Missing title (2026-11-29; Hindi, android)
+- **Aadarsha Kutumbam House No: 47 - AK47** - Also in another language (2026-11-29; Telugu, android) [audio: te]
 - **Enemy Of The Smuggler** - Also in another language (2026-11-29; Tamil, android) [audio: ta]
 - **Scene** - Also in another language (2026-11-29; android) [audio: te]
 - **Chhota Bheem and Hanuman** - Also in another language (2026-11-28; Hindi, android) [audio: hi]
