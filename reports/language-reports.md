@@ -1,11 +1,12 @@
 # Language reports - 2026-11-29
 
-58 "also in another language" reports; 2 agreeing reports add a language.
+63 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- none
+- Aadarsha Kutumbam House No: 47 - AK47 (movie:1496785) +te from 4 reports
 
 ## Waiting for more reports
+- Hanuman Ansh (movie:1709391) +kn: 1/2
 - Enemy Of The Smuggler (movie:1800255) +ta: 1/2
 - Scene (movie:1402181) +te: 1/2
 - Chhota Bheem and Hanuman (movie:256863) +hi: 1/2
