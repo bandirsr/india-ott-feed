@@ -1,7 +1,10 @@
-# User reports - 2026-11-29
+# User reports - 2026-11-30
 
-118 reports, newest first.
+121 reports, newest first.
 
+- **Scene** - Also in another language (2026-11-30; android) [audio: te]
+- **Enemy Of The Smuggler** - Also in another language (2026-11-30; Tamil, android) [audio: te]
+- **Premistunnaa** - Also in another language (2026-11-30; Telugu, android) [audio: te]
 - **Aadarsha Kutumbam House No: 47 - AK47** - Also in another language (2026-11-29; android) [audio: te]
 - **Aadarsha Kutumbam House No: 47 - AK47** - Also in another language (2026-11-29; android) - 👋 [audio: te]
 - **Aadarsha Kutumbam House No: 47 - AK47** - Also in another language (2026-11-29; Telugu, android) [audio: te]
