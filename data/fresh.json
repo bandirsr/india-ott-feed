@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:46:26.861Z",
+  "generatedAt": "2026-11-30T12:13:05.404Z",
   "note": "Provisional. Reported by news sources; Wikipedia corrects these later.",
   "releases": [
     {
@@ -22,7 +22,7 @@
         "2026-12-18"
       ],
       "firstSeenAt": "Fri, 27 Nov 2026 03:54:00 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -47,7 +47,7 @@
         "2026-12-17"
       ],
       "firstSeenAt": "Tue, 17 Nov 2026 14:18:35 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -74,7 +74,7 @@
         "2026-12-17"
       ],
       "firstSeenAt": "Wed, 18 Nov 2026 03:22:02 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -99,7 +99,32 @@
         "2026-12-17"
       ],
       "firstSeenAt": "Mon, 23 Nov 2026 11:25:38 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
+      "conflictingDates": [],
+      "sourceCount": 1,
+      "confidence": "single-source"
+    },
+    {
+      "kind": "release",
+      "title": "Dr. Hassan",
+      "platform": "JioHotstar",
+      "languages": [],
+      "date": "2026-12-11",
+      "dateStatus": "reported",
+      "provisional": true,
+      "source": "keralatv-ott",
+      "sourceName": "KeralaTV OTT",
+      "headline": "Dr. Hassan OTT Release Date – Nawazuddin Siddiqui and Dia Mirza’s Medical Drama Premieres on JioHotstar on December 11",
+      "link": "https://www.keralatv.in/dr-hassan-ott-release-date-jiohotstar/",
+      "publishedAt": "Mon, 30 Nov 2026 04:57:23 +0000",
+      "sources": [
+        "keralatv-ott"
+      ],
+      "dates": [
+        "2026-12-11"
+      ],
+      "firstSeenAt": "Mon, 30 Nov 2026 04:57:23 +0000",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -124,7 +149,7 @@
         "2026-12-09"
       ],
       "firstSeenAt": "Wed, 04 Nov 2026 14:31:31 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -151,7 +176,7 @@
         "2026-12-04"
       ],
       "firstSeenAt": "Wed, 11 Nov 2026 14:17:35 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -176,7 +201,7 @@
         "2026-12-04"
       ],
       "firstSeenAt": "Wed, 18 Nov 2026 14:09:18 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -203,7 +228,7 @@
         "2026-12-04"
       ],
       "firstSeenAt": "Mon, 23 Nov 2026 12:50:48 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -230,7 +255,7 @@
         "2026-12-04"
       ],
       "firstSeenAt": "Fri, 27 Nov 2026 13:20:09 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -255,7 +280,7 @@
         "2026-12-04"
       ],
       "firstSeenAt": "Sun, 29 Nov 2026 02:27:47 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -280,7 +305,7 @@
         "2026-12-04"
       ],
       "firstSeenAt": "Sun, 29 Nov 2026 13:23:45 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -305,7 +330,7 @@
         "2026-12-03"
       ],
       "firstSeenAt": "Wed, 18 Nov 2026 07:34:42 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -330,7 +355,37 @@
         "2026-12-02"
       ],
       "firstSeenAt": "Tue, 03 Nov 2026 02:26:57 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
+      "conflictingDates": [],
+      "sourceCount": 1,
+      "confidence": "single-source"
+    },
+    {
+      "kind": "release",
+      "title": "Tamizhuku En Ondrai Azhuthavum",
+      "platform": "JioHotstar",
+      "languages": [
+        "Tamil"
+      ],
+      "strictLanguage": true,
+      "date": "2026-11-30",
+      "dateStatus": "reported",
+      "provisional": true,
+      "catalog": true,
+      "keepDays": 120,
+      "source": "yt-UC8lPjTzRiG37n1Q2kpz3Rfg",
+      "sourceName": "JioHotstar Tamil on YouTube",
+      "headline": "Tamizhuku En Ondrai Azhuthavum | Streaming Now on JioHotstar",
+      "link": "https://www.youtube.com/watch?v=FKrQu2TNTwY",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "sources": [
+        "yt-UC8lPjTzRiG37n1Q2kpz3Rfg"
+      ],
+      "dates": [
+        "2026-11-30"
+      ],
+      "firstSeenAt": "2026-11-30T00:00:00.000Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -355,7 +410,7 @@
         "2026-11-29"
       ],
       "firstSeenAt": "Wed, 25 Nov 2026 13:59:06 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -380,7 +435,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Fri, 06 Nov 2026 13:24:59 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -407,7 +462,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Tue, 17 Nov 2026 14:38:34 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -434,7 +489,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Sat, 21 Nov 2026 12:25:34 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -461,7 +516,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Sun, 22 Nov 2026 06:23:35 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -492,7 +547,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Mon, 23 Nov 2026 05:25:30 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -520,7 +575,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Tue, 24 Nov 2026 09:48:33 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 2,
       "confidence": "high"
@@ -547,7 +602,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Wed, 25 Nov 2026 03:02:05 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -572,7 +627,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Wed, 25 Nov 2026 07:33:36 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -599,7 +654,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Wed, 25 Nov 2026 14:05:29 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -626,7 +681,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Wed, 25 Nov 2026 14:05:29 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -653,7 +708,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Wed, 25 Nov 2026 13:03:45 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -680,7 +735,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Thu, 26 Nov 2026 03:44:53 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -705,7 +760,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "Thu, 26 Nov 2026 03:25:43 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -735,7 +790,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "2026-11-27T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -765,7 +820,7 @@
         "2026-11-26"
       ],
       "firstSeenAt": "2026-11-26T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -795,7 +850,7 @@
         "2026-11-26"
       ],
       "firstSeenAt": "2026-11-26T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -825,7 +880,7 @@
         "2026-11-26"
       ],
       "firstSeenAt": "2026-11-26T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -850,7 +905,7 @@
         "2026-11-25"
       ],
       "firstSeenAt": "Wed, 28 Oct 2026 05:19:10 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -880,7 +935,7 @@
         "2026-11-25"
       ],
       "firstSeenAt": "2026-11-25T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -911,7 +966,7 @@
         "2026-11-25"
       ],
       "firstSeenAt": "2026-11-25T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -941,7 +996,7 @@
         "2026-11-24"
       ],
       "firstSeenAt": "2026-11-24T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -968,7 +1023,7 @@
         "2026-11-23"
       ],
       "firstSeenAt": "Wed, 11 Nov 2026 04:43:50 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -993,7 +1048,7 @@
         "2026-11-23"
       ],
       "firstSeenAt": "Thu, 12 Nov 2026 02:50:57 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1023,7 +1078,7 @@
         "2026-11-23"
       ],
       "firstSeenAt": "2026-11-23T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1048,7 +1103,7 @@
         "2026-11-22"
       ],
       "firstSeenAt": "Sun, 22 Nov 2026 03:08:41 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1078,7 +1133,7 @@
         "2026-11-22"
       ],
       "firstSeenAt": "2026-11-22T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1108,7 +1163,7 @@
         "2026-11-21"
       ],
       "firstSeenAt": "2026-11-21T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1138,7 +1193,7 @@
         "2026-11-21"
       ],
       "firstSeenAt": "2026-11-21T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1169,7 +1224,7 @@
         "2026-11-21"
       ],
       "firstSeenAt": "2026-11-21T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1197,7 +1252,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "2026-11-20T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -1223,7 +1278,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "Sat, 14 Nov 2026 02:35:08 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1250,12 +1305,14 @@
       ],
       "dates": [
         "2026-11-20",
+        "2026-11-30",
         "2026-11-27",
         "2026-11-23"
       ],
       "firstSeenAt": "Mon, 09 Nov 2026 13:55:08 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
+        "2026-11-30",
         "2026-11-27",
         "2026-11-23"
       ],
@@ -1284,7 +1341,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "Mon, 16 Nov 2026 05:24:50 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1311,7 +1368,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "Mon, 16 Nov 2026 13:53:17 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1336,7 +1393,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "Tue, 17 Nov 2026 14:54:59 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1363,7 +1420,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "Tue, 17 Nov 2026 14:20:13 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1390,7 +1447,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "Wed, 18 Nov 2026 07:51:08 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1420,7 +1477,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "Thu, 19 Nov 2026 13:58:35 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1450,7 +1507,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "2026-11-20T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1480,7 +1537,7 @@
         "2026-11-20"
       ],
       "firstSeenAt": "2026-11-20T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1510,7 +1567,7 @@
         "2026-11-19"
       ],
       "firstSeenAt": "2026-11-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1540,7 +1597,7 @@
         "2026-11-19"
       ],
       "firstSeenAt": "2026-11-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1570,7 +1627,7 @@
         "2026-11-19"
       ],
       "firstSeenAt": "2026-11-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1597,7 +1654,7 @@
         "2026-11-18"
       ],
       "firstSeenAt": "Thu, 15 Oct 2026 11:20:41 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1627,7 +1684,7 @@
         "2026-11-18"
       ],
       "firstSeenAt": "2026-11-18T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1661,7 +1718,7 @@
         "2026-11-18"
       ],
       "firstSeenAt": "2026-11-18T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1692,7 +1749,7 @@
         "2026-11-28"
       ],
       "firstSeenAt": "2026-11-18T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-28"
       ],
@@ -1721,7 +1778,7 @@
         "2026-11-17"
       ],
       "firstSeenAt": "Tue, 17 Nov 2026 02:55:59 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1751,7 +1808,7 @@
         "2026-11-17"
       ],
       "firstSeenAt": "2026-11-17T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1781,7 +1838,7 @@
         "2026-11-17"
       ],
       "firstSeenAt": "2026-11-17T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1811,7 +1868,7 @@
         "2026-11-17"
       ],
       "firstSeenAt": "2026-11-17T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1841,7 +1898,7 @@
         "2026-11-16"
       ],
       "firstSeenAt": "2026-11-16T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1871,7 +1928,7 @@
         "2026-11-16"
       ],
       "firstSeenAt": "2026-11-16T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1901,7 +1958,7 @@
         "2026-11-15"
       ],
       "firstSeenAt": "2026-11-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1931,7 +1988,7 @@
         "2026-11-15"
       ],
       "firstSeenAt": "2026-11-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1961,7 +2018,7 @@
         "2026-11-15"
       ],
       "firstSeenAt": "2026-11-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -1991,7 +2048,7 @@
         "2026-11-15"
       ],
       "firstSeenAt": "2026-11-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2021,7 +2078,7 @@
         "2026-11-23"
       ],
       "firstSeenAt": "Mon, 09 Nov 2026 14:15:43 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-23"
       ],
@@ -2053,7 +2110,7 @@
         "2026-11-14"
       ],
       "firstSeenAt": "2026-11-14T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2080,7 +2137,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Fri, 23 Oct 2026 13:38:34 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2107,7 +2164,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Mon, 02 Nov 2026 02:30:07 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2134,7 +2191,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Fri, 06 Nov 2026 02:59:34 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2161,7 +2218,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Fri, 06 Nov 2026 13:33:59 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2188,7 +2245,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Sat, 07 Nov 2026 09:17:42 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2217,7 +2274,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Mon, 09 Nov 2026 05:12:09 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2246,7 +2303,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Mon, 09 Nov 2026 07:07:53 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2271,7 +2328,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Tue, 10 Nov 2026 07:05:59 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2296,7 +2353,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Tue, 10 Nov 2026 06:11:27 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2325,7 +2382,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Wed, 11 Nov 2026 10:39:52 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2355,7 +2412,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "2026-11-13T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2385,7 +2442,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "2026-11-13T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2412,7 +2469,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Fri, 13 Nov 2026 13:41:40 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2442,7 +2499,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "2026-11-13T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2472,7 +2529,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "2026-11-13T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2499,7 +2556,7 @@
         "2026-11-13"
       ],
       "firstSeenAt": "Tue, 17 Nov 2026 02:09:00 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2530,7 +2587,7 @@
         "2026-11-12"
       ],
       "firstSeenAt": "Fri, 16 Oct 2026 08:19:26 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2562,7 +2619,7 @@
         "2026-11-24"
       ],
       "firstSeenAt": "Mon, 09 Nov 2026 14:39:56 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-28",
         "2026-11-27",
@@ -2596,7 +2653,7 @@
         "2026-11-12"
       ],
       "firstSeenAt": "2026-11-12T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2627,7 +2684,7 @@
         "2026-11-12"
       ],
       "firstSeenAt": "2026-11-12T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2652,7 +2709,7 @@
         "2026-11-11"
       ],
       "firstSeenAt": "Tue, 10 Nov 2026 12:49:07 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2682,7 +2739,7 @@
         "2026-11-11"
       ],
       "firstSeenAt": "2026-11-11T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2712,7 +2769,7 @@
         "2026-11-10"
       ],
       "firstSeenAt": "2026-11-10T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2742,7 +2799,7 @@
         "2026-11-09"
       ],
       "firstSeenAt": "2026-11-09T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2772,7 +2829,7 @@
         "2026-11-09"
       ],
       "firstSeenAt": "2026-11-09T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2802,7 +2859,7 @@
         "2026-11-09"
       ],
       "firstSeenAt": "2026-11-09T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2832,7 +2889,7 @@
         "2026-11-08"
       ],
       "firstSeenAt": "2026-11-08T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2862,7 +2919,7 @@
         "2026-11-07"
       ],
       "firstSeenAt": "2026-11-07T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2893,7 +2950,7 @@
         "2026-11-07"
       ],
       "firstSeenAt": "2026-11-07T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2923,7 +2980,7 @@
         "2026-11-07"
       ],
       "firstSeenAt": "2026-11-07T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2953,7 +3010,7 @@
         "2026-11-07"
       ],
       "firstSeenAt": "2026-11-07T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -2983,7 +3040,7 @@
         "2026-11-07"
       ],
       "firstSeenAt": "2026-11-07T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3008,7 +3065,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Tue, 27 Oct 2026 13:43:10 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3033,7 +3090,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Wed, 28 Oct 2026 13:30:58 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3064,7 +3121,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Sat, 31 Oct 2026 10:13:37 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3091,7 +3148,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Tue, 03 Nov 2026 10:55:25 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3116,7 +3173,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Wed, 04 Nov 2026 13:58:07 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3141,7 +3198,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Thu, 05 Nov 2026 13:19:49 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3166,7 +3223,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Thu, 05 Nov 2026 13:01:29 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3191,7 +3248,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Thu, 05 Nov 2026 13:48:30 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3221,7 +3278,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "2026-11-05T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3251,7 +3308,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "2026-11-05T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3281,7 +3338,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "2026-11-06T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3311,7 +3368,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "2026-11-06T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3338,7 +3395,7 @@
         "2026-11-06"
       ],
       "firstSeenAt": "Fri, 06 Nov 2026 14:03:07 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3363,7 +3420,7 @@
         "2026-11-05"
       ],
       "firstSeenAt": "Mon, 26 Oct 2026 09:00:41 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3393,7 +3450,7 @@
         "2026-11-05"
       ],
       "firstSeenAt": "2026-11-05T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3418,7 +3475,7 @@
         "2026-11-04"
       ],
       "firstSeenAt": "Fri, 30 Oct 2026 02:59:40 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3449,7 +3506,7 @@
         "2026-11-28"
       ],
       "firstSeenAt": "2026-11-04T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-28"
       ],
@@ -3482,7 +3539,7 @@
         "2026-11-04"
       ],
       "firstSeenAt": "2026-11-04T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3513,7 +3570,7 @@
         "2026-11-04"
       ],
       "firstSeenAt": "2026-11-04T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3543,7 +3600,7 @@
         "2026-11-04"
       ],
       "firstSeenAt": "2026-11-04T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3570,7 +3627,7 @@
         "2026-11-03"
       ],
       "firstSeenAt": "Fri, 30 Oct 2026 13:59:26 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3601,7 +3658,7 @@
         "2026-11-03"
       ],
       "firstSeenAt": "2026-11-03T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3631,7 +3688,7 @@
         "2026-11-03"
       ],
       "firstSeenAt": "2026-11-03T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3667,7 +3724,7 @@
         "2026-11-23"
       ],
       "firstSeenAt": "2026-11-03T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-29",
         "2026-11-27",
@@ -3703,7 +3760,7 @@
         "2026-11-02"
       ],
       "firstSeenAt": "2026-11-02T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3730,7 +3787,7 @@
         "2026-11-01"
       ],
       "firstSeenAt": "Sun, 01 Nov 2026 04:29:51 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3757,7 +3814,7 @@
         "2026-11-01"
       ],
       "firstSeenAt": "Sun, 01 Nov 2026 04:29:51 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3787,7 +3844,7 @@
         "2026-11-01"
       ],
       "firstSeenAt": "2026-11-01T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3817,7 +3874,7 @@
         "2026-10-31"
       ],
       "firstSeenAt": "2026-10-31T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3848,7 +3905,7 @@
         "2026-10-31"
       ],
       "firstSeenAt": "2026-10-31T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3879,7 +3936,7 @@
         "2026-10-31"
       ],
       "firstSeenAt": "2026-10-31T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3904,7 +3961,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 13:55:36 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3929,7 +3986,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Sat, 17 Oct 2026 08:45:00 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3960,7 +4017,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Sat, 24 Oct 2026 06:27:31 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -3985,7 +4042,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Mon, 26 Oct 2026 09:04:17 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4012,7 +4069,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Mon, 26 Oct 2026 13:31:58 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4043,7 +4100,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Tue, 27 Oct 2026 04:57:57 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4070,7 +4127,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Tue, 27 Oct 2026 14:18:24 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4097,7 +4154,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Tue, 27 Oct 2026 14:18:24 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4126,7 +4183,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Tue, 27 Oct 2026 12:56:10 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4154,7 +4211,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Wed, 28 Oct 2026 03:33:58 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 2,
       "confidence": "high",
@@ -4182,7 +4239,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "Wed, 28 Oct 2026 06:01:05 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4213,7 +4270,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-29T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4243,7 +4300,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-30T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4273,7 +4330,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-30T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4304,7 +4361,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-30T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4332,7 +4389,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-30T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -4360,7 +4417,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-30T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -4387,7 +4444,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-30T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -4414,7 +4471,7 @@
         "2026-10-30"
       ],
       "firstSeenAt": "2026-10-30T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -4440,7 +4497,7 @@
         "2026-10-29"
       ],
       "firstSeenAt": "Sun, 25 Oct 2026 11:08:46 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4471,7 +4528,7 @@
         "2026-10-29"
       ],
       "firstSeenAt": "Sun, 25 Oct 2026 07:57:28 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4502,7 +4559,7 @@
         "2026-11-29"
       ],
       "firstSeenAt": "2026-10-29T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-29"
       ],
@@ -4534,7 +4591,7 @@
         "2026-10-29"
       ],
       "firstSeenAt": "2026-10-29T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4564,7 +4621,7 @@
         "2026-10-29"
       ],
       "firstSeenAt": "2026-10-29T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4595,7 +4652,7 @@
         "2026-10-29"
       ],
       "firstSeenAt": "2026-10-29T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4623,7 +4680,7 @@
         "2026-10-29"
       ],
       "firstSeenAt": "2026-10-29T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -4649,7 +4706,7 @@
         "2026-10-28"
       ],
       "firstSeenAt": "Wed, 28 Oct 2026 08:35:32 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4679,7 +4736,7 @@
         "2026-10-28"
       ],
       "firstSeenAt": "2026-10-28T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4709,7 +4766,7 @@
         "2026-10-27"
       ],
       "firstSeenAt": "2026-10-27T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4741,7 +4798,7 @@
         "2026-11-25"
       ],
       "firstSeenAt": "2026-10-27T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-25"
       ],
@@ -4773,7 +4830,7 @@
         "2026-10-27"
       ],
       "firstSeenAt": "2026-10-27T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4803,7 +4860,7 @@
         "2026-10-27"
       ],
       "firstSeenAt": "2026-10-27T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4833,7 +4890,7 @@
         "2026-10-26"
       ],
       "firstSeenAt": "2026-10-26T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4863,7 +4920,7 @@
         "2026-10-26"
       ],
       "firstSeenAt": "2026-10-26T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4893,7 +4950,7 @@
         "2026-10-25"
       ],
       "firstSeenAt": "2026-10-25T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4923,7 +4980,7 @@
         "2026-10-25"
       ],
       "firstSeenAt": "2026-10-25T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4953,7 +5010,7 @@
         "2026-10-25"
       ],
       "firstSeenAt": "2026-10-25T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -4983,7 +5040,7 @@
         "2026-10-25"
       ],
       "firstSeenAt": "2026-10-25T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5013,7 +5070,7 @@
         "2026-10-24"
       ],
       "firstSeenAt": "2026-10-24T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5043,7 +5100,7 @@
         "2026-10-24"
       ],
       "firstSeenAt": "2026-10-24T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5073,7 +5130,7 @@
         "2026-10-24"
       ],
       "firstSeenAt": "2026-10-24T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5098,7 +5155,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "Thu, 08 Oct 2026 03:14:46 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5125,7 +5182,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "Thu, 15 Oct 2026 08:21:01 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5152,7 +5209,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "Fri, 16 Oct 2026 02:56:21 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5179,7 +5236,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "Wed, 21 Oct 2026 02:45:30 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5206,7 +5263,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "Mon, 05 Oct 2026 08:44:39 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5236,7 +5293,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "2026-10-23T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5267,7 +5324,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "2026-10-23T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5297,7 +5354,7 @@
         "2026-10-23"
       ],
       "firstSeenAt": "2026-10-23T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5322,7 +5379,7 @@
         "2026-10-22"
       ],
       "firstSeenAt": "Mon, 12 Oct 2026 06:15:45 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5349,7 +5406,7 @@
         "2026-10-22"
       ],
       "firstSeenAt": "Wed, 14 Oct 2026 09:39:22 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5376,7 +5433,7 @@
         "2026-10-22"
       ],
       "firstSeenAt": "Sun, 18 Oct 2026 06:45:33 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5407,7 +5464,7 @@
         "2026-10-22"
       ],
       "firstSeenAt": "2026-10-16T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5437,7 +5494,7 @@
         "2026-10-22"
       ],
       "firstSeenAt": "2026-10-22T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5467,7 +5524,7 @@
         "2026-10-22"
       ],
       "firstSeenAt": "2026-10-22T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5497,7 +5554,7 @@
         "2026-10-22"
       ],
       "firstSeenAt": "2026-10-22T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5527,7 +5584,7 @@
         "2026-10-21"
       ],
       "firstSeenAt": "2026-10-21T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5558,7 +5615,7 @@
         "2026-10-21"
       ],
       "firstSeenAt": "2026-10-21T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5588,7 +5645,7 @@
         "2026-10-20"
       ],
       "firstSeenAt": "2026-10-20T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5619,7 +5676,7 @@
         "2026-10-19"
       ],
       "firstSeenAt": "2026-10-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5649,7 +5706,7 @@
         "2026-10-19"
       ],
       "firstSeenAt": "2026-10-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5679,7 +5736,7 @@
         "2026-10-19"
       ],
       "firstSeenAt": "2026-10-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5709,7 +5766,7 @@
         "2026-10-18"
       ],
       "firstSeenAt": "2026-10-18T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5739,7 +5796,7 @@
         "2026-10-17"
       ],
       "firstSeenAt": "2026-10-17T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5767,14 +5824,14 @@
       ],
       "dates": [
         "2026-10-17",
-        "2026-11-28",
-        "2026-11-26"
+        "2026-11-30",
+        "2026-11-28"
       ],
       "firstSeenAt": "2026-10-17T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
-        "2026-11-28",
-        "2026-11-26"
+        "2026-11-30",
+        "2026-11-28"
       ],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5802,12 +5859,12 @@
       ],
       "dates": [
         "2026-10-17",
-        "2026-11-26"
+        "2026-11-30"
       ],
       "firstSeenAt": "2026-10-17T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
-        "2026-11-26"
+        "2026-11-30"
       ],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5832,7 +5889,7 @@
         "2026-10-16"
       ],
       "firstSeenAt": "Wed, 07 Oct 2026 14:04:38 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5859,7 +5916,7 @@
         "2026-10-16"
       ],
       "firstSeenAt": "Sun, 11 Oct 2026 02:22:16 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5886,7 +5943,7 @@
         "2026-10-16"
       ],
       "firstSeenAt": "Sun, 11 Oct 2026 08:48:27 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5917,7 +5974,7 @@
         "2026-10-16"
       ],
       "firstSeenAt": "2026-10-16T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5948,7 +6005,7 @@
         "2026-10-16"
       ],
       "firstSeenAt": "2026-10-14T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -5978,7 +6035,7 @@
         "2026-10-16"
       ],
       "firstSeenAt": "2026-10-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6007,14 +6064,11 @@
         "yt-UC2DDhRE75LKKPjAxC-zsGRg"
       ],
       "dates": [
-        "2026-10-16",
-        "2026-11-20"
+        "2026-10-16"
       ],
       "firstSeenAt": "2026-10-16T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
-      "conflictingDates": [
-        "2026-11-20"
-      ],
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
+      "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
     },
@@ -6044,7 +6098,7 @@
         "2026-11-27"
       ],
       "firstSeenAt": "2026-10-16T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-27"
       ],
@@ -6076,7 +6130,7 @@
         "2026-10-16"
       ],
       "firstSeenAt": "2026-10-16T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6103,7 +6157,7 @@
         "2026-10-15"
       ],
       "firstSeenAt": "Mon, 12 Oct 2026 05:59:16 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6134,7 +6188,7 @@
         "2026-10-15"
       ],
       "firstSeenAt": "2026-10-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6164,7 +6218,7 @@
         "2026-10-15"
       ],
       "firstSeenAt": "2026-10-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6194,7 +6248,7 @@
         "2026-10-15"
       ],
       "firstSeenAt": "2026-10-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6219,7 +6273,7 @@
         "2026-10-14"
       ],
       "firstSeenAt": "Tue, 13 Oct 2026 06:42:13 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6250,7 +6304,7 @@
         "2026-11-28"
       ],
       "firstSeenAt": "2026-10-14T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-28"
       ],
@@ -6282,7 +6336,7 @@
         "2026-10-14"
       ],
       "firstSeenAt": "2026-10-14T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6313,7 +6367,7 @@
         "2026-10-13"
       ],
       "firstSeenAt": "2026-10-13T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6343,7 +6397,7 @@
         "2026-10-13"
       ],
       "firstSeenAt": "2026-10-13T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6372,7 +6426,7 @@
         "2026-10-12"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 10:35:15 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6401,7 +6455,7 @@
         "2026-10-12"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 10:35:15 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6430,7 +6484,7 @@
         "2026-10-12"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 10:35:15 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6459,7 +6513,7 @@
         "2026-10-12"
       ],
       "firstSeenAt": "Fri, 09 Oct 2026 05:05:00 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6487,7 +6541,7 @@
         "2026-10-12"
       ],
       "firstSeenAt": "Tue, 13 Oct 2026 05:26:48 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6518,7 +6572,7 @@
         "2026-10-12"
       ],
       "firstSeenAt": "2026-10-12T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6549,7 +6603,7 @@
         "2026-10-10"
       ],
       "firstSeenAt": "2026-10-10T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6580,7 +6634,7 @@
         "2026-10-10"
       ],
       "firstSeenAt": "2026-10-10T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6611,7 +6665,7 @@
         "2026-10-10"
       ],
       "firstSeenAt": "2026-10-10T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6642,7 +6696,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Fri, 02 Oct 2026 13:46:36 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6667,7 +6721,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Thu, 01 Oct 2026 03:00:19 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6692,7 +6746,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Sat, 03 Oct 2026 10:18:03 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6719,7 +6773,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Sun, 04 Oct 2026 16:57:52 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6750,7 +6804,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 08:32:39 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6777,7 +6831,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 14:00:16 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6804,7 +6858,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 14:00:16 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6835,7 +6889,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 09:50:49 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6863,7 +6917,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Fri, 09 Oct 2026 03:05:43 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6890,7 +6944,7 @@
         "2026-10-09"
       ],
       "firstSeenAt": "Thu, 08 Oct 2026 13:42:11 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6922,7 +6976,7 @@
         "2026-11-25"
       ],
       "firstSeenAt": "2026-10-09T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [
         "2026-11-25"
       ],
@@ -6951,7 +7005,7 @@
         "2026-10-08"
       ],
       "firstSeenAt": "Mon, 05 Oct 2026 09:06:07 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -6979,7 +7033,7 @@
         "2026-10-08"
       ],
       "firstSeenAt": "Tue, 06 Oct 2026 02:51:54 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7008,7 +7062,7 @@
         "2026-10-08"
       ],
       "firstSeenAt": "Mon, 05 Oct 2026 10:10:35 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7039,7 +7093,7 @@
         "2026-10-08"
       ],
       "firstSeenAt": "2026-10-08T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7069,7 +7123,7 @@
         "2026-10-06"
       ],
       "firstSeenAt": "Sat, 03 Oct 2026 10:50:12 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7094,7 +7148,7 @@
         "2026-10-03"
       ],
       "firstSeenAt": "Wed, 30 Sep 2026 14:16:59 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7121,62 +7175,7 @@
         "2026-10-02"
       ],
       "firstSeenAt": "Wed, 30 Sep 2026 06:38:09 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
-      "conflictingDates": [],
-      "sourceCount": 1,
-      "confidence": "single-source"
-    },
-    {
-      "kind": "release",
-      "title": "Sardar 2",
-      "platform": "Amazon Prime Video",
-      "languages": [
-        "Telugu",
-        "Tamil"
-      ],
-      "date": "2026-10-01",
-      "dateStatus": "reported",
-      "provisional": true,
-      "source": "123telugu",
-      "sourceName": "123telugu",
-      "headline": "Karthi's Sardar 2 OTT Release Date Revealed",
-      "link": "https://www.123telugu.com/mnews/karthis-sardar-2-ott-release-date-revealed-hk.html",
-      "publishedAt": "Mon, 28 Sep 2026 08:07:05 +0000",
-      "sources": [
-        "123telugu"
-      ],
-      "dates": [
-        "2026-10-01"
-      ],
-      "firstSeenAt": "Mon, 28 Sep 2026 08:07:05 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
-      "conflictingDates": [],
-      "sourceCount": 1,
-      "confidence": "single-source"
-    },
-    {
-      "kind": "release",
-      "title": "Romanchakam",
-      "platform": "Netflix",
-      "languages": [
-        "Telugu"
-      ],
-      "date": "2026-10-01",
-      "dateStatus": "reported",
-      "provisional": true,
-      "source": "123telugu",
-      "sourceName": "123telugu",
-      "headline": "Romanchakam OTT Release: Sandeep Reddy Vanga-Backed Film Gets Netflix Premiere Date",
-      "link": "https://www.123telugu.com/mnews/romanchakam-ott-release-sandeep-reddy-vanga-backed-film-gets-netflix-premiere-date-hk.html",
-      "publishedAt": "Mon, 28 Sep 2026 04:09:27 +0000",
-      "sources": [
-        "123telugu"
-      ],
-      "dates": [
-        "2026-10-01"
-      ],
-      "firstSeenAt": "Mon, 28 Sep 2026 04:09:27 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7204,7 +7203,7 @@
         "2026-09-11"
       ],
       "firstSeenAt": "2026-09-11T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7233,7 +7232,7 @@
         "2026-09-04"
       ],
       "firstSeenAt": "2026-08-28T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7263,7 +7262,7 @@
         "2026-08-28"
       ],
       "firstSeenAt": "2026-08-28T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7293,7 +7292,7 @@
         "2026-08-21"
       ],
       "firstSeenAt": "2026-08-18T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7321,7 +7320,7 @@
         "2026-07-10"
       ],
       "firstSeenAt": "2026-07-10T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7349,7 +7348,7 @@
         "2026-07-10"
       ],
       "firstSeenAt": "2026-07-10T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7376,7 +7375,7 @@
         "2026-06-26"
       ],
       "firstSeenAt": "2026-06-26T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7403,7 +7402,7 @@
         "2026-06-05"
       ],
       "firstSeenAt": "2026-06-05T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7431,7 +7430,7 @@
         "2026-06-05"
       ],
       "firstSeenAt": "2026-06-05T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7460,7 +7459,7 @@
         "2026-06-05"
       ],
       "firstSeenAt": "2026-06-05T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7487,7 +7486,7 @@
         "2026-06-05"
       ],
       "firstSeenAt": "2026-06-05T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7515,7 +7514,7 @@
         "2026-05-29"
       ],
       "firstSeenAt": "2026-05-29T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7542,7 +7541,7 @@
         "2026-05-15"
       ],
       "firstSeenAt": "2026-05-15T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7569,7 +7568,7 @@
         "2026-04-10"
       ],
       "firstSeenAt": "2026-04-10T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7597,7 +7596,7 @@
         "2026-04-02"
       ],
       "firstSeenAt": "2026-04-02T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7624,7 +7623,7 @@
         "2026-03-19"
       ],
       "firstSeenAt": "2026-03-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7651,7 +7650,7 @@
         "2026-03-19"
       ],
       "firstSeenAt": "2026-03-19T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7678,7 +7677,7 @@
         "2026-02-27"
       ],
       "firstSeenAt": "2026-02-27T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7705,7 +7704,7 @@
         "2026-02-20"
       ],
       "firstSeenAt": "2026-02-20T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
     },
@@ -7733,57 +7732,9 @@
         "2025-11-28"
       ],
       "firstSeenAt": "2025-11-28T00:00:00.000Z",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1
-    },
-    {
-      "kind": "release",
-      "title": "Batman: Knightfall Part 1",
-      "platform": "JioHotstar",
-      "languages": [],
-      "date": null,
-      "dateStatus": "reported",
-      "provisional": true,
-      "source": "ottrelease",
-      "sourceName": "OTT Release",
-      "headline": "Batman: Knightfall Part 1 Is Now Streaming on JioHotstar – And This Might Be One of Batman’s Darkest Stories Yet!",
-      "link": "https://www.ottrelease.com/news/batman-knightfall-part-1-is-now-streaming-on-jiohotstar-and-this-might-be-one-of-batmans-darkest-stories-yet.html",
-      "publishedAt": "Mon, 09 Nov 2026 09:33:31 +0000",
-      "sources": [
-        "ottrelease"
-      ],
-      "dates": [],
-      "firstSeenAt": "Mon, 09 Nov 2026 09:33:31 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
-      "conflictingDates": [],
-      "sourceCount": 1,
-      "confidence": "single-source"
-    },
-    {
-      "kind": "release",
-      "title": "Wedding Chaos, Comedy & Family Drama! Crazy Kalyanam Set for OTT",
-      "platform": "aha",
-      "languages": [
-        "Telugu"
-      ],
-      "date": null,
-      "dateStatus": "reported",
-      "provisional": true,
-      "source": "ottrelease",
-      "sourceName": "OTT Release",
-      "headline": "Wedding Chaos, Comedy & Family Drama! Crazy Kalyanam Set for OTT Premiere on Aha Video",
-      "link": "https://www.ottrelease.com/news/wedding-chaos-comedy-family-drama-crazy-kalyanam-set-for-ott-premiere-on-aha-video.html",
-      "publishedAt": "Mon, 09 Nov 2026 04:01:59 +0000",
-      "sources": [
-        "ottrelease"
-      ],
-      "dates": [],
-      "firstSeenAt": "Mon, 09 Nov 2026 04:01:59 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
-      "conflictingDates": [],
-      "sourceCount": 1,
-      "confidence": "single-source"
     },
     {
       "kind": "release",
@@ -7803,7 +7754,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Mon, 09 Nov 2026 12:53:02 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7826,7 +7777,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Mon, 09 Nov 2026 12:53:02 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7849,7 +7800,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Tue, 10 Nov 2026 06:43:22 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7872,7 +7823,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Tue, 10 Nov 2026 03:01:01 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7898,7 +7849,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Tue, 10 Nov 2026 01:39:57 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7923,7 +7874,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Tue, 10 Nov 2026 13:50:50 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7952,7 +7903,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Wed, 11 Nov 2026 14:29:27 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -7978,7 +7929,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Thu, 12 Nov 2026 12:48:58 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8003,7 +7954,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 13 Nov 2026 03:37:38 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8029,7 +7980,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 13 Nov 2026 17:04:36 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8055,7 +8006,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 13 Nov 2026 17:04:36 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8078,7 +8029,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Tue, 17 Nov 2026 06:17:21 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8101,7 +8052,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Wed, 18 Nov 2026 15:22:30 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8126,7 +8077,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Thu, 19 Nov 2026 05:01:01 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8155,7 +8106,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Thu, 19 Nov 2026 12:09:20 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8180,7 +8131,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 20 Nov 2026 04:33:24 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8205,7 +8156,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 20 Nov 2026 02:35:32 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8228,7 +8179,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 20 Nov 2026 03:11:49 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8254,7 +8205,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Sat, 21 Nov 2026 14:25:04 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8280,7 +8231,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Sat, 21 Nov 2026 14:25:04 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8305,7 +8256,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Tue, 24 Nov 2026 06:37:19 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8328,7 +8279,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Tue, 24 Nov 2026 12:34:49 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8351,7 +8302,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Wed, 25 Nov 2026 07:52:12 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8376,7 +8327,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Wed, 25 Nov 2026 11:56:18 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8399,7 +8350,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Thu, 26 Nov 2026 09:50:57 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8424,7 +8375,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Thu, 26 Nov 2026 13:36:20 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8449,7 +8400,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 27 Nov 2026 01:31:02 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8474,7 +8425,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 27 Nov 2026 03:30:34 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8500,7 +8451,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 27 Nov 2026 03:27:53 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8526,7 +8477,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Fri, 27 Nov 2026 09:43:12 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8549,7 +8500,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Sat, 28 Nov 2026 10:03:02 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8574,7 +8525,7 @@
       ],
       "dates": [],
       "firstSeenAt": "Sat, 28 Nov 2026 12:59:28 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
@@ -8597,20 +8548,59 @@
       ],
       "dates": [],
       "firstSeenAt": "Sat, 28 Nov 2026 04:49:55 +0000",
-      "lastSeenAt": "2026-11-29T22:46:26.852Z",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
+      "conflictingDates": [],
+      "sourceCount": 1,
+      "confidence": "single-source"
+    },
+    {
+      "kind": "release",
+      "title": "Melbourne Mates",
+      "platform": "Netflix",
+      "languages": [],
+      "date": null,
+      "dateStatus": "reported",
+      "provisional": true,
+      "source": "keralatv-ott",
+      "sourceName": "KeralaTV OTT",
+      "headline": "Melbourne Mates OTT Release – ETV Win Original Series Now Streaming on Netflix in Five Languages",
+      "link": "https://www.keralatv.in/melbourne-mates-ott-release-netflix-etv-win/",
+      "publishedAt": "Mon, 30 Nov 2026 08:06:10 +0000",
+      "sources": [
+        "keralatv-ott"
+      ],
+      "dates": [],
+      "firstSeenAt": "Mon, 30 Nov 2026 08:06:10 +0000",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
+      "conflictingDates": [],
+      "sourceCount": 1,
+      "confidence": "single-source"
+    },
+    {
+      "kind": "release",
+      "title": "Melbourne Mates",
+      "platform": "ETV Win",
+      "languages": [],
+      "date": null,
+      "dateStatus": "reported",
+      "provisional": true,
+      "source": "keralatv-ott",
+      "sourceName": "KeralaTV OTT",
+      "headline": "Melbourne Mates OTT Release – ETV Win Original Series Now Streaming on Netflix in Five Languages",
+      "link": "https://www.keralatv.in/melbourne-mates-ott-release-netflix-etv-win/",
+      "publishedAt": "Mon, 30 Nov 2026 08:06:10 +0000",
+      "sources": [
+        "keralatv-ott"
+      ],
+      "dates": [],
+      "firstSeenAt": "Mon, 30 Nov 2026 08:06:10 +0000",
+      "lastSeenAt": "2026-11-30T12:13:05.398Z",
       "conflictingDates": [],
       "sourceCount": 1,
       "confidence": "single-source"
     }
   ],
   "roundups": [
-    {
-      "kind": "roundup",
-      "source": "binged",
-      "headline": "Top OTT Releases in October 2026",
-      "link": "https://www.binged.com/ott-analysis/top-ott-releases-in-october-2026/",
-      "publishedAt": "Wed, 30 Sep 2026 14:15:28 +0000"
-    },
     {
       "kind": "roundup",
       "source": "binged-malayalam",
@@ -8883,6 +8873,13 @@
       "headline": "What to Watch and Skip on OTT This Week?",
       "link": "https://www.binged.com/ott-analysis/what-to-watch-and-skip-on-ott-this-week-6/",
       "publishedAt": "Sun, 29 Nov 2026 03:30:23 +0000"
+    },
+    {
+      "kind": "roundup",
+      "source": "123telugu",
+      "headline": "OTT Releases From Nov 30 to Dec 6: What to Watch This Week on Netflix, Prime Video, and Others",
+      "link": "https://www.123telugu.com/mnews/ott-releases-from-nov-30-to-dec-6-what-to-watch-this-week-on-netflix-prime-video-and-others-hk.html",
+      "publishedAt": "Mon, 30 Nov 2026 05:39:49 +0000"
     }
   ]
 }

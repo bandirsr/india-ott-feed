@@ -1,9 +1,9 @@
-# Language reports - 2026-11-29
+# Language reports - 2026-11-30
 
 63 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Aadarsha Kutumbam House No: 47 - AK47 (movie:1496785) +te from 4 reports
+- none
 
 ## Waiting for more reports
 - Hanuman Ansh (movie:1709391) +kn: 1/2

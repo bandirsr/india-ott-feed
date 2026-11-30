@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-11-29. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-11-30. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -225,6 +225,7 @@ Checked 2026-11-29. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | GOD MOVIE PREMIER @godanil2026 | gu | 6 | 462K | 1K | IN | Duniya Jale To Jale HD Movies 2025; Maa Baap Na Aashirwad; O Gori Meto Dil Thi Bandhi Preet Full Movie | UCh2VPfABovJwmajiPANRnPw |
 | Bangla movie  @banglamovie-n8c | bn | 6 | 7.6M | 14K | BD | 🎬 Abhimaan (2016) Full Movie HD; Bachchan(বচ্চন)(2014) Full Movie HD; Boss (2013) Full Movie in Bangla | UCweY0yu9tWU5o41VL2AO4Bg |
 | Mega Movie Box  @megamoviebox0 | pa | 6 | 9.5M | 29K | IN | New Punjabi Movies 2025; New Punjabi Movies 2025; New Punjabi Movies 2025 | UC3wjEztUrEfYJyRIhfyIO5A |
+| GrandScreen Cinema @grandscreencinema-d1y | pa | 6 | 373K | 517 |  | Jattave; Badlam; Rajpath | UCtWTTzNgJugtqry_89nWpoA |
 | Mirchi Kolkata @mirchikolkata1391 | bn | 5 | 2.4M | 8K | IN | Byomkesh Phire Elo [2014]; Bengali Byomkesh Bakshi 2010; Feluda | UCPR-pTHJ6hwiIyERRuZcRDQ |
 | MovieVerse 2.0 @movieverse2.0-m | bn | 5 | 583K | 3K | BD | Dev & Subhashree New Movie 2026; DeSu7 (2026) Bengali Full Movie; Deva (দেবা) | UCNKumz8o0_RM0x9uCePqs5Q |
 | White Hill Entertainment @whitehillentertainment | pa | 5 | 1.4M | 2.5M | IN | Ardab Mutiyaran (Full Movie) Sonam Bajwa; JIND MAHI (FULL MOVIE) HINDI DUBBED; SHAREEK 2 (Full Movie) | UCuMDOGECl2CBEe02-k2bi_A |
