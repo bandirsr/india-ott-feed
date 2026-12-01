@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-11-30",
+ "_ran": "2026-12-01",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6064,5 +6064,61 @@
    "Rajpath"
   ],
   "found": "2026-11-30"
+ },
+ "UCrGBklCrVnu5h_REDJsoJeQ": {
+  "id": "UCrGBklCrVnu5h_REDJsoJeQ",
+  "name": "Vid Evolution Originals",
+  "handle": "@banglatelefilms",
+  "subs": 338000,
+  "country": "US",
+  "langs": "bn",
+  "movies": 7,
+  "views": 329144,
+  "sample": [
+   "নিষিদ্ধ সম্পর্ক(Nishiddho Shomporko) Bangla Horror",
+   "প্রেমের শেষ রায় (Premer Shesh Ray) Bangla Dubbed ",
+   "ভৌতিক মহল - Bhoutik Mahal"
+  ],
+  "found": "2026-12-01"
+ },
+ "UCJaFT4OubZjYIIwP8BXcuCQ": {
+  "id": "UCJaFT4OubZjYIIwP8BXcuCQ",
+  "name": "Prince Lalon",
+  "handle": "@princelalon1m",
+  "subs": 1510,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 38540,
+  "sample": [
+   "100% Love Full Movie 💗"
+  ],
+  "found": "2026-12-01"
+ },
+ "UCpkoNsRHi8QjCmXle5zL1Jg": {
+  "id": "UCpkoNsRHi8QjCmXle5zL1Jg",
+  "name": "DeeptoPlay",
+  "handle": "@deeptoplay",
+  "subs": 105000,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 1,
+  "views": 996726,
+  "sample": [
+   "MAYA"
+  ],
+  "found": "2026-12-01"
+ },
+ "UCC_OVqsA2i4S-_u1l0BuSRw": {
+  "id": "UCC_OVqsA2i4S-_u1l0BuSRw",
+  "name": "Mirchi Gujarati",
+  "handle": "@mirchigujarati",
+  "subs": 742000,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 0,
+  "views": 0,
+  "sample": [],
+  "found": "2026-12-01"
  }
 }

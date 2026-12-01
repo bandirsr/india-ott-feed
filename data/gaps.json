@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:13:34.509Z",
+  "generatedAt": "2026-12-01T03:21:35.353Z",
   "roundups": [
     "https://www.sacnilk.com/news/new-ott-releases-this-week-november-23-to-29-2026-drishyam-3-hanuman-ansh-ak47-mahabharat-season-2-and-more",
     "https://www.sacnilk.com/news/new-ott-releases-this-week-november-16-to-22-2026-the-vvaan-dhindora-2-cult-and-more-movies-web-series-to-watch",
@@ -7,17 +7,5 @@
     "https://www.sacnilk.com/news/new-ott-releases-this-week-november-2-to-8-2026-featuring-meesaya-murukku-2-im-game-blind-game-and-more"
   ],
   "checked": 69,
-  "gaps": [
-    {
-      "title": "The Third Murder",
-      "tmdb": "movie:922673",
-      "language": "Malayalam",
-      "platform": "ManoramaMAX",
-      "date": "Nov 13, 2026",
-      "poster": true,
-      "series": false,
-      "alreadyHandAdded": false,
-      "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-november-9-to-15-2026-jailer-2-daayra-ranabaali-on-netflix-prime-video-and-more"
-    }
-  ]
+  "gaps": []
 }

@@ -1,14 +1,15 @@
-# Language reports - 2026-11-30
+# Language reports - 2026-12-01
 
-63 "also in another language" reports; 2 agreeing reports add a language.
+66 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- none
+- Scene (movie:1402181) +te from 2 reports
 
 ## Waiting for more reports
+- Enemy Of The Smuggler (movie:1800255) +te: 1/2
+- Premistunnaa (movie:1579304) +te: 1/2
 - Hanuman Ansh (movie:1709391) +kn: 1/2
 - Enemy Of The Smuggler (movie:1800255) +ta: 1/2
-- Scene (movie:1402181) +te: 1/2
 - Chhota Bheem and Hanuman (movie:256863) +hi: 1/2
 - Thella Kaagitham (movie:1456196) +te: 1/2
 - Kla Kla Klee Klee Nazriya Thirinjunookki (movie:1722975) +kn: 1/2

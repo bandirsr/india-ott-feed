@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-11-30. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-01. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -220,6 +220,7 @@ Checked 2026-11-30. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | IVY Meshwa Films @ivymeshwafilms | gu | 7 | 9.3M | 5.7M | IN | Krushna Bhajan Sangarh; Shree Nathji Ni Zankhi; Ramdevpir Bhajan Sangarh | UCW8BWcgpCtPRG3nLSGLAK2g |
 | MOHIN   MOVIE @mohin.movie7 | bn | 7 | 568K | 684 |  | SHATRU; BINDASS; SEDIN DEKHA HOYECHILO (2010) | UCpmioA_ujH2-gI-8et21qmg |
 | Anand Music @anandmusic | pa | 7 | 5.6M | 2.1M | IN | Meri Pyari Dadi l New Punjabi Full Movie 2026; Teda Meda Chal Canada l New Punjabi Full Movie 202; ਮਹਿਲ ਸਿੱਖੀ ਦਾ | UCeAw6cAKz3Kyyt_6mHrTOOg |
+| Vid Evolution Originals @banglatelefilms | bn | 7 | 329K | 338K | US | নিষিদ্ধ সম্পর্ক(Nishiddho Shomporko) Bangla Horror; প্রেমের শেষ রায় (Premer Shesh Ray) Bangla Dubbed ; ভৌতিক মহল - Bhoutik Mahal | UCrGBklCrVnu5h_REDJsoJeQ |
 | Marathi Movie World @marathimovieworld1 | mr | 6 | 92K | 688 |  | Bin Lagnachi Goshta (2025) Full Marathi Movie HD; Shikari (2018) Full Marathi Movie HD; Sant Dnyaneshwar Muktai (2026) Full Marathi Movie  | UCp_OXCIlgEgZNotbFLfXhmg |
 | MB Films India @mbfilms_india | gu | 6 | 25K | 236K | IN | ભવ ભવ ના ભેરુ   Bhav Bhav Na Bheru   Superhit Guja; Dada Khetarpal   દાદા ખેતરપાલ   ક્લાસિક ગુજરાતી ફિ; Jai Khodiyar Maa   જય ખોડિયાર મા   Classic Gujarat | UCLcuaEjSzPa34Wx3lzUv7XQ |
 | GOD MOVIE PREMIER @godanil2026 | gu | 6 | 462K | 1K | IN | Duniya Jale To Jale HD Movies 2025; Maa Baap Na Aashirwad; O Gori Meto Dil Thi Bandhi Preet Full Movie | UCh2VPfABovJwmajiPANRnPw |
@@ -377,3 +378,5 @@ Checked 2026-11-30. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Viralshorts13 @viralshortsm13 | pa | 1 | 4.8M | 9K |  | New Punjabi Movies 2023 Full Movie _ Latest Punjab | UC8mU4NWqFRvzIxSV8Pay0XQ |
 | Unknown Info @unknowninfo-26 | bn | 1 | 703K | 1K | BD | Tomar Jonno Mon | UCmoyrpu_Ug09lebVEvqBs1w |
 | SS VIRAL TUBE @ssviraltube | bn | 1 | 239K | 2K | IN | Bachchan (বচ্চন) Bengali full movie 2025 | UCrbKrILYH5toYblD1kbiU2g |
+| Prince Lalon @princelalon1m | bn | 1 | 39K | 2K |  | 100% Love Full Movie 💗 | UCJaFT4OubZjYIIwP8BXcuCQ |
+| DeeptoPlay @deeptoplay | bn | 1 | 997K | 105K | BD | MAYA | UCpkoNsRHi8QjCmXle5zL1Jg |
