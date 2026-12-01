@@ -1,7 +1,9 @@
-# User reports - 2026-11-30
+# User reports - 2026-12-01
 
-121 reports, newest first.
+123 reports, newest first.
 
+- **Scene** - Also in another language (2026-12-01; android) [audio: te]
+- **Scene** - Also in another language (2026-11-30; Tamil, ios) [audio: ta]
 - **Scene** - Also in another language (2026-11-30; android) [audio: te]
 - **Enemy Of The Smuggler** - Also in another language (2026-11-30; Tamil, android) [audio: te]
 - **Premistunnaa** - Also in another language (2026-11-30; Telugu, android) [audio: te]
