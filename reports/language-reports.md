@@ -1,11 +1,12 @@
 # Language reports - 2026-12-01
 
-66 "also in another language" reports; 2 agreeing reports add a language.
+68 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Scene (movie:1402181) +te from 2 reports
+- none
 
 ## Waiting for more reports
+- Scene (movie:1402181) +ta: 1/2
 - Enemy Of The Smuggler (movie:1800255) +te: 1/2
 - Premistunnaa (movie:1579304) +te: 1/2
 - Hanuman Ansh (movie:1709391) +kn: 1/2
