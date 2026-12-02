@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-01",
+ "_ran": "2026-12-02",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6120,5 +6120,53 @@
   "views": 0,
   "sample": [],
   "found": "2026-12-01"
+ },
+ "UC5oehLD1DWEa4ErAa7h9f9Q": {
+  "id": "UC5oehLD1DWEa4ErAa7h9f9Q",
+  "name": "Mini Movie",
+  "handle": "@minimovieangeldigital",
+  "subs": 2400000,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 6,
+  "views": 56597,
+  "sample": [
+   "Jyoti",
+   "Paapi",
+   "Kaal"
+  ],
+  "found": "2026-12-02"
+ },
+ "UCh7chdVHhcQmzQgZopUrbxQ": {
+  "id": "UCh7chdVHhcQmzQgZopUrbxQ",
+  "name": "Ultra 4K Movies",
+  "handle": "@ultramovies4k",
+  "subs": 2480000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 196,
+  "views": 116210423,
+  "sample": [
+   "KARAN ARJUN 1995 Action Full Movie 4K",
+   "NAYANTHARA'S New South Blockbuster ANNAPOORANI 202",
+   "VARUN DHAWAN's Superhit Action MAIN TERA HERO 2014"
+  ],
+  "found": "2026-12-02"
+ },
+ "UCF_Po6XJ_vgQuCNIkIMtlKg": {
+  "id": "UCF_Po6XJ_vgQuCNIkIMtlKg",
+  "name": "Punjaab Updates",
+  "handle": "@punjaabupdates",
+  "subs": 1390,
+  "country": "",
+  "langs": "pa",
+  "movies": 4,
+  "views": 423469,
+  "sample": [
+   "Mitti Wajaan Maardi I Full Punjabi Movie _ Harbhaj",
+   "Asan Nu Maan Watna Da (2004) Harbhajan Maan",
+   "Jag Jeoundeyan De Mele"
+  ],
+  "found": "2026-12-02"
  }
 }

@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-01. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-02. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Checked 2026-12-01. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Film City HD @filmcityhd | pa | 198 | 69.3M | 4.2M | IN | Karan Arjun (1995) Shah Rukh Khan & Salman Khan – ; Kaho Naa.. Pyaar Hai (2000) - Superhit Hindi Movie; Saugandh (1991) Akshay Kumar – Hindi Full Movie | UCmly8yFk82bDeWrPMm2HInA |
 | Shaandaar Movies @shaandaarmovies | mr | 197 | 18.6M | 963K | IN | ये फिल्म आज भी सबके रोंगटे खड़े कर देती है! ⚡ Meet; 💥 Mithun Chakraborty की सुपरहिट Comedy Movie; 😨 ऐसी डरावनी फिल्म जो नींद उड़ा दे | UCEg02ZyLQ-K0Goz6Lmezgcg |
 | Jordaar Movies @jordaarmovies | bn | 196 | 102.3M | 1.2M | IN | Middle Class; Tamannaah Super Hit Telugu Horror Thriller FULL HD; #Single | UC-Cr9d3RRxPWFAd2ALXGfWQ |
+| Ultra 4K Movies @ultramovies4k | pa | 196 | 116.2M | 2.5M | IN | KARAN ARJUN 1995 Action Full Movie 4K; NAYANTHARA'S New South Blockbuster ANNAPOORANI 202; VARUN DHAWAN's Superhit Action MAIN TERA HERO 2014 | UCh7chdVHhcQmzQgZopUrbxQ |
 | Dumdar HD Movies @dumdarhdmovies | mr | 193 | 159.9M | 1.6M |  | Superhit Hindi Dubbed Blockbuster Action Romantic ; South Hindi Dubbed Action Romantic Movie Full HD 1; New Movie 2026 Superhit (HD) Blockbuster South Ind | UCjbDr8EBDdGq9cOGXNf9z2Q |
 | South Dub Marathi @southdubmarathi | mr | 187 | 2.0M | 19K |  | जंगलराज (JUNGLERAAJ) : एक भयंकर सत्य; अशी थ्रिलर-सस्पेन्स की तुमची झोप उडेल: एक छोटं दुक; गुप्तहेर : रहस्यमय खुनाचा तपास | UCbWTlW10VIoQj0_HH4wyCGQ |
 | Ultra Talkies @अलटराटॉकीज | mr | 184 | 23.6M | 297K | IN | Mrs. Sarpanch Bai (मिसेस सरपंच बाई); Delivery Boy (डिलिव्हरी बॉय); Better Half Chi Love Story(2025) | UCPM7Xibv2B5RFv7KR-JZ4ag |
@@ -227,6 +228,7 @@ Checked 2026-12-01. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Bangla movie  @banglamovie-n8c | bn | 6 | 7.6M | 14K | BD | 🎬 Abhimaan (2016) Full Movie HD; Bachchan(বচ্চন)(2014) Full Movie HD; Boss (2013) Full Movie in Bangla | UCweY0yu9tWU5o41VL2AO4Bg |
 | Mega Movie Box  @megamoviebox0 | pa | 6 | 9.5M | 29K | IN | New Punjabi Movies 2025; New Punjabi Movies 2025; New Punjabi Movies 2025 | UC3wjEztUrEfYJyRIhfyIO5A |
 | GrandScreen Cinema @grandscreencinema-d1y | pa | 6 | 373K | 517 |  | Jattave; Badlam; Rajpath | UCtWTTzNgJugtqry_89nWpoA |
+| Mini Movie @minimovieangeldigital | bn | 6 | 57K | 2.4M | IN | Jyoti; Paapi; Kaal | UC5oehLD1DWEa4ErAa7h9f9Q |
 | Mirchi Kolkata @mirchikolkata1391 | bn | 5 | 2.4M | 8K | IN | Byomkesh Phire Elo [2014]; Bengali Byomkesh Bakshi 2010; Feluda | UCPR-pTHJ6hwiIyERRuZcRDQ |
 | MovieVerse 2.0 @movieverse2.0-m | bn | 5 | 583K | 3K | BD | Dev & Subhashree New Movie 2026; DeSu7 (2026) Bengali Full Movie; Deva (দেবা) | UCNKumz8o0_RM0x9uCePqs5Q |
 | White Hill Entertainment @whitehillentertainment | pa | 5 | 1.4M | 2.5M | IN | Ardab Mutiyaran (Full Movie) Sonam Bajwa; JIND MAHI (FULL MOVIE) HINDI DUBBED; SHAREEK 2 (Full Movie) | UCuMDOGECl2CBEe02-k2bi_A |
@@ -259,6 +261,7 @@ Checked 2026-12-01. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | ScreenX @movielover9-c7i | bn | 4 | 588K | 1K |  | Asur (2020) Bengali Full Movie; আমি সুভাষ বলছি; Dui prithibi Full movie in bengali 🔥 | UCIsYfsQfryJ9X-0Hi1KfcCA |
 | Just Punjabi @justpunjabi | pa | 4 | 1.6M | 658K | IN | New Punjabi Full Movie 2026; Carry On Jatta 2 G Full Movie; ਗੁਰੂ ਦਿਆਂ ਲਾਲਾਂ  l Guru Deyan Lalan l Char Sahibza | UCNSmgU-V9kMcfPMpsMacOvA |
 | Shrawani Studio @rushisindhup | mr | 4 | 771K | 4K | IN | ती रात्र (Ti Ratr); गिऱ्हाण (Girhan) Superhit Marathi Movie; Chhayamrug ( छायामृग ) New Marathi Full Movie | UCPOlT1ovGVz8YtRM9ds68aQ |
+| Punjaab Updates @punjaabupdates | pa | 4 | 423K | 1K |  | Mitti Wajaan Maardi I Full Punjabi Movie _ Harbhaj; Asan Nu Maan Watna Da (2004) Harbhajan Maan; Jag Jeoundeyan De Mele | UCF_Po6XJ_vgQuCNIkIMtlKg |
 | Grey Matter. @nobody6377 | bn | 3 | 243K | 191 | IN | Meghnadbodh Rohoshyo (2017) 720p HDRip Full movie; Byomkesh Bakshi - Kohen Kobi Kalidas (Full Movie); Kapurush 1965 Movie of Satyajit Ray   কাপুরুষ ১৯৬৫ | UCE64nTPTHOwCH5yO7Kd8zOg |
 | Faijan Cinema Zone @faijan_payak | gu | 3 | 74K | 182 | IN | Locha Lapsi; SAHEB Gujarati Best Movie; JAAT ~ Sunny Deol New Released Action Hindi Movies | UCYWZMtU_iMawMvJJwjsvvXA |
 | Zio Recaps @ziorecaps | bn | 3 | 4.8M | 8K | BD | তিন বন্ধু প্রেম করতে গিয়ে জড়িয়ে পড়ল বিয়ের মহা; Born in a Magical World With No Magic? His Story W; Rimuru vs Eastern Empire! The Biggest War in Tensu | UC5CniiDQEWWCWU36wp8zrTQ |

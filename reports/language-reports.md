@@ -1,12 +1,13 @@
-# Language reports - 2026-12-01
+# Language reports - 2026-12-02
 
-68 "also in another language" reports; 2 agreeing reports add a language.
+71 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- none
+- Scene (movie:1402181) +ta from 2 reports
 
 ## Waiting for more reports
-- Scene (movie:1402181) +ta: 1/2
+- Podarillu (tv:322484) +te: 1/2
+- Itllu Arjuna (movie:1440539) +te: 1/2
 - Enemy Of The Smuggler (movie:1800255) +te: 1/2
 - Premistunnaa (movie:1579304) +te: 1/2
 - Hanuman Ansh (movie:1709391) +kn: 1/2
