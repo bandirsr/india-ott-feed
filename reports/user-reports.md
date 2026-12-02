@@ -1,7 +1,11 @@
-# User reports - 2026-12-01
+# User reports - 2026-12-02
 
-123 reports, newest first.
+127 reports, newest first.
 
+- **Podarillu** - Also in another language (2026-12-01; Telugu, android) [audio: te]
+- **Rajes** - Missing title (2026-12-01; Telugu, on Telugu, android) - 37732736
+- **Scene** - Also in another language (2026-12-01; ios) [audio: ta]
+- **Itllu Arjuna** - Also in another language (2026-12-01; Telugu, android) [audio: te]
 - **Scene** - Also in another language (2026-12-01; android) [audio: te]
 - **Scene** - Also in another language (2026-11-30; Tamil, ios) [audio: ta]
 - **Scene** - Also in another language (2026-11-30; android) [audio: te]
