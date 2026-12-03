@@ -1,19 +1,21 @@
 # Language reports - 2026-12-03
 
-71 "also in another language" reports; 2 agreeing reports add a language.
+78 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- none
+- Itllu Arjuna (movie:1440539) +te from 2 reports
+- Thella Kaagitham (movie:1456196) +te from 2 reports
 
 ## Waiting for more reports
+- Aaru Aanugal (movie:1805385) +te: 1/2
+- Agadha (movie:1747034) +te: 1/2
+- Agadha (movie:1747034) +kn: 1/2
 - Podarillu (tv:322484) +te: 1/2
-- Itllu Arjuna (movie:1440539) +te: 1/2
 - Enemy Of The Smuggler (movie:1800255) +te: 1/2
 - Premistunnaa (movie:1579304) +te: 1/2
 - Hanuman Ansh (movie:1709391) +kn: 1/2
 - Enemy Of The Smuggler (movie:1800255) +ta: 1/2
 - Chhota Bheem and Hanuman (movie:256863) +hi: 1/2
-- Thella Kaagitham (movie:1456196) +te: 1/2
 - Kla Kla Klee Klee Nazriya Thirinjunookki (movie:1722975) +kn: 1/2
 - Salliyargal (movie:1398084) +te: 1/2
 - Chef Mantra Project USA (tv:334527) +te: 1/2
