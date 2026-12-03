@@ -1,9 +1,9 @@
-# Language reports - 2026-12-02
+# Language reports - 2026-12-03
 
 71 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Scene (movie:1402181) +ta from 2 reports
+- none
 
 ## Waiting for more reports
 - Podarillu (tv:322484) +te: 1/2

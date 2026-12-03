@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-02",
+ "_ran": "2026-12-03",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6168,5 +6168,194 @@
    "Jag Jeoundeyan De Mele"
   ],
   "found": "2026-12-02"
+ },
+ "UCGI4qzMSslwhjGW9bi-3sQg": {
+  "id": "UCGI4qzMSslwhjGW9bi-3sQg",
+  "name": "SA2 Cute Music",
+  "handle": "@sa2cutemusic",
+  "subs": 4560,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 9,
+  "views": 1831780,
+  "sample": [
+   "Bhai Jaan Elo Re",
+   "Ki Kore Toke Bolbo [Bengali] Full Movie",
+   "Bidrohi (2023) Bengali Full Movie"
+  ],
+  "found": "2026-12-03"
+ },
+ "UCh87hjjOt223SEm-s_Hxu5Q": {
+  "id": "UCh87hjjOt223SEm-s_Hxu5Q",
+  "name": "MT Mohin ",
+  "handle": "@mtmohin0",
+  "subs": 3400,
+  "country": "",
+  "langs": "bn",
+  "movies": 5,
+  "views": 1700849,
+  "sample": [
+   "Shatru",
+   "Ogo Bideshini",
+   "Satrur Mokabila"
+  ],
+  "found": "2026-12-03"
+ },
+ "UCFKh_wQP_PhBMYIcVBiYmKA": {
+  "id": "UCFKh_wQP_PhBMYIcVBiYmKA",
+  "name": "NTV Bangla Movie",
+  "handle": "@ntvbanglamovie",
+  "subs": 2500000,
+  "country": "US",
+  "langs": "bn",
+  "movies": 127,
+  "views": 82756646,
+  "sample": [
+   "বাবা যাত্রী ছেলে রিক্সাওয়ালা",
+   "সন্তান নিয়ে বিয়ে",
+   "Hridoy Sudhu Tomar Jonno (হৃদয় শুধু তোমার জন্য)"
+  ],
+  "found": "2026-12-03"
+ },
+ "UC9N-kfzpMM_Dckoa1UCBfUg": {
+  "id": "UC9N-kfzpMM_Dckoa1UCBfUg",
+  "name": "Marathi Filmy Tadka",
+  "handle": "@marathifilmytadka",
+  "subs": 1150,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 3,
+  "views": 37477,
+  "sample": [
+   "AAPDI THAAPDI",
+   "आठवा रंग प्रेमाचा",
+   "राक्षस"
+  ],
+  "found": "2026-12-03"
+ },
+ "UC0-8a5H4azXBXbJ-QfShzTg": {
+  "id": "UC0-8a5H4azXBXbJ-QfShzTg",
+  "name": "RDC Marathi Blockbuster",
+  "handle": "@rdcmarathiblockbuster",
+  "subs": 1670,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 2,
+  "views": 642281,
+  "sample": [
+   "LUCK DOWN BE POSITIVE (2026) - Ankush Chaudhari & ",
+   "AAPDI THAAPDI (2026) - Shreyas Talpade & Mukta Bar"
+  ],
+  "found": "2026-12-03"
+ },
+ "UC1ad_DlsXOEYDRSonjofpMQ": {
+  "id": "UC1ad_DlsXOEYDRSonjofpMQ",
+  "name": "RDC Marathi Movies",
+  "handle": "@rdcmarathimovies",
+  "subs": 3800,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 4,
+  "views": 115877,
+  "sample": [
+   "LUCK DOWN BE POSITIVE (2026) - Ankush Chaudhari & ",
+   "RAKSHAS",
+   "AATHAVA RANG PREMACHA (2022)"
+  ],
+  "found": "2026-12-03"
+ },
+ "UC3-CtM07KvJK8yh1V1i0c0Q": {
+  "id": "UC3-CtM07KvJK8yh1V1i0c0Q",
+  "name": "Marathi Pictures",
+  "handle": "@marathipicturesofficial",
+  "subs": 1930,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 4,
+  "views": 346743,
+  "sample": [
+   "CARRY ON MARATHA\" - Gashmeer Mahajani & Kashmira K",
+   "RAAKSHAS (2026) - Sai Tamhankar & Sharad Kelkar",
+   "FREE HIT DANKA (2026) - New Superhit Marathi Full "
+  ],
+  "found": "2026-12-03"
+ },
+ "UCHQ9wTdjnOjgVMwTnMwVlDA": {
+  "id": "UCHQ9wTdjnOjgVMwTnMwVlDA",
+  "name": "MY Bollywood Media . 2.4M views.3 hours ago…",
+  "handle": "@mybollymedia2025",
+  "subs": 459,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 11,
+  "views": 108756,
+  "sample": [
+   "Ved Marathi Movie",
+   "Krantijyoti Vidyalay full Marathi Movie",
+   "Jayanti 2 Marathi Movie"
+  ],
+  "found": "2026-12-03"
+ },
+ "UCAU50gFYadu8mGn6mfH6qYA": {
+  "id": "UCAU50gFYadu8mGn6mfH6qYA",
+  "name": "Movie Box Entertainment",
+  "handle": "@movieboxentertainment-i7r",
+  "subs": 40200,
+  "country": "",
+  "langs": "pa",
+  "movies": 14,
+  "views": 10659243,
+  "sample": [
+   "New Punjabi Movies 2024",
+   "Punjabi Movies 2025 Full Movie",
+   "New Punjabi Movies 2025"
+  ],
+  "found": "2026-12-03"
+ },
+ "UCYEJZAPmeycPHt_BEDiF0EA": {
+  "id": "UCYEJZAPmeycPHt_BEDiF0EA",
+  "name": "Simbalz Entertainment",
+  "handle": "@simbalzentertainment",
+  "subs": 199000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 1,
+  "views": 4884405,
+  "sample": [
+   "Any How Mitti Pao (Full Movie) Harish Verma"
+  ],
+  "found": "2026-12-03"
+ },
+ "UCGb0U_BJqWFhj-AYM36HqXA": {
+  "id": "UCGb0U_BJqWFhj-AYM36HqXA",
+  "name": "Nonstop Entertainment Series",
+  "handle": "@nonstopentertainmentseries",
+  "subs": 8790,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 3,
+  "views": 237664,
+  "sample": [
+   "Welcome To Jungle Bhoot Uncle",
+   "Mittran Da Challeya Truck Ni",
+   "Daddy Ji Bhoot"
+  ],
+  "found": "2026-12-03"
+ },
+ "UCAcoqKOKDMTW4h4tRaZdT1w": {
+  "id": "UCAcoqKOKDMTW4h4tRaZdT1w",
+  "name": "Gurchet Chitarkar",
+  "handle": "@gurchetchitarkarofficial",
+  "subs": 656000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 16,
+  "views": 4891938,
+  "sample": [
+   "KUTT KALESH",
+   "8 SALIYAN PART - 3 (Full Movie)",
+   "KUTT KALESH 03 - ਕੁੱਟ ਕਲੇਸ਼ 03"
+  ],
+  "found": "2026-12-03"
  }
 }
