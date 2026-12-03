@@ -1,7 +1,15 @@
-# User reports - 2026-12-02
+# User reports - 2026-12-03
 
-127 reports, newest first.
+135 reports, newest first.
 
+- **Aakali Rajyam** - Also in another language (2026-12-03; Telugu, android) [audio: te]
+- **Itllu Arjuna** - Also in another language (2026-12-03; Telugu, android) [audio: te]
+- **Aaru Aanugal** - Also in another language (2026-12-03; android) [audio: te]
+- **Jailer 2** - Also in another language (2026-12-03; android) [audio: te]
+- **Agadha** - Also in another language (2026-12-02; Telugu, android) [audio: te,kn]
+- **Ranabaali** - Also in another language (2026-12-02; Telugu, android) [audio: te]
+- **Scene** - Also in another language (2026-12-02; android) [audio: te]
+- **Thella Kaagitham** - Also in another language (2026-12-02; web) [audio: te]
 - **Podarillu** - Also in another language (2026-12-01; Telugu, android) [audio: te]
 - **Rajes** - Missing title (2026-12-01; Telugu, on Telugu, android) - 37732736
 - **Scene** - Also in another language (2026-12-01; ios) [audio: ta]
