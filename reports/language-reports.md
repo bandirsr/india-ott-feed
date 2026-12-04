@@ -1,10 +1,9 @@
-# Language reports - 2026-12-03
+# Language reports - 2026-12-04
 
 78 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Itllu Arjuna (movie:1440539) +te from 2 reports
-- Thella Kaagitham (movie:1456196) +te from 2 reports
+- none
 
 ## Waiting for more reports
 - Aaru Aanugal (movie:1805385) +te: 1/2

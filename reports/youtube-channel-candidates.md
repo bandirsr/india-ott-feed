@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-03. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-04. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -73,6 +73,7 @@ Checked 2026-12-03. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Bengali Entertainment @bengalientertainmenmt | bn | 71 | 3.5M | 1.1M | IN | প্রতারক; দেবীপক্ষ ধামাকা; Ei Ghar Ei Sansar | UCwUeUkUg4i1Jtl9pkP7P_Ig |
 | Movies Pitara @moviespitara-v8c | pa | 71 | 2.8M | 4K | CR | (Pind Da Sherni -2)  Diljit Dosanjh, Neeru Bajwa G; New Punjabi Movie 2026; New Punjabi Movie - Singh vs Kaur 2 - Gippy Grewal | UCTquCQ0cFA1iaLSMTLf5LZg |
 | Punjabi Movies @punjabimovies-zp2gm | pa | 70 | 3.0M | 142K | IN | Guddiyan Patole (Full Movie); Pai Gae Kaleje Thand; Carry On Jatta (Full Movie) | UCoJGAE4OsXl2aP76m65jL9w |
+| Family Movie @familymovie-m5h | gu | 70 | 13.4M | 1.1M | IN | TULSI VIVAH I तुलसी विवाह I FULL MOVIE I SANJANA P; SAAS BHI KABHI BAHU THI; GAREEB BETI KE AMEER SASURAL I गरीब बेटी के अमीर स | UCQKLcT8uEyGIsodvdCHJHxg |
 | ECHO FILMS @echofilmss | bn | 68 | 13.1M | 3.5M | IN | Moner Manush (মনের মানুষ); Bruce Lee – The Fighter; Tumi Je Amar (তুমি যে আমার) Full Movie | UCq6Is0J4GbitiJshgV9Kjvw |
 | Taal Tanda Studio @taaltandastudio | pa | 68 | 76.0M | 93K | IN | EPIC Full Movie 2026; AMEEN; Soorma 2026 Full Movie Hindi | UC6ATZdWcnuVff_MjSZGq31A |
 | Movie Magic @moviemagic-re9xf | pa | 67 | 9.5M | 141K | IN | Punjabi Canada Aagye Oye( Full Movie) Rakhri Speci; Dil Diyan Gallan (Full Movie); Apna Chulha | UCtGc_IUz4hdXZySSWX42IWQ |
@@ -270,6 +271,8 @@ Checked 2026-12-03. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Punjaab Updates @punjaabupdates | pa | 4 | 423K | 1K |  | Mitti Wajaan Maardi I Full Punjabi Movie _ Harbhaj; Asan Nu Maan Watna Da (2004) Harbhajan Maan; Jag Jeoundeyan De Mele | UCF_Po6XJ_vgQuCNIkIMtlKg |
 | RDC Marathi Movies @rdcmarathimovies | mr | 4 | 116K | 4K | IN | LUCK DOWN BE POSITIVE (2026) - Ankush Chaudhari & ; RAKSHAS; AATHAVA RANG PREMACHA (2022) | UC1ad_DlsXOEYDRSonjofpMQ |
 | Marathi Pictures @marathipicturesofficial | mr | 4 | 347K | 2K | IN | CARRY ON MARATHA" - Gashmeer Mahajani & Kashmira K; RAAKSHAS (2026) - Sai Tamhankar & Sharad Kelkar; FREE HIT DANKA (2026) - New Superhit Marathi Full  | UC3-CtM07KvJK8yh1V1i0c0Q |
+| Purification @purification101 | bn | 4 | 800K | 1K | BD | Nater Guru   নাটের গুরু   Jeet, Koel Mollick    Ko; তুমি আসবে বলে; Sultan The Saviour Movie Bangla সুলতান মুভি। jeet। | UCsag-aOSADcTLdJRdj7HWtQ |
+| Md Mainuddin @mdmainuddin-q6b9y | bn | 4 | 2.4M | 4K |  | Khoka 420 (খোকা ৪২০); Khoka Babu; Priyotoma | UCyOXw2MxlnwLy03ZrLNMXcQ |
 | Grey Matter. @nobody6377 | bn | 3 | 243K | 191 | IN | Meghnadbodh Rohoshyo (2017) 720p HDRip Full movie; Byomkesh Bakshi - Kohen Kobi Kalidas (Full Movie); Kapurush 1965 Movie of Satyajit Ray   কাপুরুষ ১৯৬৫ | UCE64nTPTHOwCH5yO7Kd8zOg |
 | Faijan Cinema Zone @faijan_payak | gu | 3 | 74K | 182 | IN | Locha Lapsi; SAHEB Gujarati Best Movie; JAAT ~ Sunny Deol New Released Action Hindi Movies | UCYWZMtU_iMawMvJJwjsvvXA |
 | Zio Recaps @ziorecaps | bn | 3 | 4.8M | 8K | BD | তিন বন্ধু প্রেম করতে গিয়ে জড়িয়ে পড়ল বিয়ের মহা; Born in a Magical World With No Magic? His Story W; Rimuru vs Eastern Empire! The Biggest War in Tensu | UC5CniiDQEWWCWU36wp8zrTQ |
@@ -295,6 +298,9 @@ Checked 2026-12-03. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | SHF TV BD @shf_tv_bd | bn | 3 | 3.6M | 26K | BD | Ki Kore Toke Bolbo Full Movie HD; সঙ্গী (2003); FREE FIRE LIVE STREAM | UCUOnp_g5UqalasfAFnmHcgw |
 | Marathi Filmy Tadka @marathifilmytadka | mr | 3 | 37K | 1K | IN | AAPDI THAAPDI; आठवा रंग प्रेमाचा; राक्षस | UC9N-kfzpMM_Dckoa1UCBfUg |
 | Nonstop Entertainment Series @nonstopentertainmentseries | pa | 3 | 238K | 9K | IN | Welcome To Jungle Bhoot Uncle; Mittran Da Challeya Truck Ni; Daddy Ji Bhoot | UCGb0U_BJqWFhj-AYM36HqXA |
+| Vishal Movies @vishalmovies7760 | mr | 3 | 44K | 21 |  | Latest Marathi Movie; I'm Game Full Movie In Hindi; KURVI (2026) Thalapathy Vijay | UCWU-jbnLBBotYr8hkbWKPwA |
+| sumit.chaudhary. @chaudhary.sumit.x | pa | 3 | 323K | 1K | IN | Mr. & Mrs. 420 Return full movie (2018) in punjabi; Singh vs Kaur full movie (2013) in punjabi; Medal new punjabi movie (2023) in full HD quality  | UCCGIsMKvLAh_OuohGPU0Rsw |
+| API Indian Movie Hub @apiindianmoviehub | gu | 3 | 527K | 74K | IN | खुश राज; અગિયાર; ഹാപ്പി రాజ్ | UCV60DDM_rBGyxA08ViYwwMw |
 | Bangla films @banglafilms-s8r | bn | 2 | 427K | 880 |  | Mon Je Kore Uru Uru (2010) Bengali full move Kolka; Prem amar bangla full move (2009) romantic move so | UCP-CpGwYAZiNyieYEYwf1yQ |
 | Habijabi Talkies @habijabitalkies | bn | 2 | 2.9M | 10K |  | Suryatapa (1965) - Bengali Cinema । Story, Context; Mayamriga (মায়ামৃগ) | UCaEXLZuvHdkKoLB8hderftQ |
 | EpicFlicks🎬 @illuminatii22 | mr | 2 | 55K | 46 |  | Ti Sadhya Kay Karte Marathi Full Movie; Chi Va Chi Sau Ka | UCP7Q7PtQUWIVlpjHayKWOrA |
@@ -395,3 +401,6 @@ Checked 2026-12-03. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Prince Lalon @princelalon1m | bn | 1 | 39K | 2K |  | 100% Love Full Movie 💗 | UCJaFT4OubZjYIIwP8BXcuCQ |
 | DeeptoPlay @deeptoplay | bn | 1 | 997K | 105K | BD | MAYA | UCpkoNsRHi8QjCmXle5zL1Jg |
 | Simbalz Entertainment @simbalzentertainment | pa | 1 | 4.9M | 199K | IN | Any How Mitti Pao (Full Movie) Harish Verma | UCYEJZAPmeycPHt_BEDiF0EA |
+| Noman Cration 2.0 @nomancration | bn | 1 | 388K | 3K |  | Dhumketu Bengali full movie | UCSU_AwiyP05nX6jtzUhhosw |
+| comedy sketch  @abdulrehman-bs1gi | pa | 1 | 92K | 88 |  | Ardab Mutiyaran (Full Punjabi Movie) | UC0n-qYKaD_mAnmvvfbT9t2A |
+| MP3 UK @mp3uk | pa | 1 | 633K | 1.1M | GB | Soch Toh Parey (Full Movie) - Dheeraj Kumar | UCKg-kKxF7DghZO-99F-n7ow |

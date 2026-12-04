@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-03",
+ "_ran": "2026-12-04",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6357,5 +6357,143 @@
    "KUTT KALESH 03 - ਕੁੱਟ ਕਲੇਸ਼ 03"
   ],
   "found": "2026-12-03"
+ },
+ "UCSU_AwiyP05nX6jtzUhhosw": {
+  "id": "UCSU_AwiyP05nX6jtzUhhosw",
+  "name": "Noman Cration 2.0",
+  "handle": "@nomancration",
+  "subs": 3150,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 387622,
+  "sample": [
+   "Dhumketu Bengali full movie"
+  ],
+  "found": "2026-12-04"
+ },
+ "UCsag-aOSADcTLdJRdj7HWtQ": {
+  "id": "UCsag-aOSADcTLdJRdj7HWtQ",
+  "name": "Purification",
+  "handle": "@purification101",
+  "subs": 1290,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 4,
+  "views": 800299,
+  "sample": [
+   "Nater Guru   নাটের গুরু   Jeet, Koel Mollick    Ko",
+   "তুমি আসবে বলে",
+   "Sultan The Saviour Movie Bangla সুলতান মুভি। jeet।"
+  ],
+  "found": "2026-12-04"
+ },
+ "UCyOXw2MxlnwLy03ZrLNMXcQ": {
+  "id": "UCyOXw2MxlnwLy03ZrLNMXcQ",
+  "name": "Md Mainuddin",
+  "handle": "@mdmainuddin-q6b9y",
+  "subs": 3720,
+  "country": "",
+  "langs": "bn",
+  "movies": 4,
+  "views": 2436234,
+  "sample": [
+   "Khoka 420 (খোকা ৪২০)",
+   "Khoka Babu",
+   "Priyotoma"
+  ],
+  "found": "2026-12-04"
+ },
+ "UCWU-jbnLBBotYr8hkbWKPwA": {
+  "id": "UCWU-jbnLBBotYr8hkbWKPwA",
+  "name": "Vishal Movies",
+  "handle": "@vishalmovies7760",
+  "subs": 21,
+  "country": "",
+  "langs": "mr",
+  "movies": 3,
+  "views": 43570,
+  "sample": [
+   "Latest Marathi Movie",
+   "I'm Game Full Movie In Hindi",
+   "KURVI (2026) Thalapathy Vijay"
+  ],
+  "found": "2026-12-04"
+ },
+ "UC0n-qYKaD_mAnmvvfbT9t2A": {
+  "id": "UC0n-qYKaD_mAnmvvfbT9t2A",
+  "name": "comedy sketch ",
+  "handle": "@abdulrehman-bs1gi",
+  "subs": 88,
+  "country": "",
+  "langs": "pa",
+  "movies": 1,
+  "views": 92425,
+  "sample": [
+   "Ardab Mutiyaran (Full Punjabi Movie)"
+  ],
+  "found": "2026-12-04"
+ },
+ "UCKg-kKxF7DghZO-99F-n7ow": {
+  "id": "UCKg-kKxF7DghZO-99F-n7ow",
+  "name": "MP3 UK",
+  "handle": "@mp3uk",
+  "subs": 1070000,
+  "country": "GB",
+  "langs": "pa",
+  "movies": 1,
+  "views": 632625,
+  "sample": [
+   "Soch Toh Parey (Full Movie) - Dheeraj Kumar"
+  ],
+  "found": "2026-12-04"
+ },
+ "UCCGIsMKvLAh_OuohGPU0Rsw": {
+  "id": "UCCGIsMKvLAh_OuohGPU0Rsw",
+  "name": "sumit.chaudhary.",
+  "handle": "@chaudhary.sumit.x",
+  "subs": 1200,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 3,
+  "views": 322712,
+  "sample": [
+   "Mr. & Mrs. 420 Return full movie (2018) in punjabi",
+   "Singh vs Kaur full movie (2013) in punjabi",
+   "Medal new punjabi movie (2023) in full HD quality "
+  ],
+  "found": "2026-12-04"
+ },
+ "UCQKLcT8uEyGIsodvdCHJHxg": {
+  "id": "UCQKLcT8uEyGIsodvdCHJHxg",
+  "name": "Family Movie",
+  "handle": "@familymovie-m5h",
+  "subs": 1120000,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 70,
+  "views": 13416645,
+  "sample": [
+   "TULSI VIVAH I तुलसी विवाह I FULL MOVIE I SANJANA P",
+   "SAAS BHI KABHI BAHU THI",
+   "GAREEB BETI KE AMEER SASURAL I गरीब बेटी के अमीर स"
+  ],
+  "found": "2026-12-04"
+ },
+ "UCV60DDM_rBGyxA08ViYwwMw": {
+  "id": "UCV60DDM_rBGyxA08ViYwwMw",
+  "name": "API Indian Movie Hub",
+  "handle": "@apiindianmoviehub",
+  "subs": 74100,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 3,
+  "views": 527392,
+  "sample": [
+   "खुश राज",
+   "અગિયાર",
+   "ഹാപ്പി రాజ్"
+  ],
+  "found": "2026-12-04"
  }
 }
