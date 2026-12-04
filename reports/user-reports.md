@@ -1,7 +1,10 @@
-# User reports - 2026-12-03
+# User reports - 2026-12-04
 
-135 reports, newest first.
+138 reports, newest first.
 
+- **Sunny Di Honey** - Also in another language (2026-12-04; android) [audio: te]
+- **Vadala** - Also in another language (2026-12-04; android) [audio: te]
+- **Hanuman Ansh** - Also in another language (2026-12-03; Telugu, android) [audio: te]
 - **Aakali Rajyam** - Also in another language (2026-12-03; Telugu, android) [audio: te]
 - **Itllu Arjuna** - Also in another language (2026-12-03; Telugu, android) [audio: te]
 - **Aaru Aanugal** - Also in another language (2026-12-03; android) [audio: te]
