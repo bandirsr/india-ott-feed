@@ -1,11 +1,13 @@
 # Language reports - 2026-12-04
 
-78 "also in another language" reports; 2 agreeing reports add a language.
+81 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
 
 ## Waiting for more reports
+- Sunny Di Honey (movie:1636784) +te: 1/2
+- Vadala (movie:1733512) +te: 1/2
 - Aaru Aanugal (movie:1805385) +te: 1/2
 - Agadha (movie:1747034) +te: 1/2
 - Agadha (movie:1747034) +kn: 1/2
