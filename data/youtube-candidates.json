@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-04",
+ "_ran": "2026-12-05",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6495,5 +6495,85 @@
    "ഹാപ്പി రాజ్"
   ],
   "found": "2026-12-04"
+ },
+ "UCVr1IzZSVzOXi7WOrp2stXg": {
+  "id": "UCVr1IzZSVzOXi7WOrp2stXg",
+  "name": "RAJRISHIFILMS",
+  "handle": "@rajrishifilms",
+  "subs": 1510000,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 27,
+  "views": 1778775,
+  "sample": [
+   "Khooni Mahal",
+   "Sampoorna Ramayana",
+   "Roohani Taaqat"
+  ],
+  "found": "2026-12-05"
+ },
+ "UCSxyBU5qkA7KTwERXYHpN-A": {
+  "id": "UCSxyBU5qkA7KTwERXYHpN-A",
+  "name": "Venus Movies Regional",
+  "handle": "@venusmoviesregional",
+  "subs": 4960000,
+  "country": "",
+  "langs": "mr",
+  "movies": 10,
+  "views": 2081025,
+  "sample": [
+   "Lagin Majhya Khandobach",
+   "Yadav Pan Bhandar",
+   "Hero Varrdiwala"
+  ],
+  "found": "2026-12-05"
+ },
+ "UCYYEN55tb3ZKmZVf408aSUg": {
+  "id": "UCYYEN55tb3ZKmZVf408aSUg",
+  "name": "Marathi Superhit Movies",
+  "handle": "@marathisuperhitmovies",
+  "subs": 2100,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 8,
+  "views": 394521,
+  "sample": [
+   "RAAKSHAS (2026)",
+   "HALAL (हलाल) 2026",
+   "CARRY ON MARATHA (HD) Gashmeer Mahajani & Kashmira"
+  ],
+  "found": "2026-12-05"
+ },
+ "UCE7h-P60MA2fubfopI5En2A": {
+  "id": "UCE7h-P60MA2fubfopI5En2A",
+  "name": "Cine Movies Duniya",
+  "handle": "@cinemoviesduniya",
+  "subs": 30100,
+  "country": "AE",
+  "langs": "pa",
+  "movies": 128,
+  "views": 30612891,
+  "sample": [
+   "ANTONY Full Movie In Hindi Dubbed",
+   "DUTY 2026 Full Movie",
+   "MUMBAI FILES 2 - Full Action Movie 2026"
+  ],
+  "found": "2026-12-05"
+ },
+ "UCUT6cUsyfCoT4ppGdLGR3OA": {
+  "id": "UCUT6cUsyfCoT4ppGdLGR3OA",
+  "name": "Desi Movies",
+  "handle": "@desi-moviess",
+  "subs": 5680,
+  "country": "",
+  "langs": "pa",
+  "movies": 3,
+  "views": 2875676,
+  "sample": [
+   "Sher Bagga Full Movie (2022) in Punjabi",
+   "Honsla Rakh (2021) with English Subtitles I Diljit",
+   "Nikka Zaildar 3 (2019) Full Punjabi Movie with Eng"
+  ],
+  "found": "2026-12-05"
  }
 }

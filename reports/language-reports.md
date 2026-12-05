@@ -1,11 +1,12 @@
-# Language reports - 2026-12-04
+# Language reports - 2026-12-05
 
-82 "also in another language" reports; 2 agreeing reports add a language.
+84 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
 
 ## Waiting for more reports
+- Maa Annayya (tv:276043) +te: 1/2
 - Mookuthi Amman 2 (movie:1327835) +ta: 1/2
 - Sunny Di Honey (movie:1636784) +te: 1/2
 - Vadala (movie:1733512) +te: 1/2
