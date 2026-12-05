@@ -1,7 +1,9 @@
-# User reports - 2026-12-04
+# User reports - 2026-12-05
 
-139 reports, newest first.
+141 reports, newest first.
 
+- **Maa Annayya** - Also in another language (2026-12-04; Telugu, android) [audio: te]
+- **Ranabaali** - Also in another language (2026-12-04; Telugu, android) [audio: te]
 - **Mookuthi Amman 2** - Also in another language (2026-12-04; Tamil, android) [audio: ta]
 - **Sunny Di Honey** - Also in another language (2026-12-04; android) [audio: te]
 - **Vadala** - Also in another language (2026-12-04; android) [audio: te]

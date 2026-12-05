@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "languages": [
   {
    "code": "te",
@@ -46,6 +46,14 @@
    "checked": 39,
    "missing": [
     {
+     "id": 656908,
+     "title": "Ramayana: Rise of a Legend",
+     "released": "2026-11-05",
+     "popularity": 54,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1654581,
      "title": "Nayyi Navelli",
      "released": "2026-10-16",
@@ -89,7 +97,7 @@
      "id": 1169537,
      "title": "Batwara 1947",
      "released": "2026-08-13",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -97,7 +105,7 @@
      "id": 1475799,
      "title": "Haiwaan",
      "released": "2026-09-11",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -209,7 +217,7 @@
      "id": 1799668,
      "title": "Dhood (Sandstorm)",
      "released": "2026-10-23",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -217,7 +225,7 @@
      "id": 1738850,
      "title": "Indrajaal",
      "released": "2026-07-24",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -225,14 +233,6 @@
      "id": 1453317,
      "title": "Hari Ka Om",
      "released": "2026-09-18",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1794929,
-     "title": "Doosra",
-     "released": "2026-10-23",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -328,7 +328,7 @@
      "id": 1766110,
      "title": "Pulavar",
      "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
@@ -339,20 +339,6 @@
    "name": "Malayalam",
    "checked": 38,
    "missing": [
-    {
-     "id": 1740967,
-     "title": "Orijinal",
-     "released": "2026-10-23",
-     "popularity": 2,
-     "tmdb": "streaming",
-     "tmdbPlatforms": [
-      "Amazon Prime Video",
-      "Lionsgate Play Apple TV Channel",
-      "Lionsgate Play Amazon Channel",
-      "Amazon Prime Video with Ads",
-      " AP International South Cinema Amazon Channel"
-     ]
-    },
     {
      "id": 1624274,
      "title": "Aaram",
@@ -365,7 +351,7 @@
      "id": 1588472,
      "title": "L&O - Law and Order",
      "released": "2026-09-18",
-     "popularity": 1,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -373,7 +359,7 @@
      "id": 869152,
      "title": "Titans",
      "released": "2026-10-22",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -437,7 +423,7 @@
      "id": 1791863,
      "title": "Aarambham Oru Albaniyo Katha",
      "released": "2026-10-09",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -453,7 +439,7 @@
      "id": 1813886,
      "title": "Geriga",
      "released": "2026-10-30",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -500,7 +486,7 @@
      "id": 1730231,
      "title": "Rakky",
      "released": "2026-07-10",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -508,7 +494,7 @@
      "id": 1744541,
      "title": "Picture",
      "released": "2026-08-07",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -516,7 +502,7 @@
      "id": 1792171,
      "title": "Life Today",
      "released": "2026-08-06",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -651,7 +637,7 @@
      "id": 917372,
      "title": "Daktar Kaku",
      "released": "2026-09-18",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -754,7 +740,7 @@
      "id": 1747479,
      "title": "Jayanti 2",
      "released": "2026-09-11",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -794,7 +780,7 @@
      "id": 1783048,
      "title": "Aali Mothi Shahani",
      "released": "2026-10-02",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -956,7 +942,7 @@
      "id": 1776954,
      "title": "Mitrata",
      "released": "2026-09-25",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
