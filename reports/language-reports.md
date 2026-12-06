@@ -1,11 +1,12 @@
 # Language reports - 2026-12-06
 
-84 "also in another language" reports; 2 agreeing reports add a language.
+85 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
 
 ## Waiting for more reports
+- I'm Game (movie:1250502) +te: 1/2
 - Maa Annayya (tv:276043) +te: 1/2
 - Mookuthi Amman 2 (movie:1327835) +ta: 1/2
 - Sunny Di Honey (movie:1636784) +te: 1/2
