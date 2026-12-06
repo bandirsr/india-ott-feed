@@ -1,7 +1,8 @@
 # User reports - 2026-12-06
 
-141 reports, newest first.
+142 reports, newest first.
 
+- **I'm Game** - Also in another language (2026-12-06; Telugu, android) [audio: te]
 - **Maa Annayya** - Also in another language (2026-12-04; Telugu, android) [audio: te]
 - **Ranabaali** - Also in another language (2026-12-04; Telugu, android) [audio: te]
 - **Mookuthi Amman 2** - Also in another language (2026-12-04; Tamil, android) [audio: ta]
