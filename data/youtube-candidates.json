@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-05",
+ "_ran": "2026-12-06",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6575,5 +6575,141 @@
    "Nikka Zaildar 3 (2019) Full Punjabi Movie with Eng"
   ],
   "found": "2026-12-05"
+ },
+ "UCQgoH8fu9yEGoJY_JS0JtnQ": {
+  "id": "UCQgoH8fu9yEGoJY_JS0JtnQ",
+  "name": "NEXORA 360",
+  "handle": "@nexora360-b6i",
+  "subs": 25,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 1,
+  "views": 10788,
+  "sample": [
+   "Dui Prithibi (দুই পৃথিবী) Full Movie"
+  ],
+  "found": "2026-12-06"
+ },
+ "UCMU5SRj2H-g97hHye56W1TQ": {
+  "id": "UCMU5SRj2H-g97hHye56W1TQ",
+  "name": "Ruhan YT",
+  "handle": "@ruhanyt999",
+  "subs": 2280,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 20,
+  "views": 295983,
+  "sample": [
+   "RAGHU DAKAT 🔥",
+   "Projapoti 2 (প্রজাপতি ২) Bengali Full Movie",
+   "তুমি আসবে বলে"
+  ],
+  "found": "2026-12-06"
+ },
+ "UCpuV4w_ri2HACqnQvp-6o0g": {
+  "id": "UCpuV4w_ri2HACqnQvp-6o0g",
+  "name": "B.",
+  "handle": "@891cz",
+  "subs": 7030,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 28424,
+  "sample": [
+   "Khoka Babu Full Movie"
+  ],
+  "found": "2026-12-06"
+ },
+ "UCJKrntQKrpWZvIHKJQJiAaQ": {
+  "id": "UCJKrntQKrpWZvIHKJQJiAaQ",
+  "name": "Sur Movies Multiplex",
+  "handle": "@surmoviesmultiplex",
+  "subs": 1040000,
+  "country": "",
+  "langs": "mr",
+  "movies": 199,
+  "views": 96694893,
+  "sample": [
+   "Soundarya",
+   "न्यू ब्लॉकबस्टर सुपरहिट हिंदी डब एक्शन मूवी",
+   "Dharmadhikari"
+  ],
+  "found": "2026-12-06"
+ },
+ "UC5ApCHnZY5B0hLzkiTy4eXg": {
+  "id": "UC5ApCHnZY5B0hLzkiTy4eXg",
+  "name": "Balle Balle Cuts",
+  "handle": "@balleballecuts",
+  "subs": 53400,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 2,
+  "views": 364693,
+  "sample": [
+   "Sarbala Ji - 2025",
+   "Moh"
+  ],
+  "found": "2026-12-06"
+ },
+ "UC5tZTH8atIMtgxfTbEmFYbA": {
+  "id": "UC5tZTH8atIMtgxfTbEmFYbA",
+  "name": "Superhit Movies Junction",
+  "handle": "@superhitmoviesjunction",
+  "subs": 706000,
+  "country": "",
+  "langs": "pa",
+  "movies": 176,
+  "views": 250972417,
+  "sample": [
+   "Superhit Hindi Dubbed Blockbuster Action Movie Ful",
+   "Dum The Power Man 3\" Hindi Dubbed Action Movie Ful",
+   "Wanted"
+  ],
+  "found": "2026-12-06"
+ },
+ "UCLlXrZ0xEnoBfdtqyKrkcsg": {
+  "id": "UCLlXrZ0xEnoBfdtqyKrkcsg",
+  "name": "Portugal LPD",
+  "handle": "@portugallpd",
+  "subs": 13300,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 5,
+  "views": 234130,
+  "sample": [
+   "Chal Mera Putt 1 Full Hd Punjabi Movie",
+   "Latest Punjabi Full Movie",
+   "How to start food delivery work"
+  ],
+  "found": "2026-12-06"
+ },
+ "UCAsbVVrOmZpit6EKQ9KmozA": {
+  "id": "UCAsbVVrOmZpit6EKQ9KmozA",
+  "name": "The Maskmen Reaction",
+  "handle": "@themaskmenreaction",
+  "subs": 1040,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 1,
+  "views": 458693,
+  "sample": [
+   "3 Ekka Gujarati Blockbuster Full Movie"
+  ],
+  "found": "2026-12-06"
+ },
+ "UC8136bWD0as1q0gOywpq8Eg": {
+  "id": "UC8136bWD0as1q0gOywpq8Eg",
+  "name": "Jivan Darshan",
+  "handle": "@jivandarshan7",
+  "subs": 86700,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 2,
+  "views": 917862,
+  "sample": [
+   "માનવીની ભવાઈ - ( HD Gujarati Movie) Manavi Ni Bhav",
+   "નવા જોક્સ - ધીરુભાઈ સરવૈયા - દીગુભા ચુડાસમા"
+  ],
+  "found": "2026-12-06"
  }
 }
