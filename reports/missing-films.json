@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "languages": [
   {
    "code": "te",
@@ -34,15 +34,7 @@
      "id": 1794441,
      "title": "Good Time",
      "released": "2026-10-09",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1688459,
-     "title": "KillR",
-     "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
@@ -51,7 +43,7 @@
   {
    "code": "hi",
    "name": "Hindi",
-   "checked": 39,
+   "checked": 38,
    "missing": [
     {
      "id": 656908,
@@ -81,7 +73,7 @@
      "id": 1389153,
      "title": "Jeevan Ya Bheema Con?",
      "released": "2026-09-04",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -158,6 +150,14 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1495662,
+     "title": "Lakadbaggha 2: The Monkey Business",
+     "released": "2026-11-06",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1715215,
      "title": "Almari",
      "released": "2026-10-07",
@@ -198,6 +198,14 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1852355,
+     "title": "Notice",
+     "released": "2026-11-06",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1416312,
      "title": "Little Thomas",
      "released": "2026-10-23",
@@ -220,30 +228,6 @@
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
-    },
-    {
-     "id": 1740946,
-     "title": "The Bose Files: Sach Ya Sazish",
-     "released": "2026-07-30",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1799668,
-     "title": "Dhood (Sandstorm)",
-     "released": "2026-10-23",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1453317,
-     "title": "Hari Ka Om",
-     "released": "2026-09-18",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
     }
    ]
   },
@@ -256,7 +240,7 @@
      "id": 1318304,
      "title": "Once More",
      "released": "2026-08-28",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -331,14 +315,6 @@
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
-    },
-    {
-     "id": 1752883,
-     "title": "Kitti",
-     "released": "2026-10-09",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
     }
    ]
   },
@@ -348,10 +324,18 @@
    "checked": 39,
    "missing": [
     {
+     "id": 1612811,
+     "title": "Disco",
+     "released": "2026-11-06",
+     "popularity": 3,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1588472,
      "title": "L&O - Law and Order",
      "released": "2026-09-18",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -375,6 +359,14 @@
      "id": 1731502,
      "title": "Vivaah",
      "released": "2026-08-07",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1814423,
+     "title": "Kushpu",
+     "released": "2026-11-06",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -431,7 +423,7 @@
      "id": 1813886,
      "title": "Geriga",
      "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -458,29 +450,13 @@
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
-    },
-    {
-     "id": 1815722,
-     "title": "Samarasa",
-     "released": "2026-10-30",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1766084,
-     "title": "Gandharva",
-     "released": "2026-09-12",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
     }
    ]
   },
   {
    "code": "kn",
    "name": "Kannada",
-   "checked": 25,
+   "checked": 26,
    "missing": [
     {
      "id": 1213243,
@@ -502,7 +478,7 @@
      "id": 1730231,
      "title": "Rakky",
      "released": "2026-07-10",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -606,6 +582,14 @@
      "id": 1732392,
      "title": "Father's Day",
      "released": "2026-07-17",
+     "popularity": 0,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1820073,
+     "title": "Bhāvāntara",
+     "released": "2026-11-06",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -756,7 +740,7 @@
      "id": 1726314,
      "title": "Maharashtra Epstein Files",
      "released": "2026-10-02",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
