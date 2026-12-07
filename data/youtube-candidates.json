@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-06",
+ "_ran": "2026-12-07",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6711,5 +6711,93 @@
    "નવા જોક્સ - ધીરુભાઈ સરવૈયા - દીગુભા ચુડાસમા"
   ],
   "found": "2026-12-06"
+ },
+ "UCFRx4Qh1xcZSusJFOOoxOEQ": {
+  "id": "UCFRx4Qh1xcZSusJFOOoxOEQ",
+  "name": "কালো রাত ",
+  "handle": "@rayhanjahan",
+  "subs": 48000,
+  "country": "US",
+  "langs": "bn",
+  "movies": 1,
+  "views": 14226,
+  "sample": [
+   "Love Express (লাভ এক্সপ্রেস) Full Movie"
+  ],
+  "found": "2026-12-07"
+ },
+ "UC36wicBb2GnEGtFIApQeF2w": {
+  "id": "UC36wicBb2GnEGtFIApQeF2w",
+  "name": "টুকটাক গল্প ",
+  "handle": "@afewstories",
+  "subs": 219,
+  "country": "IE",
+  "langs": "bn",
+  "movies": 1,
+  "views": 99510,
+  "sample": [
+   "বাঘ বন্দি খেলা Full HD Movie"
+  ],
+  "found": "2026-12-07"
+ },
+ "UCKPYHRrrXtN6Jdl0LO3ccXg": {
+  "id": "UCKPYHRrrXtN6Jdl0LO3ccXg",
+  "name": "ZI FILMS",
+  "handle": "@officialzifilms",
+  "subs": 223,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 1,
+  "views": 144878,
+  "sample": [
+   "Keu Bole Biplobi Keu Bole Dakat Full Movie HD"
+  ],
+  "found": "2026-12-07"
+ },
+ "UCV6aLfyqUqHYqOW3lNgWyRg": {
+  "id": "UCV6aLfyqUqHYqOW3lNgWyRg",
+  "name": "21 Pictures ",
+  "handle": "@21picturess",
+  "subs": 345000,
+  "country": "MX",
+  "langs": "pa",
+  "movies": 106,
+  "views": 79678137,
+  "sample": [
+   "Welcome To The Jungle Full Comedy Movie 2026",
+   "#DQ41 Full Movie Hindi Dubbed",
+   "BAAP (2026) Full Movie"
+  ],
+  "found": "2026-12-07"
+ },
+ "UCwMWr89-PS5HkHTuqroL5-Q": {
+  "id": "UCwMWr89-PS5HkHTuqroL5-Q",
+  "name": "PB Movie Records",
+  "handle": "@pbmovierecords",
+  "subs": 17300,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 15,
+  "views": 450234,
+  "sample": [
+   "Bhootni - Gippy Grewal New Movie",
+   "JE JATT VIGARH GYA (FULL MOVIE)",
+   "JE JATT VIGARH GYA (FULL MOVIE)"
+  ],
+  "found": "2026-12-07"
+ },
+ "UCec7cueHVuw0Tkx5KP9BnsQ": {
+  "id": "UCec7cueHVuw0Tkx5KP9BnsQ",
+  "name": "MARRKAT BROS",
+  "handle": "@marrkatbros",
+  "subs": 1590,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 1,
+  "views": 424282,
+  "sample": [
+   "Karkhanu - Official Gujarati Movie"
+  ],
+  "found": "2026-12-07"
  }
 }

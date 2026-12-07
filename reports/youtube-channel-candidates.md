@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-06. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -48,6 +48,7 @@ Checked 2026-12-06. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Zee Movies Bangla @zeemoviesbangla6831 | bn | 112 | 185.5M | 844K | IN | Kamalar Banabas - Bangla Movie - Kaushik Banerjee,; Annay Atyachar - Bangla Movie - Laboni Sarkar, Pra; SOS Kolkata - Bangla Full Movie - Yash Dasgupta, M | UCF4j3PhvOrs8eKyyzWA_fuw |
 | B-Town Blockbuster @b-townblockbuster | mr | 108 | 10.4M | 3.1M | IN | Maine Pyaar Kyun Kiya (2005) Full Movie; करवा चौथ स्पेशल🌙 मेरा पति सिर्फ मेरा है (1990); Shandaar (1990) Full Movie 4K | UCUMYYO-hg6Kf-yISSo1g9DQ |
 | Miniplex Screen @miniplexscreen | bn,pa | 106 | 97.5M | 147K | IN | DON 3 (Hindi Dubbed) Full Movie; Ravi Teja & Nayanthara Full Action Movie; RAAKA | UC-pvx_zw5sKRQTQQKISEwrg |
+| 21 Pictures  @21picturess | pa | 106 | 79.7M | 345K | MX | Welcome To The Jungle Full Comedy Movie 2026; #DQ41 Full Movie Hindi Dubbed; BAAP (2026) Full Movie | UCV6aLfyqUqHYqOW3lNgWyRg |
 | Heart Cinema @heartbengalicinema | bn | 102 | 5.6M | 208K | IN | Superhit Blockbuster Bengali Movie  l  Ekhane Aama; South Superhit l Blockbuster l Bengali Dubbing  l ; Superhit Blockbuster Bengali Action  Movie  l  Bha | UCUBfQ5kEayQzfUCAxWUJOQQ |
 | Bengali Movies- Heart Entertainment @heartentertainmentkolkata | bn | 98 | 8.1M | 559K | IN | Superhit Bengali Blockbuster  Movie HD  l  Ashroy ; Superhit Bengali Blockbuster  Movie HD  l  Bhagya ; Superhit Bengali Dubbing Movie l  Ichchhadhari Naa | UCrNlibMKawzoZq35KOBevIQ |
 | Marathi Chitrapat (मराठी चित्रपट) @marathichitrapat | mr | 96 | 2.0M | 657K | IN | Bol Baby Bol New Comedy Marathi Movie 🤣; धाव मन्या धाव; जिजाऊंनी तलवार हाती घेऊन मुघलांवर धाडसी हल्ला केला | UCVbCd1MIXr23-44SJwg_z0g |
@@ -190,6 +191,7 @@ Checked 2026-12-06. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Punjabi Beat Roll @punjabibeatroll | pa | 15 | 242K | 1K | IN | 🎬 Nawa Viah; Rabb Ton Mangeya; Tahka (2026) | UCiTlSNVVfIaAEMRwUvecBuQ |
 | Classic Marathi @classicmarathi5496 | mr | 15 | 140K | 191K | IN | चित्रपट - मोहित्यांची मंजुला - 𝐌𝐨𝐡𝐢𝐭𝐲𝐚𝐧𝐜�; चित्रपट - वैशाख वनवा - 𝐕𝐚𝐢𝐬𝐡𝐚𝐤𝐡 𝐕𝐚𝐧𝐯𝐚; चित्रपट - थोरातांची कमला - Thoratanchi Kamala - 19 | UCRb9Gu9cQeuFHuxtVAiB1SA |
 | Cineshrushti Pictures @cineshrustipictures1234 | mr | 15 | 1.2M | 3K | IN | Gatta Kusthi 2 - Movie In Hindi 2026; Toxic Movie Hindi; Thukra Ke Mera Pyaar 2 Movie | UCUsYSxpqLQULcIGQBR3C9Vg |
+| PB Movie Records @pbmovierecords | pa | 15 | 450K | 17K | IN | Bhootni - Gippy Grewal New Movie; JE JATT VIGARH GYA (FULL MOVIE); JE JATT VIGARH GYA (FULL MOVIE) | UCwMWr89-PS5HkHTuqroL5-Q |
 | Grand Pictures @grandpictures-n9y | pa | 14 | 434K | 2K | IN | Jatt's In Yamlog - Gippy Grewal, Jaswinder Bhalla ; Mere Viah Karwado - latest movie; Sher Singh (2026) Full Punjabi Movie | UC44_pTpJtq7G5VdIhKfRgVQ |
 | Dhamaal Comedy @dhamaalcomedy | mr | 14 | 3.7M | 125K |  | Yaari Dosti - Full Movie HD - Latest Marathi Movie; बकुळा नामदेव घोटाळे - Full Movie - सिद्धार्थ जाधव ; धरपकड - फुल्ल मूवी - अशोक सराफ यांची कॉमेडी चित्रप | UCFdPI47u6CGmk6QwAMVpKlw |
 | Punjabi Express @punjabiexpress-w7v | pa | 14 | 1.9M | 5K |  | ਕੱਬਡੀ ਵੰਮ ਅਗੇਨ Kabaddi Once Again   Full Punjabi M; Yaar Anmulle; ਯਾਰੀਆਂ YAARIYAN - Full Punjabi Movie HD | UCWuzM-YDohXxRvCp49aFghQ |
@@ -418,3 +420,7 @@ Checked 2026-12-06. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | NEXORA 360 @nexora360-b6i | bn | 1 | 11K | 25 | BD | Dui Prithibi (দুই পৃথিবী) Full Movie | UCQgoH8fu9yEGoJY_JS0JtnQ |
 | B. @891cz | bn | 1 | 28K | 7K |  | Khoka Babu Full Movie | UCpuV4w_ri2HACqnQvp-6o0g |
 | The Maskmen Reaction @themaskmenreaction | gu | 1 | 459K | 1K | IN | 3 Ekka Gujarati Blockbuster Full Movie | UCAsbVVrOmZpit6EKQ9KmozA |
+| কালো রাত  @rayhanjahan | bn | 1 | 14K | 48K | US | Love Express (লাভ এক্সপ্রেস) Full Movie | UCFRx4Qh1xcZSusJFOOoxOEQ |
+| টুকটাক গল্প  @afewstories | bn | 1 | 100K | 219 | IE | বাঘ বন্দি খেলা Full HD Movie | UC36wicBb2GnEGtFIApQeF2w |
+| ZI FILMS @officialzifilms | bn | 1 | 145K | 223 | IN | Keu Bole Biplobi Keu Bole Dakat Full Movie HD | UCKPYHRrrXtN6Jdl0LO3ccXg |
+| MARRKAT BROS @marrkatbros | gu | 1 | 424K | 2K | IN | Karkhanu - Official Gujarati Movie | UCec7cueHVuw0Tkx5KP9BnsQ |

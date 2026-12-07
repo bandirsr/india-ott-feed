@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:55:30.676Z",
+  "generatedAt": "2026-12-07T12:05:35.548Z",
   "roundups": [
     "https://www.sacnilk.com/news/new-ott-releases-this-week-november-30-to-december-6-2026-panchayat-season-5-scene-dalimb-o-saathi-re-and-more",
     "https://www.sacnilk.com/news/new-ott-releases-this-week-november-23-to-29-2026-drishyam-3-hanuman-ansh-ak47-mahabharat-season-2-and-more",
@@ -7,5 +7,17 @@
     "https://www.sacnilk.com/news/new-ott-releases-this-week-november-9-to-15-2026-jailer-2-daayra-ranabaali-on-netflix-prime-video-and-more"
   ],
   "checked": 56,
-  "gaps": []
+  "gaps": [
+    {
+      "title": "Black Gold",
+      "tmdb": "movie:1531050",
+      "language": "Tamil",
+      "platform": "Sun NXT, SimplySouth",
+      "date": "Dec 4, 2026",
+      "poster": true,
+      "series": false,
+      "alreadyHandAdded": false,
+      "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-november-30-to-december-6-2026-panchayat-season-5-scene-dalimb-o-saathi-re-and-more"
+    }
+  ]
 }
