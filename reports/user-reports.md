@@ -1,7 +1,10 @@
-# User reports - 2026-12-07
+# User reports - 2026-12-08
 
-142 reports, newest first.
+145 reports, newest first.
 
+- **Mookuthi Amman 2** - Also in another language (2026-12-07; android) [audio: pa,hi,te,ta]
+- **Pradhama Drishtiya Kuttakkar** - Also in another language (2026-12-07; android) [audio: te]
+- **Mookuthi Amman 2** - Also in another language (2026-12-07; android) [audio: hi]
 - **I'm Game** - Also in another language (2026-12-06; Telugu, android) [audio: te]
 - **Maa Annayya** - Also in another language (2026-12-04; Telugu, android) [audio: te]
 - **Ranabaali** - Also in another language (2026-12-04; Telugu, android) [audio: te]
