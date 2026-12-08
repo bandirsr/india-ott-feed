@@ -3,8 +3,7 @@
 88 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Mookuthi Amman 2 (movie:1327835) +hi from 2 reports
-- Mookuthi Amman 2 (movie:1327835) +ta from 2 reports
+- none
 
 ## Waiting for more reports
 - Mookuthi Amman 2 (movie:1327835) +pa: 1/2
