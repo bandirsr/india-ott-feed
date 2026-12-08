@@ -1,14 +1,17 @@
 # Language reports - 2026-12-08
 
-85 "also in another language" reports; 2 agreeing reports add a language.
+88 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- none
+- Mookuthi Amman 2 (movie:1327835) +hi from 2 reports
+- Mookuthi Amman 2 (movie:1327835) +ta from 2 reports
 
 ## Waiting for more reports
+- Mookuthi Amman 2 (movie:1327835) +pa: 1/2
+- Mookuthi Amman 2 (movie:1327835) +te: 1/2
+- Pradhama Drishtiya Kuttakkar (movie:1544847) +te: 1/2
 - I'm Game (movie:1250502) +te: 1/2
 - Maa Annayya (tv:276043) +te: 1/2
-- Mookuthi Amman 2 (movie:1327835) +ta: 1/2
 - Sunny Di Honey (movie:1636784) +te: 1/2
 - Vadala (movie:1733512) +te: 1/2
 - Aaru Aanugal (movie:1805385) +te: 1/2
