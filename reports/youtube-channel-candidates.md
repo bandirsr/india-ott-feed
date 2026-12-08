@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-08. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -12,6 +12,7 @@ Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | RDC Bollywood Dhamal @rdcbollywooddhamal | mr | 199 | 145.9M | 266K | IN | Spyder (2026) Mahesh Babu New Released Full Hindi ; THE LAST DON (HD) "Jr. NTR" New Superhit Action Bl; JHUND "Amitabh Bachchan" New Released Bollywood Bl | UCSUPv-fH4NELmYTXAZYM92w |
 | 2000s Ki Filmein @2000skifilmein | pa | 199 | 155.0M | 4.6M | IN | Koi... Mil Gaya (2003) Full Movie 4K; Gadar: Ek Prem Katha- Full Movie: India Pakistan L; Vijay’s THUPPAKKI ~ THALAPATHY | UCkVF2PNHACXdkSHO6fLtezg |
 | Sur Movies Multiplex @surmoviesmultiplex | mr | 199 | 96.7M | 1.0M |  | Soundarya; न्यू ब्लॉकबस्टर सुपरहिट हिंदी डब एक्शन मूवी; Dharmadhikari | UCJKrntQKrpWZvIHKJQJiAaQ |
+| MOVIES TOMBI @moviestombi | mr | 199 | 100.1M | 225K | IN | The Vvaan Full Movie 2026; Toxic Full Movie in Hindi Dubbed 2026; Spider Man Brand New Day Full Movie in Hindi 2026 | UCZiLMBB6LlgHdqFzGUn3FLg |
 | Film City HD @filmcityhd | pa | 198 | 69.3M | 4.2M | IN | Karan Arjun (1995) Shah Rukh Khan & Salman Khan – ; Kaho Naa.. Pyaar Hai (2000) - Superhit Hindi Movie; Saugandh (1991) Akshay Kumar – Hindi Full Movie | UCmly8yFk82bDeWrPMm2HInA |
 | Shaandaar Movies @shaandaarmovies | mr | 197 | 18.6M | 963K | IN | ये फिल्म आज भी सबके रोंगटे खड़े कर देती है! ⚡ Meet; 💥 Mithun Chakraborty की सुपरहिट Comedy Movie; 😨 ऐसी डरावनी फिल्म जो नींद उड़ा दे | UCEg02ZyLQ-K0Goz6Lmezgcg |
 | Jordaar Movies @jordaarmovies | bn | 196 | 102.3M | 1.2M | IN | Middle Class; Tamannaah Super Hit Telugu Horror Thriller FULL HD; #Single | UC-Cr9d3RRxPWFAd2ALXGfWQ |
@@ -35,6 +36,7 @@ Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Ultra Bengali @ultrabengali | bn | 140 | 83.0M | 2.0M | IN | জেদ - বিজয় থেলাপতির সুপারহিট মুভি; কাকা নম্বর ওয়ান: ঋতুপর্ণা - রঞ্জিত মল্লিক এর সুপার; বউ শাশুড়ির লড়াই | UCukUk9Eafoo4XHk4JZjoh8Q |
 | Big Screen Entertainment @bigscreenentertainmentchannel | pa | 135 | 114.4M | 259K | IN | PAGALPUR (HD) New Superhit Comedy Romantic Full 4k; साउथ की ये तगड़ी फिल्म अकेले में ही देखना 😱; HAUNTED SCHOOL " (Comedy Horror) Full HD Hindi Mov | UCxmmYsi63JhmmgTp2hY4xdQ |
 | Takatak Gujarati Movies @takatakgujaratimovies | gu | 135 | 31.1M | 100K | IN | પટેલ ની પટલાઈ અને ઠાકોરો ની ખાનદાની Full Gujarati ; વિક્રમ ઠાકોર અને મમતા સોની ની ફિલ્મ; Deleted video | UCP9p9IB-RHNr_0c3KbwkJzg |
+| DNet Pictures @dnetpictures | mr | 134 | 148.2M | 227K | IN | Gatta Kusthi 2 Full Movie In Hindi Dubbed; Karuppu Full Movie In Hindi 2026; Vishwanath & Sons Full Movie In Hindi | UC1nh0BjUF3C_UG6QTVEGCTA |
 | Housefull Movie Clips @housefullmovieclips | gu | 133 | 72.9M | 643K | IN | सुनील शेट्टी जहाँ कानून की आवाज़ दब जाती है वहां मस; अजय देवगन दुनिया को वफ़ा का पाठ पढ़ाती है खुद मुंह; अजय देवगन बेवफा सनम तेरा नाम मिटा देंगे जो दिल तोड | UClBpHw1g30aTGU0eIKZAHvg |
 | Bhojpuri Superhits @b4ubhojpurisuperhits | gu | 131 | 354.9M | 5.9M | IN | ANATH BETI I अनाथ बेटी - FULL MOVIE; KOHBAR KE RAAJ I कोहबर के राज  I SANJANA PANDEY I ; GUJARAT WALI DULAHIN I गुजरात वाली दुलहिन I KAJAL  | UCFYQ9CBAkWM8sBA3J45nItQ |
 | Dhakad Movie World @dhakadmovieworld27 | pa | 128 | 2.7M | 3K | IN | Full Punjabi Movie; Mitti Ki Saugandh Full HD Movie Dilip Kuma, Vyjaya; Sarpanch Punjabi Full Movie 2026 | UCE7_vSCvIytQizoaStihXbQ |
@@ -144,6 +146,7 @@ Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Marathi Movie Hub @marathimovie_hub | mr | 28 | 74.4M | 193K | IN | Baban (बबन) Full Marathi Movie; Gavthi (गावठी) Full Marathi Movie; Guru (गुरु) Full Marathi Movie 2016 | UCCMep7XXgjlue4GoiB7IKmQ |
 | Rangla Punjab @ranglapunjab | pa | 27 | 15.0M | 409K |  | DUKH BHANJAN TERA NAAM; Jatt Te Zameen; NEW ACTION PUNJABI MOVIE 2023 | UCEO-Jkf1C_ra_u6GX6-IIRQ |
 | RAJRISHIFILMS @rajrishifilms | mr | 27 | 1.8M | 1.5M | IN | Khooni Mahal; Sampoorna Ramayana; Roohani Taaqat | UCVr1IzZSVzOXi7WOrp2stXg |
+| IconicLollywood @iconiclollywood | pa | 27 | 6.3M | 266K | AE | ALLAH RAKHA (1987) - SULTAN RAHI, ANJUMAN, YOUSAF ; PEERA BADMASH (2002)  - SHAAN, SANA, NOOR, BABAR A; SONA CHANDI  (PUNJABI) ALI EJAZ, RANI, NANHA, RANG | UCO-d3twSv0L1dfKzPED2n5Q |
 | Movies space  @moviesspacehd | mr | 26 | 2.8M | 4K |  | Raja Shivaji Full Movie 2026; Palang Tod: Aadha Adhura Pyaar 😱; Aakhri Sawal (2026) Full Movie HD | UCRfRpgnM0zzetegMZ8n1F8w |
 | Zee Movies Marathi @zeemoviesmarathi3464 | mr | 25 | 6.3M | 244K | IN | Zombivli - Marathi Full Movie - Amey Wagh, Vaidehi; Manjha (मांजा) - Marathi Full Movie - Rohit Phalke; Sant Tukaram (1936) - Marathi Full Movie | UC8tNP23u9rokmWjsZW_H-0A |
 | Eros Universe Big Picture @erosuniversebigpicture | pa | 25 | 3.8M | 1.7M | IN | Banjo (2016) Full Movie in 8K/4K UHD; Tere Naam (तेरे नाम) 8K/4K Movie; Raanjhanaa - (रांझणा) 8K/4K Full Movie | UCCo9xACnSNwW1m6zjJkzSgQ |
@@ -185,6 +188,7 @@ Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Preme Films @premefilms-n1n | pa | 18 | 879K | 928 | IN | Chudail Oye - Ammy Virk & Sonam Bajwa; Oye Makhna 2 Full Movie; Manje Bistra 3 | UC0HK5I2DRPfWKZ5HOVwnMTw |
 | Eros Universe Punjabi @erosuniversepunjabi | pa | 17 | 1.5M | 948K | IN | Chaar Sahibzaade 2:  Rise of Banda Singh Bahadur; Shareek Full Punjabi Movie HD; Tera Mera Ki Rishta Full Movie | UCyb987C4Y7UxEkHaHX-GocA |
 | Omjee Punjabi @omjeepunjabi | pa | 17 | 6.0M | 127K | IN | MAIN TERE QURBAAN (Full Movie); Surrender (Official Full Movie); CHOR DIL | UC1yNlmO2gqHweMziybb-dQA |
+| Hassi Jao @hassijao | pa | 17 | 3.6M | 7K | IN | New Punjabi Comedy Movie; New Punjabi Movie; New Punjabi Action Movie | UCPzs8cWlo317PZ5pGZNNxOA |
 | Gurchet Chitarkar @gurchetchitarkarofficial | pa | 16 | 4.9M | 656K | IN | KUTT KALESH; 8 SALIYAN PART - 3 (Full Movie); KUTT KALESH 03 - ਕੁੱਟ ਕਲੇਸ਼ 03 | UCAcoqKOKDMTW4h4tRaZdT1w |
 | Shemaroo Gujarati Manoranjan @shemaroogujaratimanoranjan1 | gu | 15 | 1.1M | 778K | IN | New Gujarati Movie; પીધા પછી...ભાઈઓ મારા રાજી; Janki Bodiwala New Movie | UC0SZOYynWQVic9HsYt7QO9g |
 | Googly Movies @googlymovies1201 | pa | 15 | 1.8M | 496K | IN | Sajanwa Tohre Khatir; Maut Ki Haveli 2001 मौत की हवेली - Haunted Movie; Vairi | UCbu25WQ71UQt7YFZ-VdzGfw |
@@ -205,6 +209,7 @@ Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Uttar Kumar Official @uttarkumarofficial4897 | pa | 12 | 16.0M | 2.3M | IN | Love Case; Bajhin; Dhakad Ka Faisla | UCJvms0hYjQPuL_ctQypFBrg |
 | Shemaroo MarathiBana @shemaroomarathibana | mr | 12 | 1.6M | 2.3M | IN | एक गाडी बाकी अनाडी - लक्ष्मीकांत बेर्डे अशोक सराफ ; बकुळा नामदेव घोटाळे - सुपरहिट मराठी कॉमेडी मूवी - ; गौराचा नवरा - लक्ष्मीकांत बेर्डे उषा चव्हाण कुलदीप | UCBETHYM36RTO6CaMZFw4OWg |
 | Uttam Kumar Movies @uttamkumarmoviess | bn | 12 | 730K | 812K | IN | Bicharak; Bikaley Bhorer Phool; Rajbansha - Bengali Full Movie | UCBdN0UL0aN2S6tvm41J50wQ |
+| Everything is Here @debcanfly | bn | 12 | 743K | 34K | US | Bengali Detective Movie; Kaya, Detective Full Bengali Movie; Hindi Suspense Movie | UC3SKkjH4Pxy7ynDk7Va2Iiw |
 | Bolly Screen Hits @bollyscreenhits | pa | 11 | 3.8M | 11K | AE | AWARAPAN 2 Full Movie; Bambukat 2 Full Movie 2026; Chori Chori Full Movie | UCCyCqje8lfpRkoq_pejI1NA |
 | Cinepoka @cinepokatrandingnow | bn | 11 | 18.5M | 63K | BD | Juboraaj; সুহাসিনী (Suhashini); বুক ভরা কষ্ট | UCYJ6I_YBnWsZ8ukjbHKQguw |
 | MY Bollywood Media . 2.4M views.3 hours ago… @mybollymedia2025 | mr | 11 | 109K | 459 | IN | Ved Marathi Movie; Krantijyoti Vidyalay full Marathi Movie; Jayanti 2 Marathi Movie | UCHQ9wTdjnOjgVMwTnMwVlDA |
@@ -213,6 +218,7 @@ Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Ultra Punjabi @ultrapunjabi | pa | 10 | 991K | 177K | IN | ਯਾਰੀ, ਪਿਆਰ ਤੇ ਜ਼ਿੰਦਗੀ ਦੇ ਰੰਗਾਂ ਨਾਲ ਸਜੀ ਇੱਕ ਅਨੋਖੀ ਕ; ਰਾਜ ਬੱਬਰ ,ਪ੍ਰੀਤੀ ਸਪਰੂ ਅਤੇ ਕਿਰਨ ਖੇਰ ਦੀ ਜ਼ਬਰਦਸਤ ਪੰਜਾਬ; ਇਸ਼ਕ ਦੀ ਉਹ ਕਹਾਣੀ ਜੋ ਸਦੀਆਂ ਤੱਕ ਯਾਦ ਰਹੇਗੀ❤️Heer Ranj | UCh1dt4diI5nbXYcKwkGbL8Q |
 | Marathi Box Office @marathiboxoffice89 | mr | 10 | 5.4M | 10K |  | Zapatlela 2 marathi Movie ( झपाटलेला २ ) lakxa, Ta; कागर Kagar New Marathi Full Movie HD  Full marathi; Aandhali Koshimbir आंधळी कोशिंबीर | UC4FF907w4ezHk6eYcJmruOg |
 | Venus Movies Regional @venusmoviesregional | mr | 10 | 2.1M | 5.0M |  | Lagin Majhya Khandobach; Yadav Pan Bhandar; Hero Varrdiwala | UCSxyBU5qkA7KTwERXYHpN-A |
+| TMP Studios @tmpstudios | pa | 10 | 3.8M | 169K | IN | Punjabi Comedy Movie 2026; Latest Punjabi Movie 2026; Latest Punjabi Comedy Movie | UCv0zfBvc7gvF9LX1njZisRQ |
 | EverestTalkies @everesttalkies01 | mr | 9 | 6.0M | 320K | IN | Shutter; कायद्याचं बोला (Kaydyacha Bola); Rajwade and Sons | UC6fEAf3vBs1W0gCEFNrDOIg |
 | Me Marathi @marathibanaofficial | mr | 9 | 4.4M | 5K | IN | गावच्या राजकारणाचा फुल्ल तमाशा! 😂; राजकारण की तमाशा?; तूच खरी घरची लक्ष्मी | UCafvhaJpEBJvqi2rVuWTdcg |
 | S.B Fun club @s.bfunclub | mr | 9 | 269K | 223 |  | New Marathi Movie; New Marathi Movie; Takatak 2 (2025) | UCtmIiqsqkpSbwKNcQtNSfDg |
@@ -424,3 +430,4 @@ Checked 2026-12-07. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | টুকটাক গল্প  @afewstories | bn | 1 | 100K | 219 | IE | বাঘ বন্দি খেলা Full HD Movie | UC36wicBb2GnEGtFIApQeF2w |
 | ZI FILMS @officialzifilms | bn | 1 | 145K | 223 | IN | Keu Bole Biplobi Keu Bole Dakat Full Movie HD | UCKPYHRrrXtN6Jdl0LO3ccXg |
 | MARRKAT BROS @marrkatbros | gu | 1 | 424K | 2K | IN | Karkhanu - Official Gujarati Movie | UCec7cueHVuw0Tkx5KP9BnsQ |
+| Anmol Alfaaz ਅਨਮੋਲ ਅਲਫ਼ਾਜ਼ @anmolalfaaz1995 | pa | 1 | 3.8M | 9K | IT | CHAL MERA PUTT  PUNJABI  COMEDY MOVIE | UCQZ6Y2UBexnugp7xXDmE2Ew |

@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-07",
+ "_ran": "2026-12-08",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -6799,5 +6799,115 @@
    "Karkhanu - Official Gujarati Movie"
   ],
   "found": "2026-12-07"
+ },
+ "UC3SKkjH4Pxy7ynDk7Va2Iiw": {
+  "id": "UC3SKkjH4Pxy7ynDk7Va2Iiw",
+  "name": "Everything is Here",
+  "handle": "@debcanfly",
+  "subs": 33900,
+  "country": "US",
+  "langs": "bn",
+  "movies": 12,
+  "views": 743459,
+  "sample": [
+   "Bengali Detective Movie",
+   "Kaya, Detective Full Bengali Movie",
+   "Hindi Suspense Movie"
+  ],
+  "found": "2026-12-08"
+ },
+ "UC1nh0BjUF3C_UG6QTVEGCTA": {
+  "id": "UC1nh0BjUF3C_UG6QTVEGCTA",
+  "name": "DNet Pictures",
+  "handle": "@dnetpictures",
+  "subs": 227000,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 134,
+  "views": 148152157,
+  "sample": [
+   "Gatta Kusthi 2 Full Movie In Hindi Dubbed",
+   "Karuppu Full Movie In Hindi 2026",
+   "Vishwanath & Sons Full Movie In Hindi"
+  ],
+  "found": "2026-12-08"
+ },
+ "UCZiLMBB6LlgHdqFzGUn3FLg": {
+  "id": "UCZiLMBB6LlgHdqFzGUn3FLg",
+  "name": "MOVIES TOMBI",
+  "handle": "@moviestombi",
+  "subs": 225000,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 199,
+  "views": 100136573,
+  "sample": [
+   "The Vvaan Full Movie 2026",
+   "Toxic Full Movie in Hindi Dubbed 2026",
+   "Spider Man Brand New Day Full Movie in Hindi 2026"
+  ],
+  "found": "2026-12-08"
+ },
+ "UCv0zfBvc7gvF9LX1njZisRQ": {
+  "id": "UCv0zfBvc7gvF9LX1njZisRQ",
+  "name": "TMP Studios",
+  "handle": "@tmpstudios",
+  "subs": 169000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 10,
+  "views": 3753306,
+  "sample": [
+   "Punjabi Comedy Movie 2026",
+   "Latest Punjabi Movie 2026",
+   "Latest Punjabi Comedy Movie"
+  ],
+  "found": "2026-12-08"
+ },
+ "UCO-d3twSv0L1dfKzPED2n5Q": {
+  "id": "UCO-d3twSv0L1dfKzPED2n5Q",
+  "name": "IconicLollywood",
+  "handle": "@iconiclollywood",
+  "subs": 266000,
+  "country": "AE",
+  "langs": "pa",
+  "movies": 27,
+  "views": 6268914,
+  "sample": [
+   "ALLAH RAKHA (1987) - SULTAN RAHI, ANJUMAN, YOUSAF ",
+   "PEERA BADMASH (2002)  - SHAAN, SANA, NOOR, BABAR A",
+   "SONA CHANDI  (PUNJABI) ALI EJAZ, RANI, NANHA, RANG"
+  ],
+  "found": "2026-12-08"
+ },
+ "UCPzs8cWlo317PZ5pGZNNxOA": {
+  "id": "UCPzs8cWlo317PZ5pGZNNxOA",
+  "name": "Hassi Jao",
+  "handle": "@hassijao",
+  "subs": 6540,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 17,
+  "views": 3626410,
+  "sample": [
+   "New Punjabi Comedy Movie",
+   "New Punjabi Movie",
+   "New Punjabi Action Movie"
+  ],
+  "found": "2026-12-08"
+ },
+ "UCQZ6Y2UBexnugp7xXDmE2Ew": {
+  "id": "UCQZ6Y2UBexnugp7xXDmE2Ew",
+  "name": "Anmol Alfaaz ਅਨਮੋਲ ਅਲਫ਼ਾਜ਼",
+  "handle": "@anmolalfaaz1995",
+  "subs": 8660,
+  "country": "IT",
+  "langs": "pa",
+  "movies": 1,
+  "views": 3779535,
+  "sample": [
+   "CHAL MERA PUTT  PUNJABI  COMEDY MOVIE"
+  ],
+  "found": "2026-12-08"
  }
 }
