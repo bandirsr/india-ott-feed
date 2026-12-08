@@ -1,7 +1,8 @@
 # User reports - 2026-12-08
 
-145 reports, newest first.
+146 reports, newest first.
 
+- **Kandhakottai** - Also in another language (2026-12-08; Telugu, android) [audio: te]
 - **Mookuthi Amman 2** - Also in another language (2026-12-07; android) [audio: pa,hi,te,ta]
 - **Pradhama Drishtiya Kuttakkar** - Also in another language (2026-12-07; android) [audio: te]
 - **Mookuthi Amman 2** - Also in another language (2026-12-07; android) [audio: hi]
