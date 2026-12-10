@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "languages": [
   {
    "code": "te",
@@ -49,7 +49,7 @@
      "id": 656908,
      "title": "Ramayana: Rise of a Legend",
      "released": "2026-11-05",
-     "popularity": 57,
+     "popularity": 52,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -73,7 +73,7 @@
      "id": 1081010,
      "title": "Prahaar: The Untold Story of Ujjwal Nikam",
      "released": "2026-10-16",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -447,7 +447,7 @@
      "id": 1776596,
      "title": "Izhakalkkappuram",
      "released": "2026-10-02",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -486,7 +486,7 @@
      "id": 1213243,
      "title": "Toxic",
      "released": "2026-08-26",
-     "popularity": 12,
+     "popularity": 13,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -502,7 +502,7 @@
      "id": 1187038,
      "title": "Manduka",
      "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -526,7 +526,7 @@
      "id": 1770836,
      "title": "Border Diaries",
      "released": "2026-10-23",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -629,7 +629,7 @@
      "id": 1607833,
      "title": "Bohurupi: The Golden Daku",
      "released": "2026-10-15",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -669,7 +669,7 @@
      "id": 1373504,
      "title": "Maya Satya Bhram",
      "released": "2026-08-28",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -772,7 +772,7 @@
      "id": 1747939,
      "title": "Sammarth",
      "released": "2026-08-14",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -788,7 +788,7 @@
      "id": 1747479,
      "title": "Jayanti 2",
      "released": "2026-09-11",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -867,7 +867,7 @@
      "id": 1756456,
      "title": "Bardaasht",
      "released": "2026-08-21",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -883,7 +883,7 @@
      "id": 1738641,
      "title": "Kankaan De Ohle",
      "released": "2026-07-31",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -930,7 +930,7 @@
      "id": 1739294,
      "title": "Maaran",
      "released": "2026-07-31",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -954,7 +954,7 @@
      "id": 1808613,
      "title": "Chatni",
      "released": "2026-09-18",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
