@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-10. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-11. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -129,6 +129,7 @@ Checked 2026-12-10. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Thakoro Na Thakor @thakoronathakor | gu | 35 | 9.6M | 576K | IN | રક્ષાબંધન સ્પેશિયલ ગુજરાતી ફિલ્મ 2026; દિલની દગાબાજી; દિલવાળો દેવદાસ | UCoygDZzKz7NRem0p0QD5Ueg |
 | સાધના ફિલ્મ @sadhana_film | gu | 34 | 7.4M | 97K | IN | પ્રસૂતિની પીડા...!! ફૂલ મૂવી; નવી નવાયની નાની વહું..! ફૂલ મૂવી; સિંધરી બળી ગઈ, પણ વળ નો ગયો...!! ફુલ મૂવી | UCFOEGo6pOn_khRwoWZyrvuw |
 | Hebbi Bangla @darunbanglamovies | bn | 34 | 5.2M | 10K | IN | প্রতিশোধ; নাগ-নাগিনী Naag Nagini; ব্ল্যাক কলকাতা | UCs3s79LOmZUaI8E9YE4uXFQ |
+| Sanu Da - সানু দা @sanuda-6403 | bn | 34 | 7.6M | 42K |  | সাথী আমার ছায়াছবি; সাথী আমার ছায়াছবি; প্রসেনজিৎ ঋতুপর্ণার বই বাংলা মুভি | UC-NxQ9OMigt6ato5e2i_pYg |
 | Kumar movies @kumarpunjabimovie | pa | 33 | 97.6M | 529K | IN | Rabb Da Radio - Full Punjabi Movie; Punjabi Movie 2019 - Tarsem Jassar; Payal Rajput ISHQAA Full Punjabi Movie | UCvmsRM79OmjjHA-DNe4Q9fA |
 | Ultra Gujarati @ultragujarati | gu | 33 | 17.0M | 2.0M | IN | Bhalle Padharya; Have Shu?; Tadap | UCbpoYJR5330eSN4ljwVp1gw |
 | Rangila Punjab @rangilapunjabvideos | pa | 33 | 5.2M | 129K | IN | New Punjabi Movies 2025; New Punjabi Movies 2025; Khooni Daur | UCN3T7Xp_rm8XyG14jimJjkA |
@@ -441,3 +442,5 @@ Checked 2026-12-10. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Anmol Alfaaz ਅਨਮੋਲ ਅਲਫ਼ਾਜ਼ @anmolalfaaz1995 | pa | 1 | 3.8M | 9K | IT | CHAL MERA PUTT  PUNJABI  COMEDY MOVIE | UCQZ6Y2UBexnugp7xXDmE2Ew |
 | Secret Inside @secretinsideyt | bn | 1 | 10K | 10K | US | Bandhan Full Bengali Movie (2026) | UCL4VPMjW__T7Na7a0eAKwGw |
 | Ali Malik Az @moviesalimalikaz | pa | 1 | 370K | 438 |  | 2027/ Kaka Ji Full Movie | UCtpsU3wwZcckWehIFEFY4rQ |
+| SM Health Care @smhealthcare1718 | bn | 1 | 49K | 5K | US | Shubhodrishti Full Movie (2026) | UCvms3bTWRb6rdzDfe94cO0w |
+| Movies_8pm @movies_8pm | pa | 1 | 9.8M | 30K | IN | Shikaari 2 Punjabi full Movie | UCMOCM93757VUqNL9Y5yNfPA |

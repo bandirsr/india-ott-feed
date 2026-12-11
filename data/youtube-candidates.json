@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-10",
+ "_ran": "2026-12-11",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7063,5 +7063,49 @@
    "વહલો આવજે મારા વીર"
   ],
   "found": "2026-12-09"
+ },
+ "UCvms3bTWRb6rdzDfe94cO0w": {
+  "id": "UCvms3bTWRb6rdzDfe94cO0w",
+  "name": "SM Health Care",
+  "handle": "@smhealthcare1718",
+  "subs": 4880,
+  "country": "US",
+  "langs": "bn",
+  "movies": 1,
+  "views": 49043,
+  "sample": [
+   "Shubhodrishti Full Movie (2026)"
+  ],
+  "found": "2026-12-11"
+ },
+ "UC-NxQ9OMigt6ato5e2i_pYg": {
+  "id": "UC-NxQ9OMigt6ato5e2i_pYg",
+  "name": "Sanu Da - সানু দা",
+  "handle": "@sanuda-6403",
+  "subs": 41700,
+  "country": "",
+  "langs": "bn",
+  "movies": 34,
+  "views": 7596332,
+  "sample": [
+   "সাথী আমার ছায়াছবি",
+   "সাথী আমার ছায়াছবি",
+   "প্রসেনজিৎ ঋতুপর্ণার বই বাংলা মুভি"
+  ],
+  "found": "2026-12-11"
+ },
+ "UCMOCM93757VUqNL9Y5yNfPA": {
+  "id": "UCMOCM93757VUqNL9Y5yNfPA",
+  "name": "Movies_8pm",
+  "handle": "@movies_8pm",
+  "subs": 29700,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 1,
+  "views": 9812144,
+  "sample": [
+   "Shikaari 2 Punjabi full Movie"
+  ],
+  "found": "2026-12-11"
  }
 }
