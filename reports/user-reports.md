@@ -1,7 +1,8 @@
-# User reports - 2026-12-10
+# User reports - 2026-12-11
 
-146 reports, newest first.
+147 reports, newest first.
 
+- **Hanuman Ansh** - Also in another language (2026-12-10; Telugu, android) [audio: te]
 - **Kandhakottai** - Also in another language (2026-12-08; Telugu, android) [audio: te]
 - **Mookuthi Amman 2** - Also in another language (2026-12-07; android) [audio: pa,hi,te,ta]
 - **Pradhama Drishtiya Kuttakkar** - Also in another language (2026-12-07; android) [audio: te]
