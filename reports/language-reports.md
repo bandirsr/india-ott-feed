@@ -1,6 +1,6 @@
 # Language reports - 2026-12-11
 
-88 "also in another language" reports; 2 agreeing reports add a language.
+89 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
