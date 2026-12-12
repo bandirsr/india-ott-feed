@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-11",
+ "_ran": "2026-12-12",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7107,5 +7107,107 @@
    "Shikaari 2 Punjabi full Movie"
   ],
   "found": "2026-12-11"
+ },
+ "UCYnMRia1oy6JradLzdhL9sA": {
+  "id": "UCYnMRia1oy6JradLzdhL9sA",
+  "name": "Zara",
+  "handle": "@zara-x5y9v",
+  "subs": 4740,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 1,
+  "views": 12273,
+  "sample": [
+   "BDSaat Paake Bandha (2026) Full Movie"
+  ],
+  "found": "2026-12-12"
+ },
+ "UC_Dck-bMZD_kKgHFERbrK2w": {
+  "id": "UC_Dck-bMZD_kKgHFERbrK2w",
+  "name": "RsmStudio",
+  "handle": "@rsmstudio-l6b",
+  "subs": 816,
+  "country": "QA",
+  "langs": "bn",
+  "movies": 1,
+  "views": 21541,
+  "sample": [
+   "Romeo (2011) Bengali Full Movie HD"
+  ],
+  "found": "2026-12-12"
+ },
+ "UCqLmI5vJ824DA99qfDYYc5Q": {
+  "id": "UCqLmI5vJ824DA99qfDYYc5Q",
+  "name": "Comback K",
+  "handle": "@combackko",
+  "subs": 176,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 16586,
+  "sample": [
+   "Arundhati Movie । অরুন্ধতী বাংলা মুভি। Bangla Full"
+  ],
+  "found": "2026-12-12"
+ },
+ "UCXOW-uSfgrsOkxyVJoixOLw": {
+  "id": "UCXOW-uSfgrsOkxyVJoixOLw",
+  "name": "Movie Zentra Studios",
+  "handle": "@moviezentrastudios",
+  "subs": 12900,
+  "country": "IN",
+  "langs": "bn,pa",
+  "movies": 13,
+  "views": 9973745,
+  "sample": [
+   "NAJAYAZ Full Movie 2026",
+   "SURII (2026) Srileela And Suriya I New Movie I Sou",
+   "CORRURT Full Movie Hindi Dubbed 2026"
+  ],
+  "found": "2026-12-12"
+ },
+ "UCtbU_Vt1xyJIqP7dvjVyFbg": {
+  "id": "UCtbU_Vt1xyJIqP7dvjVyFbg",
+  "name": "Tips Studioz",
+  "handle": "@tipsstudioz",
+  "subs": 90300,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 0,
+  "views": 0,
+  "sample": [],
+  "found": "2026-12-12"
+ },
+ "UC00X_f9HIxNrbWGmiyWwAjQ": {
+  "id": "UC00X_f9HIxNrbWGmiyWwAjQ",
+  "name": "Ashwin davipujak ",
+  "handle": "@ashwin.devipujak",
+  "subs": 4840,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 4,
+  "views": 1131042,
+  "sample": [
+   "Manvi Ni Bhavai 1993",
+   "Vir Mangdavalo 1976",
+   "વિજય સંઘ કિરણ ભાગ 2"
+  ],
+  "found": "2026-12-12"
+ },
+ "UC9G_b_1FTl2NVLoSz5jDCKg": {
+  "id": "UC9G_b_1FTl2NVLoSz5jDCKg",
+  "name": "Blockbuster PiKture",
+  "handle": "@blockbusterpikture",
+  "subs": 203000,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 75,
+  "views": 6780795,
+  "sample": [
+   "ससुराल महल मायका झोपड़ी - SASURAL MAHAL MAYKA JHOP",
+   "DAHEJ KAAND - दहेज कांड",
+   "KAJAL RAGHWANI की २०२६ की दिल देहेला देने वाली नई "
+  ],
+  "found": "2026-12-12"
  }
 }

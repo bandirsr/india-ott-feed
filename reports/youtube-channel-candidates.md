@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-11. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-12. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -75,6 +75,7 @@ Checked 2026-12-11. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Mahindra Cinema World @mahindracinemaworld | pa | 78 | 11.2M | 227K | IN | Hit Punjabi Movie - Non Stop Comedy Movie 2026 - N; New Punjabi Movie; Rule Extra Ordinary Man Hindi Dubbed Full Movie 20 | UCPrSX4dgBwO27RY9jO7hZ3A |
 | RAMESH G DANKHARA  @rameshdankhara3193 | gu | 76 | 6.9M | 26K | IN | Uajali meraman ઉજળી મેરામણ Full Gujarati HD નરેશ ક; Telai Garashani Full Gujarati Movie તેજલ ગરાસણી નર; Vir Mangdavalo વિર માંગડાળો Full Gujarati Movie HD | UCrkR97xlDTGw81N0qpAUufw |
 | NH Marathi @nhmarathi | mr | 75 | 7.2M | 1.1M | IN | राजकारणाचा डाव प्रेमाचा घाव -Thriller Marathi Movi; बोर्डिंग स्कूलमधून पळालेल्या अशोकची गावाकडे ओढ; मुलगी नसलेल्या गावात अली सुंदर मुलगी, काय होणार आत | UC0_YOGkM_A_muGaur_EXbTw |
+| Blockbuster PiKture @blockbusterpikture | gu | 75 | 6.8M | 203K | IN | ससुराल महल मायका झोपड़ी - SASURAL MAHAL MAYKA JHOP; DAHEJ KAAND - दहेज कांड; KAJAL RAGHWANI की २०२६ की दिल देहेला देने वाली नई  | UC9G_b_1FTl2NVLoSz5jDCKg |
 | TOLLYWOOD BANGLA MOVIES @tollywoodbanglamovies | bn | 72 | 13.0M | 3.4M | IN | Saat Pake Badha (সাত পাকে বাঁধা) Bengali Dubbed Fu; Moner Manush (মনের মানুষ); Maha Prithibi (মহা পৃথিবী) Bengali Full Movie | UCyoNuLIIw4wtJ5zkSNwJoyQ |
 | Bengali Entertainment @bengalientertainmenmt | bn | 71 | 3.5M | 1.1M | IN | প্রতারক; দেবীপক্ষ ধামাকা; Ei Ghar Ei Sansar | UCwUeUkUg4i1Jtl9pkP7P_Ig |
 | Movies Pitara @moviespitara-v8c | pa | 71 | 2.8M | 4K | CR | (Pind Da Sherni -2)  Diljit Dosanjh, Neeru Bajwa G; New Punjabi Movie 2026; New Punjabi Movie - Singh vs Kaur 2 - Gippy Grewal | UCTquCQ0cFA1iaLSMTLf5LZg |
@@ -208,6 +209,7 @@ Checked 2026-12-11. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Eros Universe Marathi  @erosuniversemarathi | mr | 13 | 1.6M | 212K |  | Baban; Asehi Ekada Vhave Full Movie; Gotya - गोट्या (2018) HD | UCh-MzsQuhPe6cxNPlBhXAvw |
 | Matinee Now HD @matineenowhd | pa | 13 | 4.4M | 70K | IN | New Malayalam Movie; Spadikam Full Movie; Mohanlal Comedy Full Movie | UCKH7E8Jr7_pFraJ9QEF5wdg |
 | GoldminesMarathi @goldminesmarathi | mr | 13 | 1.5M | 48K |  | Jai Mohta Devi; Kulswami Tulja Bhavani - Superhit Marathi Full Mov; Antarpat | UCzVI7GpUT4KEr6_brhFebig |
+| Movie Zentra Studios @moviezentrastudios | bn,pa | 13 | 10.0M | 13K | IN | NAJAYAZ Full Movie 2026; SURII (2026) Srileela And Suriya I New Movie I Sou; CORRURT Full Movie Hindi Dubbed 2026 | UCXOW-uSfgrsOkxyVJoixOLw |
 | Geet MP3 Movies @geetmp3movie | pa | 12 | 204.1M | 570K | IN | Shooter Full Movie; MEDAL (Full Movie) - Jayy Randhawa - Baani Sandhu ; LOVER (Full Movie) Guri - Ronak Joshi | UC2GKdedu534s9hfPlnegldA |
 | Uttar Kumar Official @uttarkumarofficial4897 | pa | 12 | 16.0M | 2.3M | IN | Love Case; Bajhin; Dhakad Ka Faisla | UCJvms0hYjQPuL_ctQypFBrg |
 | Shemaroo MarathiBana @shemaroomarathibana | mr | 12 | 1.6M | 2.3M | IN | एक गाडी बाकी अनाडी - लक्ष्मीकांत बेर्डे अशोक सराफ ; बकुळा नामदेव घोटाळे - सुपरहिट मराठी कॉमेडी मूवी - ; गौराचा नवरा - लक्ष्मीकांत बेर्डे उषा चव्हाण कुलदीप | UCBETHYM36RTO6CaMZFw4OWg |
@@ -296,6 +298,7 @@ Checked 2026-12-11. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Marathi Pictures @marathipicturesofficial | mr | 4 | 347K | 2K | IN | CARRY ON MARATHA" - Gashmeer Mahajani & Kashmira K; RAAKSHAS (2026) - Sai Tamhankar & Sharad Kelkar; FREE HIT DANKA (2026) - New Superhit Marathi Full  | UC3-CtM07KvJK8yh1V1i0c0Q |
 | Purification @purification101 | bn | 4 | 800K | 1K | BD | Nater Guru   নাটের গুরু   Jeet, Koel Mollick    Ko; তুমি আসবে বলে; Sultan The Saviour Movie Bangla সুলতান মুভি। jeet। | UCsag-aOSADcTLdJRdj7HWtQ |
 | Md Mainuddin @mdmainuddin-q6b9y | bn | 4 | 2.4M | 4K |  | Khoka 420 (খোকা ৪২০); Khoka Babu; Priyotoma | UCyOXw2MxlnwLy03ZrLNMXcQ |
+| Ashwin davipujak  @ashwin.devipujak | gu | 4 | 1.1M | 5K | IN | Manvi Ni Bhavai 1993; Vir Mangdavalo 1976; વિજય સંઘ કિરણ ભાગ 2 | UC00X_f9HIxNrbWGmiyWwAjQ |
 | Grey Matter. @nobody6377 | bn | 3 | 243K | 191 | IN | Meghnadbodh Rohoshyo (2017) 720p HDRip Full movie; Byomkesh Bakshi - Kohen Kobi Kalidas (Full Movie); Kapurush 1965 Movie of Satyajit Ray   কাপুরুষ ১৯৬৫ | UCE64nTPTHOwCH5yO7Kd8zOg |
 | Faijan Cinema Zone @faijan_payak | gu | 3 | 74K | 182 | IN | Locha Lapsi; SAHEB Gujarati Best Movie; JAAT ~ Sunny Deol New Released Action Hindi Movies | UCYWZMtU_iMawMvJJwjsvvXA |
 | Zio Recaps @ziorecaps | bn | 3 | 4.8M | 8K | BD | তিন বন্ধু প্রেম করতে গিয়ে জড়িয়ে পড়ল বিয়ের মহা; Born in a Magical World With No Magic? His Story W; Rimuru vs Eastern Empire! The Biggest War in Tensu | UC5CniiDQEWWCWU36wp8zrTQ |
@@ -444,3 +447,6 @@ Checked 2026-12-11. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Ali Malik Az @moviesalimalikaz | pa | 1 | 370K | 438 |  | 2027/ Kaka Ji Full Movie | UCtpsU3wwZcckWehIFEFY4rQ |
 | SM Health Care @smhealthcare1718 | bn | 1 | 49K | 5K | US | Shubhodrishti Full Movie (2026) | UCvms3bTWRb6rdzDfe94cO0w |
 | Movies_8pm @movies_8pm | pa | 1 | 9.8M | 30K | IN | Shikaari 2 Punjabi full Movie | UCMOCM93757VUqNL9Y5yNfPA |
+| Zara @zara-x5y9v | bn | 1 | 12K | 5K | BD | BDSaat Paake Bandha (2026) Full Movie | UCYnMRia1oy6JradLzdhL9sA |
+| RsmStudio @rsmstudio-l6b | bn | 1 | 22K | 816 | QA | Romeo (2011) Bengali Full Movie HD | UC_Dck-bMZD_kKgHFERbrK2w |
+| Comback K @combackko | bn | 1 | 17K | 176 |  | Arundhati Movie । অরুন্ধতী বাংলা মুভি। Bangla Full | UCqLmI5vJ824DA99qfDYYc5Q |
