@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-12. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-13. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -181,6 +181,7 @@ Checked 2026-12-12. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | SB Cinema Hall @sbcinemahall | bn | 20 | 12.2M | 6.0M | BD | Biday (বিদায়) Full Movie; Rokto Nishan (রক্ত নিশান) Full Movie; Valobashar Juddho (ভালোবাসার যুদ্ধ) Shabnur | UChFYpBlY-nHelvEtoR42erw |
 | સર્વાત્મા ( Supreme Soul) @supreme-soul-0-1 | gu | 20 | 2.1M | 7K | IN | મારગ બતાવે દાદા મેકરન; હરિશચંદ્ર તારામતી, Gujarati Film; ઓઢા જામ અને હોથલ પદમણી | UCDO5IuN8-BQsJvl_WS649vQ |
 | Ruhan YT @ruhanyt999 | bn | 20 | 296K | 2K | BD | RAGHU DAKAT 🔥; Projapoti 2 (প্রজাপতি ২) Bengali Full Movie; তুমি আসবে বলে | UCMU5SRj2H-g97hHye56W1TQ |
+| RDC Bangla Films @rdcbanglafilms | bn | 20 | 3.9M | 570K | IN | Shivaraj Kumar South Action Bengali Dubbed Full Mo; কাদম্বরী (Kadambari) - New Bengali Full Movie; Kadambari - Latest Bengali Full Movie | UCb22jK_2QvfN0NXJra0Cr_A |
 | JeetFilmEntertainment @jeetfilmentertainment | bn | 19 | 1.8M | 3K |  | Bojhena Shey Bojhena (2012) Soham Chakraborty; সোয়েটার: Sweater; মাটি: Maati | UCp7bRaz0L1DiN9ZV4wGceIw |
 | Express Movies @expressmovies97 | mr | 19 | 12.6M | 212K | IN | Zombie Killer (2025) New Released Movie; ODELA 3 Full Movie in Hindi Dubbed; Chamunda | UCBB-xpQTEa8TqHqwFANFXvg |
 | Lokdhun Punjabi @lokdhunpunjabi | pa | 19 | 43.5M | 14.8M | IN | ROSE ROSY TE GULAB (Full Film) Gurnam Bhullar, Maa; PHAPHEY KUTTNIYAN  (Full Movie); TERE LAYI - New Punjabi Movie 2023 II Harish Verma | UCHcDpS0TXITVs0ZrBSIsEsA |
@@ -205,6 +206,7 @@ Checked 2026-12-12. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Punjabi Express @punjabiexpress-w7v | pa | 14 | 1.9M | 5K |  | ਕੱਬਡੀ ਵੰਮ ਅਗੇਨ Kabaddi Once Again   Full Punjabi M; Yaar Anmulle; ਯਾਰੀਆਂ YAARIYAN - Full Punjabi Movie HD | UCWuzM-YDohXxRvCp49aFghQ |
 | સાધના ફિલ્મ્સ @સાધનાફિલમસ | gu | 14 | 1.0M | 108K | IN | ગરીબી માં એક રોટલી ની કિંમત..! ફૂલ મૂવી; નાની વહુ ને નોકરી નો પડારો; Mavtar Thi Moti Koi Milkat Nathi Full Movie | UCZ978rvMgC9BwNJRk5gPDvg |
 | Movie Box Entertainment @movieboxentertainment-i7r | pa | 14 | 10.7M | 40K |  | New Punjabi Movies 2024; Punjabi Movies 2025 Full Movie; New Punjabi Movies 2025 | UCAU50gFYadu8mGn6mfH6qYA |
+| Dimension_Plus_Bangla @dimensionplusbangla | bn | 14 | 1.4M | 4K | IN | রেন্ডেল: বদলার তুফান - বাংলা মুভি; দ্য ওডিসি - বাংলা মুভি; দ্য অ্যানাকোন্ডাস - বাংলা মুভি | UCM9mxfNdR-QRUSJEo6HbPmw |
 | Dhamaal Marathi @dhamaalmarathi1765 | mr | 13 | 834K | 925K | IN | किशोरी शहाणे अभिजीत केळकर चेतन दळवीचा सुपरहिट मराठ; मकरंद अनासपुरे मिताली जगताप ह्यांचा जबरदस्त मराठी ; आईच्या ममतेची जाणीव करून देणारा जबरदस्त मराठी मूवी | UCWSrv-TZ05YSiKpwlhCtgAA |
 | Eros Universe Marathi  @erosuniversemarathi | mr | 13 | 1.6M | 212K |  | Baban; Asehi Ekada Vhave Full Movie; Gotya - गोट्या (2018) HD | UCh-MzsQuhPe6cxNPlBhXAvw |
 | Matinee Now HD @matineenowhd | pa | 13 | 4.4M | 70K | IN | New Malayalam Movie; Spadikam Full Movie; Mohanlal Comedy Full Movie | UCKH7E8Jr7_pFraJ9QEF5wdg |
@@ -218,6 +220,7 @@ Checked 2026-12-12. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Bolly Screen Hits @bollyscreenhits | pa | 11 | 3.8M | 11K | AE | AWARAPAN 2 Full Movie; Bambukat 2 Full Movie 2026; Chori Chori Full Movie | UCCyCqje8lfpRkoq_pejI1NA |
 | Cinepoka @cinepokatrandingnow | bn | 11 | 18.5M | 63K | BD | Juboraaj; সুহাসিনী (Suhashini); বুক ভরা কষ্ট | UCYJ6I_YBnWsZ8ukjbHKQguw |
 | MY Bollywood Media . 2.4M views.3 hours ago… @mybollymedia2025 | mr | 11 | 109K | 459 | IN | Ved Marathi Movie; Krantijyoti Vidyalay full Marathi Movie; Jayanti 2 Marathi Movie | UCHQ9wTdjnOjgVMwTnMwVlDA |
+| iCinema @icinemashows | bn | 11 | 591K | 3K | BD | আলতা বানু (২০১৮); বিউটি সার্কাস; ডুবসাঁতার | UCAB13cUmGfoTFUG-dHAireg |
 | CamelliaFilms Production @camelliafilmsproduction | bn | 10 | 1.2M | 137K | IN | Kirtaner Por Kirtan I Full Movie I Abhimanyu M I P; Kiriti O Kalo Bhromo I Full Movie I Indraneil Seng; Subho Parinoy (শুভ পরিণয়) I Full Movie | UCW0jQbSacOuH5fWfNTwr4Sg |
 | Just Punjabi Flix @justpunjabi-das | pa | 10 | 378K | 1K | IN | Jattan Da Raule - Gippy Grewal; Manje Bistra 3; Daaru Peela De - Ammy Virk & Sonam Bajwa | UCp62txvcJ3wQOV33dSHafJw |
 | Ultra Punjabi @ultrapunjabi | pa | 10 | 991K | 177K | IN | ਯਾਰੀ, ਪਿਆਰ ਤੇ ਜ਼ਿੰਦਗੀ ਦੇ ਰੰਗਾਂ ਨਾਲ ਸਜੀ ਇੱਕ ਅਨੋਖੀ ਕ; ਰਾਜ ਬੱਬਰ ,ਪ੍ਰੀਤੀ ਸਪਰੂ ਅਤੇ ਕਿਰਨ ਖੇਰ ਦੀ ਜ਼ਬਰਦਸਤ ਪੰਜਾਬ; ਇਸ਼ਕ ਦੀ ਉਹ ਕਹਾਣੀ ਜੋ ਸਦੀਆਂ ਤੱਕ ਯਾਦ ਰਹੇਗੀ❤️Heer Ranj | UCh1dt4diI5nbXYcKwkGbL8Q |
@@ -370,6 +373,7 @@ Checked 2026-12-12. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Jivan Darshan @jivandarshan7 | gu | 2 | 918K | 87K | IN | માનવીની ભવાઈ - ( HD Gujarati Movie) Manavi Ni Bhav; નવા જોક્સ - ધીરુભાઈ સરવૈયા - દીગુભા ચુડાસમા | UC8136bWD0as1q0gOywpq8Eg |
 | Chobi Ghor Prime @chobighorprime | bn | 2 | 94K | 4K | BD | Uchit Shikkha; Ashami Bodhu (আসামি বধূ) | UCi-_mLXW1H7xAsdZTe9fGpg |
 | 47 ENTERTAINMENT STUDIO @47entertainmentstudio | bn | 2 | 15.0M | 14K | IN | Bhooth Bangla (2026) Full Movie; Vadala Full Movie in Hindi Dubbed 2026 | UC9RoNM4qXcMzedfLckkvnCw |
+| IVY Gujarati @ivy-gujarati | gu | 2 | 58K | 4K | IN | 🎬 Jignesh Barot Full Movie - Gujarati Film; Techno Garba - Jigardan Gadhavi | UCs0AROb7Te6krYDi0GiDqNA |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |
@@ -450,3 +454,4 @@ Checked 2026-12-12. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Zara @zara-x5y9v | bn | 1 | 12K | 5K | BD | BDSaat Paake Bandha (2026) Full Movie | UCYnMRia1oy6JradLzdhL9sA |
 | RsmStudio @rsmstudio-l6b | bn | 1 | 22K | 816 | QA | Romeo (2011) Bengali Full Movie HD | UC_Dck-bMZD_kKgHFERbrK2w |
 | Comback K @combackko | bn | 1 | 17K | 176 |  | Arundhati Movie । অরুন্ধতী বাংলা মুভি। Bangla Full | UCqLmI5vJ824DA99qfDYYc5Q |
+| SPSFilms @spsfilms | pa | 1 | 192K | 137 |  | Maa Da Ladla  Punjabi New Movie HD  2026 | UCaCoYrEybEZAyNZC4dIJf8Q |

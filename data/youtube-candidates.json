@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-12",
+ "_ran": "2026-12-13",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7209,5 +7209,82 @@
    "KAJAL RAGHWANI की २०२६ की दिल देहेला देने वाली नई "
   ],
   "found": "2026-12-12"
+ },
+ "UCb22jK_2QvfN0NXJra0Cr_A": {
+  "id": "UCb22jK_2QvfN0NXJra0Cr_A",
+  "name": "RDC Bangla Films",
+  "handle": "@rdcbanglafilms",
+  "subs": 570000,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 20,
+  "views": 3921040,
+  "sample": [
+   "Shivaraj Kumar South Action Bengali Dubbed Full Mo",
+   "কাদম্বরী (Kadambari) - New Bengali Full Movie",
+   "Kadambari - Latest Bengali Full Movie"
+  ],
+  "found": "2026-12-13"
+ },
+ "UCAB13cUmGfoTFUG-dHAireg": {
+  "id": "UCAB13cUmGfoTFUG-dHAireg",
+  "name": "iCinema",
+  "handle": "@icinemashows",
+  "subs": 2710,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 11,
+  "views": 591432,
+  "sample": [
+   "আলতা বানু (২০১৮)",
+   "বিউটি সার্কাস",
+   "ডুবসাঁতার"
+  ],
+  "found": "2026-12-13"
+ },
+ "UCM9mxfNdR-QRUSJEo6HbPmw": {
+  "id": "UCM9mxfNdR-QRUSJEo6HbPmw",
+  "name": "Dimension_Plus_Bangla",
+  "handle": "@dimensionplusbangla",
+  "subs": 4100,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 14,
+  "views": 1395068,
+  "sample": [
+   "রেন্ডেল: বদলার তুফান - বাংলা মুভি",
+   "দ্য ওডিসি - বাংলা মুভি",
+   "দ্য অ্যানাকোন্ডাস - বাংলা মুভি"
+  ],
+  "found": "2026-12-13"
+ },
+ "UCaCoYrEybEZAyNZC4dIJf8Q": {
+  "id": "UCaCoYrEybEZAyNZC4dIJf8Q",
+  "name": "SPSFilms",
+  "handle": "@spsfilms",
+  "subs": 137,
+  "country": "",
+  "langs": "pa",
+  "movies": 1,
+  "views": 191648,
+  "sample": [
+   "Maa Da Ladla  Punjabi New Movie HD  2026"
+  ],
+  "found": "2026-12-13"
+ },
+ "UCs0AROb7Te6krYDi0GiDqNA": {
+  "id": "UCs0AROb7Te6krYDi0GiDqNA",
+  "name": "IVY Gujarati",
+  "handle": "@ivy-gujarati",
+  "subs": 3560,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 2,
+  "views": 58132,
+  "sample": [
+   "🎬 Jignesh Barot Full Movie - Gujarati Film",
+   "Techno Garba - Jigardan Gadhavi"
+  ],
+  "found": "2026-12-13"
  }
 }
