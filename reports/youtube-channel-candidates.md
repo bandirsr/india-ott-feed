@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-13. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-14. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -20,6 +20,7 @@ Checked 2026-12-13. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Dumdar HD Movies @dumdarhdmovies | mr | 193 | 159.9M | 1.6M |  | Superhit Hindi Dubbed Blockbuster Action Romantic ; South Hindi Dubbed Action Romantic Movie Full HD 1; New Movie 2026 Superhit (HD) Blockbuster South Ind | UCjbDr8EBDdGq9cOGXNf9z2Q |
 | South Dub Marathi @southdubmarathi | mr | 187 | 2.0M | 19K |  | जंगलराज (JUNGLERAAJ) : एक भयंकर सत्य; अशी थ्रिलर-सस्पेन्स की तुमची झोप उडेल: एक छोटं दुक; गुप्तहेर : रहस्यमय खुनाचा तपास | UCbWTlW10VIoQj0_HH4wyCGQ |
 | Ultra Talkies @अलटराटॉकीज | mr | 184 | 23.6M | 297K | IN | Mrs. Sarpanch Bai (मिसेस सरपंच बाई); Delivery Boy (डिलिव्हरी बॉय); Better Half Chi Love Story(2025) | UCPM7Xibv2B5RFv7KR-JZ4ag |
+| TIP TOP WORLDWIDE LIMITED @tiptopworldwidefilms | pa | 183 | 155.6M | 2.0M | PK | MOTI SHER - Sultan Rahi, Mumtaz & Afzal Ahmed - Ti; SHAHENSHAH - Saima, Shaan Shahid, Nawaz, Shaishta,; CHOORIAN (Full Superhit Film) Saima, Moammar Rana, | UCPqe3wjkkUER9kSsfmT-ksw |
 | Lokdhun Virsa @lokdhunvirsa | pa | 182 | 30.4M | 1.7M | IN | Gurnam Bhullar - New Punjabi Movies 2025; New Punjabi Comedy Movie 2025; Gurpreet Ghuggi - New Punjabi Comedy Movie 2025 | UCr6QhX5ygzFLzrhoM8P_G_Q |
 | RDC Movie @rdcmoviez | pa | 182 | 300.2M | 9.6M | IN | SURYA THE SOLDIER -"Allu Arjun" New Released South; DIYA (2026) New Released Full Hindi Dubbed Horror ; PARTNER (2026) New Released South Superhit Comedy  | UCX3wXnsJnWxHZfqle6fLZKw |
 | Superhit Movies Junction @superhitmoviesjunction | pa | 176 | 251.0M | 706K |  | Superhit Hindi Dubbed Blockbuster Action Movie Ful; Dum The Power Man 3" Hindi Dubbed Action Movie Ful; Wanted | UC5tZTH8atIMtgxfTbEmFYbA |
@@ -106,6 +107,7 @@ Checked 2026-12-13. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Outline Media Net Films @outlinemedianetfilms | pa | 50 | 47.9M | 274K | IN | New Punjabi Movies 2023; New Punjabi Movies 2023; New Punjabi Movies 2023 | UCwdkS_zfGLYrgdEVnPNlQDQ |
 | DRJ Records Now @drjrecordsnow | bn | 49 | 11.3M | 5.0M |  | Allu Arjun; Allu Arjun; Allu Arjun | UCogmcYcqWY5PxzqPdt89_kA |
 | Bolly Blockbuster @bollyblockbuster | pa | 48 | 14.7M | 962K | IN | Veera The Power Movie; Hulchul; Hathyar | UCsT0HSQUpFHlcAqOv80V8Fg |
+| DRJ Records Regional @drjrecordsregional | pa | 48 | 11.7M | 2.1M | IN | #Kajal Raghwani; नई लव स्टोरी 2026 सुपरहिट भोजपुरी एक्शन मूवी; फूल एक्शन धमाका | UCgK793Pt3FtfR4viaV_0lZg |
 | Star Studios Premiere @starstudiospremiere | mr,gu | 47 | 194.0M | 6.1M | IN | Bazaar; Hamari Adhuri Kahani Full Hindi Movie; The Body Full Movie | UCs56ffejFhWlCvlvRIdpb9Q |
 | Yellow Digital @yellow-digital | pa | 46 | 28.7M | 93K | IN | Dev Kharoud; Ni Main Sass Kuttni (Full Movie) 😂; MADHANIYAN | UCSFhkWxhzEZsqLvpGiDbrMw |
 | Pen Movies @penmovies | gu | 46 | 703.6M | 30.1M | IN | Chatrapathi Hindi Movie 2024; Bhai; Akhanda Hindi Dubbed Movie 2024 | UC3ar28GS6o1p0m_wabfk2zw |
@@ -260,6 +262,7 @@ Checked 2026-12-13. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Mega Movie Box  @megamoviebox0 | pa | 6 | 9.5M | 29K | IN | New Punjabi Movies 2025; New Punjabi Movies 2025; New Punjabi Movies 2025 | UC3wjEztUrEfYJyRIhfyIO5A |
 | GrandScreen Cinema @grandscreencinema-d1y | pa | 6 | 373K | 517 |  | Jattave; Badlam; Rajpath | UCtWTTzNgJugtqry_89nWpoA |
 | Mini Movie @minimovieangeldigital | bn | 6 | 57K | 2.4M | IN | Jyoti; Paapi; Kaal | UC5oehLD1DWEa4ErAa7h9f9Q |
+| Everything Old is Gold @everythingoldisgold2019 | pa | 6 | 646K | 23K | IN | Hollywood Hindi Dubbed -Horror  Movie-Part of Evil; ਕਣਕਾਂ ਦੇ ਓਹਲੇ; Full-Punjabi-Film-- Bharjaee (1964)-everything- ol | UCHgAqcJk-Vq0dGq7h7vunsQ |
 | Mirchi Kolkata @mirchikolkata1391 | bn | 5 | 2.4M | 8K | IN | Byomkesh Phire Elo [2014]; Bengali Byomkesh Bakshi 2010; Feluda | UCPR-pTHJ6hwiIyERRuZcRDQ |
 | MovieVerse 2.0 @movieverse2.0-m | bn | 5 | 583K | 3K | BD | Dev & Subhashree New Movie 2026; DeSu7 (2026) Bengali Full Movie; Deva (দেবা) | UCNKumz8o0_RM0x9uCePqs5Q |
 | White Hill Entertainment @whitehillentertainment | pa | 5 | 1.4M | 2.5M | IN | Ardab Mutiyaran (Full Movie) Sonam Bajwa; JIND MAHI (FULL MOVIE) HINDI DUBBED; SHAREEK 2 (Full Movie) | UCuMDOGECl2CBEe02-k2bi_A |
@@ -374,6 +377,7 @@ Checked 2026-12-13. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Chobi Ghor Prime @chobighorprime | bn | 2 | 94K | 4K | BD | Uchit Shikkha; Ashami Bodhu (আসামি বধূ) | UCi-_mLXW1H7xAsdZTe9fGpg |
 | 47 ENTERTAINMENT STUDIO @47entertainmentstudio | bn | 2 | 15.0M | 14K | IN | Bhooth Bangla (2026) Full Movie; Vadala Full Movie in Hindi Dubbed 2026 | UC9RoNM4qXcMzedfLckkvnCw |
 | IVY Gujarati @ivy-gujarati | gu | 2 | 58K | 4K | IN | 🎬 Jignesh Barot Full Movie - Gujarati Film; Techno Garba - Jigardan Gadhavi | UCs0AROb7Te6krYDi0GiDqNA |
+| AH Movies @ahmoviespunjabi | pa | 2 | 538K | 4K | IN | Chal Mera Putt 4; Panchhi Full Movie | UClcrJavudy251eYSeHSx1QA |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |

@@ -1,9 +1,9 @@
-# Language reports - 2026-12-13
+# Language reports - 2026-12-14
 
-89 "also in another language" reports; 2 agreeing reports add a language.
+90 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- none
+- Oh..! Sukumari (movie:1592679) +te from 2 reports
 
 ## Waiting for more reports
 - Mookuthi Amman 2 (movie:1327835) +pa: 1/2
@@ -32,7 +32,6 @@
 - Srimathi (movie:1737773) +te: 1/2
 - Love Always (tv:337054) +ta: 1/2
 - Sigma (movie:1395215) +te: 1/2
-- Oh..! Sukumari (movie:1592679) +te: 1/2
 - Saayavanam (movie:1310458) +te: 1/2
 - Anakapalli (movie:1690876) +te: 1/2
 - Dilwali Diwali (movie:1810711) +te: 1/2

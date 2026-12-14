@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-13",
+ "_ran": "2026-12-14",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7286,5 +7286,80 @@
    "Techno Garba - Jigardan Gadhavi"
   ],
   "found": "2026-12-13"
+ },
+ "UCrDoR9RdxhxNQZYVO73SrZw": {
+  "id": "UCrDoR9RdxhxNQZYVO73SrZw",
+  "name": "SVF Classics",
+  "handle": "@svfclassics",
+  "subs": 161000,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 0,
+  "views": 0,
+  "sample": [],
+  "found": "2026-12-14"
+ },
+ "UCHgAqcJk-Vq0dGq7h7vunsQ": {
+  "id": "UCHgAqcJk-Vq0dGq7h7vunsQ",
+  "name": "Everything Old is Gold",
+  "handle": "@everythingoldisgold2019",
+  "subs": 22500,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 6,
+  "views": 645734,
+  "sample": [
+   "Hollywood Hindi Dubbed -Horror  Movie-Part of Evil",
+   "ਕਣਕਾਂ ਦੇ ਓਹਲੇ",
+   "Full-Punjabi-Film-- Bharjaee (1964)-everything- ol"
+  ],
+  "found": "2026-12-14"
+ },
+ "UCPqe3wjkkUER9kSsfmT-ksw": {
+  "id": "UCPqe3wjkkUER9kSsfmT-ksw",
+  "name": "TIP TOP WORLDWIDE LIMITED",
+  "handle": "@tiptopworldwidefilms",
+  "subs": 2020000,
+  "country": "PK",
+  "langs": "pa",
+  "movies": 183,
+  "views": 155595141,
+  "sample": [
+   "MOTI SHER - Sultan Rahi, Mumtaz & Afzal Ahmed - Ti",
+   "SHAHENSHAH - Saima, Shaan Shahid, Nawaz, Shaishta,",
+   "CHOORIAN (Full Superhit Film) Saima, Moammar Rana,"
+  ],
+  "found": "2026-12-14"
+ },
+ "UClcrJavudy251eYSeHSx1QA": {
+  "id": "UClcrJavudy251eYSeHSx1QA",
+  "name": "AH Movies",
+  "handle": "@ahmoviespunjabi",
+  "subs": 3650,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 2,
+  "views": 537920,
+  "sample": [
+   "Chal Mera Putt 4",
+   "Panchhi Full Movie"
+  ],
+  "found": "2026-12-14"
+ },
+ "UCgK793Pt3FtfR4viaV_0lZg": {
+  "id": "UCgK793Pt3FtfR4viaV_0lZg",
+  "name": "DRJ Records Regional",
+  "handle": "@drjrecordsregional",
+  "subs": 2130000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 48,
+  "views": 11679914,
+  "sample": [
+   "#Kajal Raghwani",
+   "नई लव स्टोरी 2026 सुपरहिट भोजपुरी एक्शन मूवी",
+   "फूल एक्शन धमाका"
+  ],
+  "found": "2026-12-14"
  }
 }
