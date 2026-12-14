@@ -3,7 +3,7 @@
 90 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Oh..! Sukumari (movie:1592679) +te from 2 reports
+- none
 
 ## Waiting for more reports
 - Mookuthi Amman 2 (movie:1327835) +pa: 1/2
