@@ -1,7 +1,8 @@
-# User reports - 2026-12-13
+# User reports - 2026-12-14
 
-147 reports, newest first.
+148 reports, newest first.
 
+- **Oh..! Sukumari** - Also in another language (2026-12-13; android) [audio: te]
 - **Hanuman Ansh** - Also in another language (2026-12-10; Telugu, android) [audio: te]
 - **Kandhakottai** - Also in another language (2026-12-08; Telugu, android) [audio: te]
 - **Mookuthi Amman 2** - Also in another language (2026-12-07; android) [audio: pa,hi,te,ta]
