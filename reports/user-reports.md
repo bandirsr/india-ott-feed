@@ -1,7 +1,8 @@
 # User reports - 2026-12-14
 
-148 reports, newest first.
+149 reports, newest first.
 
+- **Maya Lady** - Also in another language (2026-12-14; Telugu, android) [audio: te]
 - **Oh..! Sukumari** - Also in another language (2026-12-13; android) [audio: te]
 - **Hanuman Ansh** - Also in another language (2026-12-10; Telugu, android) [audio: te]
 - **Kandhakottai** - Also in another language (2026-12-08; Telugu, android) [audio: te]
