@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-14. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-15. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -263,6 +263,7 @@ Checked 2026-12-14. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | GrandScreen Cinema @grandscreencinema-d1y | pa | 6 | 373K | 517 |  | Jattave; Badlam; Rajpath | UCtWTTzNgJugtqry_89nWpoA |
 | Mini Movie @minimovieangeldigital | bn | 6 | 57K | 2.4M | IN | Jyoti; Paapi; Kaal | UC5oehLD1DWEa4ErAa7h9f9Q |
 | Everything Old is Gold @everythingoldisgold2019 | pa | 6 | 646K | 23K | IN | Hollywood Hindi Dubbed -Horror  Movie-Part of Evil; ਕਣਕਾਂ ਦੇ ਓਹਲੇ; Full-Punjabi-Film-- Bharjaee (1964)-everything- ol | UCHgAqcJk-Vq0dGq7h7vunsQ |
+| Punjab Flix Channel @punjabflixchannel | pa | 6 | 1.6M | 2K | IN | Mitti De Putt Punjabi Movies 2025 Full movie; Warring 3 Punjabi Movies 2026 Full movie; HATHYAR 2 Full Punjabi Movie | UCaskmpzydfzqlJYwwE-CVvA |
 | Mirchi Kolkata @mirchikolkata1391 | bn | 5 | 2.4M | 8K | IN | Byomkesh Phire Elo [2014]; Bengali Byomkesh Bakshi 2010; Feluda | UCPR-pTHJ6hwiIyERRuZcRDQ |
 | MovieVerse 2.0 @movieverse2.0-m | bn | 5 | 583K | 3K | BD | Dev & Subhashree New Movie 2026; DeSu7 (2026) Bengali Full Movie; Deva (দেবা) | UCNKumz8o0_RM0x9uCePqs5Q |
 | White Hill Entertainment @whitehillentertainment | pa | 5 | 1.4M | 2.5M | IN | Ardab Mutiyaran (Full Movie) Sonam Bajwa; JIND MAHI (FULL MOVIE) HINDI DUBBED; SHAREEK 2 (Full Movie) | UCuMDOGECl2CBEe02-k2bi_A |
@@ -459,3 +460,5 @@ Checked 2026-12-14. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | RsmStudio @rsmstudio-l6b | bn | 1 | 22K | 816 | QA | Romeo (2011) Bengali Full Movie HD | UC_Dck-bMZD_kKgHFERbrK2w |
 | Comback K @combackko | bn | 1 | 17K | 176 |  | Arundhati Movie । অরুন্ধতী বাংলা মুভি। Bangla Full | UCqLmI5vJ824DA99qfDYYc5Q |
 | SPSFilms @spsfilms | pa | 1 | 192K | 137 |  | Maa Da Ladla  Punjabi New Movie HD  2026 | UCaCoYrEybEZAyNZC4dIJf8Q |
+| Rafiqff @rafiqff-o8e | bn | 1 | 1.9M | 2K |  | প্রেমের প্রতিশোধ | UCQZX4FBoXNpA_4-oxfyCEnA |
+| Punjabi Chaska @punjabichaska1 | pa | 1 | 468K | 11K | IN | Moh | UCbHvxGS7NAlIERXrxwof0RA |

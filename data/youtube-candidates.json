@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-14",
+ "_ran": "2026-12-15",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7361,5 +7361,49 @@
    "फूल एक्शन धमाका"
   ],
   "found": "2026-12-14"
+ },
+ "UCQZX4FBoXNpA_4-oxfyCEnA": {
+  "id": "UCQZX4FBoXNpA_4-oxfyCEnA",
+  "name": "Rafiqff",
+  "handle": "@rafiqff-o8e",
+  "subs": 2090,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 1901110,
+  "sample": [
+   "প্রেমের প্রতিশোধ"
+  ],
+  "found": "2026-12-15"
+ },
+ "UCaskmpzydfzqlJYwwE-CVvA": {
+  "id": "UCaskmpzydfzqlJYwwE-CVvA",
+  "name": "Punjab Flix Channel",
+  "handle": "@punjabflixchannel",
+  "subs": 1790,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 6,
+  "views": 1612271,
+  "sample": [
+   "Mitti De Putt Punjabi Movies 2025 Full movie",
+   "Warring 3 Punjabi Movies 2026 Full movie",
+   "HATHYAR 2 Full Punjabi Movie"
+  ],
+  "found": "2026-12-15"
+ },
+ "UCbHvxGS7NAlIERXrxwof0RA": {
+  "id": "UCbHvxGS7NAlIERXrxwof0RA",
+  "name": "Punjabi Chaska",
+  "handle": "@punjabichaska1",
+  "subs": 10700,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 1,
+  "views": 467579,
+  "sample": [
+   "Moh"
+  ],
+  "found": "2026-12-15"
  }
 }

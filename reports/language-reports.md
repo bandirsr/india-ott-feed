@@ -1,11 +1,12 @@
-# Language reports - 2026-12-14
+# Language reports - 2026-12-15
 
-90 "also in another language" reports; 2 agreeing reports add a language.
+91 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
 
 ## Waiting for more reports
+- Maya Lady (movie:1808841) +te: 1/2
 - Mookuthi Amman 2 (movie:1327835) +pa: 1/2
 - Mookuthi Amman 2 (movie:1327835) +te: 1/2
 - Pradhama Drishtiya Kuttakkar (movie:1544847) +te: 1/2
