@@ -1,7 +1,8 @@
-# User reports - 2026-12-14
+# User reports - 2026-12-15
 
-149 reports, newest first.
+150 reports, newest first.
 
+- **Jance** - Missing title (2026-12-15; Telugu, android)
 - **Maya Lady** - Also in another language (2026-12-14; Telugu, android) [audio: te]
 - **Oh..! Sukumari** - Also in another language (2026-12-13; android) [audio: te]
 - **Hanuman Ansh** - Also in another language (2026-12-10; Telugu, android) [audio: te]
