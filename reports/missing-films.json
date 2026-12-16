@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "languages": [
   {
    "code": "te",
@@ -65,15 +65,7 @@
      "id": 656908,
      "title": "Ramayana: Rise of a Legend",
      "released": "2026-11-05",
-     "popularity": 52,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1375156,
-     "title": "Udta Teer",
-     "released": "2026-10-23",
-     "popularity": 4,
+     "popularity": 51,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -121,7 +113,7 @@
      "id": 1374689,
      "title": "Pyre",
      "released": "2026-10-30",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -343,7 +335,7 @@
      "id": 1612811,
      "title": "Disco",
      "released": "2026-11-06",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -407,7 +399,7 @@
      "id": 1848324,
      "title": "Madhumozhi",
      "released": "2026-11-13",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -415,7 +407,7 @@
      "id": 1790417,
      "title": "Dhanushkodiyilekku",
      "released": "2026-10-09",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -510,7 +502,7 @@
      "id": 1093467,
      "title": "Detective Teekshanaa",
      "released": "2026-08-07",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -669,7 +661,7 @@
      "id": 1728829,
      "title": "Bhootu Aaya Bhago",
      "released": "2026-10-02",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -677,7 +669,7 @@
      "id": 1242197,
      "title": "Beporoya",
      "released": "2026-09-17",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -911,7 +903,7 @@
      "id": 1650810,
      "title": "Baggo",
      "released": "2026-08-28",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
