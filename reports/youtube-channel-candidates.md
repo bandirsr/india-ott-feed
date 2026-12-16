@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-15. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-16. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -18,6 +18,7 @@ Checked 2026-12-15. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Jordaar Movies @jordaarmovies | bn | 196 | 102.3M | 1.2M | IN | Middle Class; Tamannaah Super Hit Telugu Horror Thriller FULL HD; #Single | UC-Cr9d3RRxPWFAd2ALXGfWQ |
 | Ultra 4K Movies @ultramovies4k | pa | 196 | 116.2M | 2.5M | IN | KARAN ARJUN 1995 Action Full Movie 4K; NAYANTHARA'S New South Blockbuster ANNAPOORANI 202; VARUN DHAWAN's Superhit Action MAIN TERA HERO 2014 | UCh7chdVHhcQmzQgZopUrbxQ |
 | Dumdar HD Movies @dumdarhdmovies | mr | 193 | 159.9M | 1.6M |  | Superhit Hindi Dubbed Blockbuster Action Romantic ; South Hindi Dubbed Action Romantic Movie Full HD 1; New Movie 2026 Superhit (HD) Blockbuster South Ind | UCjbDr8EBDdGq9cOGXNf9z2Q |
+| tommydan55 @tommydan55 | bn | 192 | 51.5M | 237K | US | Chaoa Paoa - Bengali - Uttam, Suchitra; Sare Chuattar - Bengali - Tulsi Chakraborty, Molin; Saptapadi - Bengali - Uttam, Suchitra | UCodYv3Bc-NXDNTz8ntYVMIg |
 | South Dub Marathi @southdubmarathi | mr | 187 | 2.0M | 19K |  | जंगलराज (JUNGLERAAJ) : एक भयंकर सत्य; अशी थ्रिलर-सस्पेन्स की तुमची झोप उडेल: एक छोटं दुक; गुप्तहेर : रहस्यमय खुनाचा तपास | UCbWTlW10VIoQj0_HH4wyCGQ |
 | Ultra Talkies @अलटराटॉकीज | mr | 184 | 23.6M | 297K | IN | Mrs. Sarpanch Bai (मिसेस सरपंच बाई); Delivery Boy (डिलिव्हरी बॉय); Better Half Chi Love Story(2025) | UCPM7Xibv2B5RFv7KR-JZ4ag |
 | TIP TOP WORLDWIDE LIMITED @tiptopworldwidefilms | pa | 183 | 155.6M | 2.0M | PK | MOTI SHER - Sultan Rahi, Mumtaz & Afzal Ahmed - Ti; SHAHENSHAH - Saima, Shaan Shahid, Nawaz, Shaishta,; CHOORIAN (Full Superhit Film) Saima, Moammar Rana, | UCPqe3wjkkUER9kSsfmT-ksw |
@@ -335,6 +336,7 @@ Checked 2026-12-15. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | sumit.chaudhary. @chaudhary.sumit.x | pa | 3 | 323K | 1K | IN | Mr. & Mrs. 420 Return full movie (2018) in punjabi; Singh vs Kaur full movie (2013) in punjabi; Medal new punjabi movie (2023) in full HD quality  | UCCGIsMKvLAh_OuohGPU0Rsw |
 | API Indian Movie Hub @apiindianmoviehub | gu | 3 | 527K | 74K | IN | खुश राज; અગિયાર; ഹാപ്പി రాజ్ | UCV60DDM_rBGyxA08ViYwwMw |
 | Desi Movies @desi-moviess | pa | 3 | 2.9M | 6K |  | Sher Bagga Full Movie (2022) in Punjabi; Honsla Rakh (2021) with English Subtitles I Diljit; Nikka Zaildar 3 (2019) Full Punjabi Movie with Eng | UCUT6cUsyfCoT4ppGdLGR3OA |
+| CBitss Entertainment @cbitssentertainment | pa | 3 | 19.0M | 83K | IN | Bapu Ni Manda Mera (Full Movie) Karamjit Anmol; Jee Ve Sohneya Jee; The Error (Full Movie) | UCzsOF-a3OGgGq4OCAh8H_5g |
 | Bangla films @banglafilms-s8r | bn | 2 | 427K | 880 |  | Mon Je Kore Uru Uru (2010) Bengali full move Kolka; Prem amar bangla full move (2009) romantic move so | UCP-CpGwYAZiNyieYEYwf1yQ |
 | Habijabi Talkies @habijabitalkies | bn | 2 | 2.9M | 10K |  | Suryatapa (1965) - Bengali Cinema । Story, Context; Mayamriga (মায়ামৃগ) | UCaEXLZuvHdkKoLB8hderftQ |
 | EpicFlicks🎬 @illuminatii22 | mr | 2 | 55K | 46 |  | Ti Sadhya Kay Karte Marathi Full Movie; Chi Va Chi Sau Ka | UCP7Q7PtQUWIVlpjHayKWOrA |
@@ -379,6 +381,7 @@ Checked 2026-12-15. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | 47 ENTERTAINMENT STUDIO @47entertainmentstudio | bn | 2 | 15.0M | 14K | IN | Bhooth Bangla (2026) Full Movie; Vadala Full Movie in Hindi Dubbed 2026 | UC9RoNM4qXcMzedfLckkvnCw |
 | IVY Gujarati @ivy-gujarati | gu | 2 | 58K | 4K | IN | 🎬 Jignesh Barot Full Movie - Gujarati Film; Techno Garba - Jigardan Gadhavi | UCs0AROb7Te6krYDi0GiDqNA |
 | AH Movies @ahmoviespunjabi | pa | 2 | 538K | 4K | IN | Chal Mera Putt 4; Panchhi Full Movie | UClcrJavudy251eYSeHSx1QA |
+| Apex Punjabi @apexpunjabi | pa | 2 | 181K | 936K | IN | "Ringa Ringa Roses" ( Full Movie ) A New Punjabi H; Tere Larh Laggi Ha (Full Movie) Fateh Siyan | UCLFMy_lMGqQueNZHy7bUtIg |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |
@@ -462,3 +465,4 @@ Checked 2026-12-15. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | SPSFilms @spsfilms | pa | 1 | 192K | 137 |  | Maa Da Ladla  Punjabi New Movie HD  2026 | UCaCoYrEybEZAyNZC4dIJf8Q |
 | Rafiqff @rafiqff-o8e | bn | 1 | 1.9M | 2K |  | প্রেমের প্রতিশোধ | UCQZX4FBoXNpA_4-oxfyCEnA |
 | Punjabi Chaska @punjabichaska1 | pa | 1 | 468K | 11K | IN | Moh | UCbHvxGS7NAlIERXrxwof0RA |
+| Sidhu Brothers Entertainment @sidhubrothersentertainment | pa | 1 | 1.6M | 159K | IN | Ielts Wale Yaar | UCbjoSN0Cj9mS9tXutgpu_XQ |

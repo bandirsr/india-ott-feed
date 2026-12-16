@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-15",
+ "_ran": "2026-12-16",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7405,5 +7405,66 @@
    "Moh"
   ],
   "found": "2026-12-15"
+ },
+ "UCodYv3Bc-NXDNTz8ntYVMIg": {
+  "id": "UCodYv3Bc-NXDNTz8ntYVMIg",
+  "name": "tommydan55",
+  "handle": "@tommydan55",
+  "subs": 237000,
+  "country": "US",
+  "langs": "bn",
+  "movies": 192,
+  "views": 51500014,
+  "sample": [
+   "Chaoa Paoa - Bengali - Uttam, Suchitra",
+   "Sare Chuattar - Bengali - Tulsi Chakraborty, Molin",
+   "Saptapadi - Bengali - Uttam, Suchitra"
+  ],
+  "found": "2026-12-16"
+ },
+ "UCLFMy_lMGqQueNZHy7bUtIg": {
+  "id": "UCLFMy_lMGqQueNZHy7bUtIg",
+  "name": "Apex Punjabi",
+  "handle": "@apexpunjabi",
+  "subs": 936000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 2,
+  "views": 181212,
+  "sample": [
+   "\"Ringa Ringa Roses\" ( Full Movie ) A New Punjabi H",
+   "Tere Larh Laggi Ha (Full Movie) Fateh Siyan"
+  ],
+  "found": "2026-12-16"
+ },
+ "UCzsOF-a3OGgGq4OCAh8H_5g": {
+  "id": "UCzsOF-a3OGgGq4OCAh8H_5g",
+  "name": "CBitss Entertainment",
+  "handle": "@cbitssentertainment",
+  "subs": 83100,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 3,
+  "views": 18998472,
+  "sample": [
+   "Bapu Ni Manda Mera (Full Movie) Karamjit Anmol",
+   "Jee Ve Sohneya Jee",
+   "The Error (Full Movie)"
+  ],
+  "found": "2026-12-16"
+ },
+ "UCbjoSN0Cj9mS9tXutgpu_XQ": {
+  "id": "UCbjoSN0Cj9mS9tXutgpu_XQ",
+  "name": "Sidhu Brothers Entertainment",
+  "handle": "@sidhubrothersentertainment",
+  "subs": 159000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 1,
+  "views": 1623877,
+  "sample": [
+   "Ielts Wale Yaar"
+  ],
+  "found": "2026-12-16"
  }
 }
