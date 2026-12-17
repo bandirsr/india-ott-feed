@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-16",
+ "_ran": "2026-12-17",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7466,5 +7466,35 @@
    "Ielts Wale Yaar"
   ],
   "found": "2026-12-16"
+ },
+ "UCmJBS-b2vqRoH4XGG0lO5yg": {
+  "id": "UCmJBS-b2vqRoH4XGG0lO5yg",
+  "name": "BRI Boss Gaming ",
+  "handle": "@bribossgaming",
+  "subs": 11200,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 10,
+  "views": 4593,
+  "sample": [
+   "ছাগলটি আসলে কোন খুঁটিতে বাঁধা আছে? 🤔 ১০, ২০, ৩০, ",
+   "🛑LIVE 🎁(5k) Subscriber হলে 5×Weekly diamond💎 Gi",
+   "🛑LIVE 🎁(5k) Subscriber হলে 5×Weekly diamond💎 Gi"
+  ],
+  "found": "2026-12-17"
+ },
+ "UC2yX08u7c2STIyOVKoE5s4g": {
+  "id": "UC2yX08u7c2STIyOVKoE5s4g",
+  "name": "ভোজপুরি চ্যানেল",
+  "handle": "@news.channel.2026",
+  "subs": 1480,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 890532,
+  "sample": [
+   "CHALLENGE 2 (2012)"
+  ],
+  "found": "2026-12-17"
  }
 }

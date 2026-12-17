@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-16. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-17. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -230,6 +230,7 @@ Checked 2026-12-16. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Marathi Box Office @marathiboxoffice89 | mr | 10 | 5.4M | 10K |  | Zapatlela 2 marathi Movie ( झपाटलेला २ ) lakxa, Ta; कागर Kagar New Marathi Full Movie HD  Full marathi; Aandhali Koshimbir आंधळी कोशिंबीर | UC4FF907w4ezHk6eYcJmruOg |
 | Venus Movies Regional @venusmoviesregional | mr | 10 | 2.1M | 5.0M |  | Lagin Majhya Khandobach; Yadav Pan Bhandar; Hero Varrdiwala | UCSxyBU5qkA7KTwERXYHpN-A |
 | TMP Studios @tmpstudios | pa | 10 | 3.8M | 169K | IN | Punjabi Comedy Movie 2026; Latest Punjabi Movie 2026; Latest Punjabi Comedy Movie | UCv0zfBvc7gvF9LX1njZisRQ |
+| BRI Boss Gaming  @bribossgaming | bn | 10 | 5K | 11K | BD | ছাগলটি আসলে কোন খুঁটিতে বাঁধা আছে? 🤔 ১০, ২০, ৩০, ; 🛑LIVE 🎁(5k) Subscriber হলে 5×Weekly diamond💎 Gi; 🛑LIVE 🎁(5k) Subscriber হলে 5×Weekly diamond💎 Gi | UCmJBS-b2vqRoH4XGG0lO5yg |
 | EverestTalkies @everesttalkies01 | mr | 9 | 6.0M | 320K | IN | Shutter; कायद्याचं बोला (Kaydyacha Bola); Rajwade and Sons | UC6fEAf3vBs1W0gCEFNrDOIg |
 | Me Marathi @marathibanaofficial | mr | 9 | 4.4M | 5K | IN | गावच्या राजकारणाचा फुल्ल तमाशा! 😂; राजकारण की तमाशा?; तूच खरी घरची लक्ष्मी | UCafvhaJpEBJvqi2rVuWTdcg |
 | S.B Fun club @s.bfunclub | mr | 9 | 269K | 223 |  | New Marathi Movie; New Marathi Movie; Takatak 2 (2025) | UCtmIiqsqkpSbwKNcQtNSfDg |
@@ -466,3 +467,4 @@ Checked 2026-12-16. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Rafiqff @rafiqff-o8e | bn | 1 | 1.9M | 2K |  | প্রেমের প্রতিশোধ | UCQZX4FBoXNpA_4-oxfyCEnA |
 | Punjabi Chaska @punjabichaska1 | pa | 1 | 468K | 11K | IN | Moh | UCbHvxGS7NAlIERXrxwof0RA |
 | Sidhu Brothers Entertainment @sidhubrothersentertainment | pa | 1 | 1.6M | 159K | IN | Ielts Wale Yaar | UCbjoSN0Cj9mS9tXutgpu_XQ |
+| ভোজপুরি চ্যানেল @news.channel.2026 | bn | 1 | 891K | 1K |  | CHALLENGE 2 (2012) | UC2yX08u7c2STIyOVKoE5s4g |
