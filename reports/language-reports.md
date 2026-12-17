@@ -1,11 +1,12 @@
 # Language reports - 2026-12-17
 
-94 "also in another language" reports; 2 agreeing reports add a language.
+95 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
 
 ## Waiting for more reports
+- Delivery Boy (movie:1728047) +te: 1/2
 - Aavesham (movie:1084812) +te: 1/2
 - Maya Lady (movie:1808841) +te: 1/2
 - Mookuthi Amman 2 (movie:1327835) +pa: 1/2
