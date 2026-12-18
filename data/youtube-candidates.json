@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-17",
+ "_ran": "2026-12-18",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7496,5 +7496,139 @@
    "CHALLENGE 2 (2012)"
   ],
   "found": "2026-12-17"
+ },
+ "UClCgjewncLxuGX-bkL8Ij_Q": {
+  "id": "UClCgjewncLxuGX-bkL8Ij_Q",
+  "name": "Rafy YT",
+  "handle": "@rafyyt-c7k",
+  "subs": 24,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 11,
+  "sample": [
+   "KGF Chapter 3 (2026)"
+  ],
+  "found": "2026-12-18"
+ },
+ "UCNzSmD4Xyr3PSHqrZ0-BAzw": {
+  "id": "UCNzSmD4Xyr3PSHqrZ0-BAzw",
+  "name": "lt's Trend ",
+  "handle": "@ltstrend-d1l",
+  "subs": 7690,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 1,
+  "views": 28979,
+  "sample": [
+   "Arundhati (2014)"
+  ],
+  "found": "2026-12-18"
+ },
+ "UCzi14ZbF1x76GwnCe2mrhgw": {
+  "id": "UCzi14ZbF1x76GwnCe2mrhgw",
+  "name": "Islamic Zone",
+  "handle": "@islamic.7818",
+  "subs": 8450,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 1,
+  "views": 112011,
+  "sample": [
+   "BDSaat Paake Bandha 2025 Full Movie Jeet Koel Mall"
+  ],
+  "found": "2026-12-18"
+ },
+ "UCYxDHiAIiZgjv-rJ9Up36IA": {
+  "id": "UCYxDHiAIiZgjv-rJ9Up36IA",
+  "name": "Reelmohar Cinema",
+  "handle": "@reelmoharcinema",
+  "subs": 50000,
+  "country": "US",
+  "langs": "bn",
+  "movies": 21,
+  "views": 39817927,
+  "sample": [
+   "SCIENCE (2027) Mahesh Babu New Released Hindi Dubb",
+   "AGENTS (2026)",
+   "BLAST (2027)"
+  ],
+  "found": "2026-12-18"
+ },
+ "UCY7tB-mpvlQeWgaCCS1Cmwg": {
+  "id": "UCY7tB-mpvlQeWgaCCS1Cmwg",
+  "name": "GoldminesAction",
+  "handle": "@goldminesactionmovies",
+  "subs": 15300000,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 43,
+  "views": 8335277,
+  "sample": [
+   "कंचना 2 (HD)",
+   "सन ऑफ़ सत्यमूर्ति (HD)",
+   "येवडु (HD)"
+  ],
+  "found": "2026-12-18"
+ },
+ "UCs570zdFq_NNA5OcV8chnHw": {
+  "id": "UCs570zdFq_NNA5OcV8chnHw",
+  "name": "Goldmines Movies",
+  "handle": "@goldmineshindi",
+  "subs": 31000000,
+  "country": "",
+  "langs": "bn",
+  "movies": 43,
+  "views": 9247796,
+  "sample": [
+   "सुपर खिलाडी 4 (HD)",
+   "पुलिसवाला गुंडा 2 (HD)",
+   "Bhaskar The Rascal (HD)"
+  ],
+  "found": "2026-12-18"
+ },
+ "UCkkfTjARY6AMMYnz6PygwFw": {
+  "id": "UCkkfTjARY6AMMYnz6PygwFw",
+  "name": "Born To Create",
+  "handle": "@borntocreate-c9n",
+  "subs": 922,
+  "country": "",
+  "langs": "bn",
+  "movies": 1,
+  "views": 798852,
+  "sample": [
+   "Shubho Drishti শুভদৃষ্টি মুভি"
+  ],
+  "found": "2026-12-18"
+ },
+ "UCeLr2DpsUTGDcqy10GLGJ2w": {
+  "id": "UCeLr2DpsUTGDcqy10GLGJ2w",
+  "name": "OPINDER FILMY VLOG",
+  "handle": "@opinderfilmyvlog",
+  "subs": 20400,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 1,
+  "views": 3981704,
+  "sample": [
+   "New Punjabi Movies 2022 Full Movie   Punjabi Movie"
+  ],
+  "found": "2026-12-18"
+ },
+ "UC1-bn9J40q_IbCa5slmHUgA": {
+  "id": "UC1-bn9J40q_IbCa5slmHUgA",
+  "name": "Lolipop Movies",
+  "handle": "@lolipopmovies",
+  "subs": 251000,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 101,
+  "views": 11674874,
+  "sample": [
+   "अकेली देवरानी पाँच जेठानी - AKELI DEVRANI PAANCH J",
+   "PM बहुरिया - NEW BHOJPURI MOVIE",
+   "बड़की PM मझलकी CM छोटकी DM - NEW BHOJPURI MOVIE 202"
+  ],
+  "found": "2026-12-18"
  }
 }

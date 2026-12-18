@@ -1,4 +1,4 @@
-# Language reports - 2026-12-17
+# Language reports - 2026-12-18
 
 95 "also in another language" reports; 2 agreeing reports add a language.
 

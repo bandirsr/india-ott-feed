@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-17. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-18. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -54,6 +54,7 @@ Checked 2026-12-17. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Miniplex Screen @miniplexscreen | bn,pa | 106 | 97.5M | 147K | IN | DON 3 (Hindi Dubbed) Full Movie; Ravi Teja & Nayanthara Full Action Movie; RAAKA | UC-pvx_zw5sKRQTQQKISEwrg |
 | 21 Pictures  @21picturess | pa | 106 | 79.7M | 345K | MX | Welcome To The Jungle Full Comedy Movie 2026; #DQ41 Full Movie Hindi Dubbed; BAAP (2026) Full Movie | UCV6aLfyqUqHYqOW3lNgWyRg |
 | Heart Cinema @heartbengalicinema | bn | 102 | 5.6M | 208K | IN | Superhit Blockbuster Bengali Movie  l  Ekhane Aama; South Superhit l Blockbuster l Bengali Dubbing  l ; Superhit Blockbuster Bengali Action  Movie  l  Bha | UCUBfQ5kEayQzfUCAxWUJOQQ |
+| Lolipop Movies @lolipopmovies | gu | 101 | 11.7M | 251K | IN | अकेली देवरानी पाँच जेठानी - AKELI DEVRANI PAANCH J; PM बहुरिया - NEW BHOJPURI MOVIE; बड़की PM मझलकी CM छोटकी DM - NEW BHOJPURI MOVIE 202 | UC1-bn9J40q_IbCa5slmHUgA |
 | Bengali Movies- Heart Entertainment @heartentertainmentkolkata | bn | 98 | 8.1M | 559K | IN | Superhit Bengali Blockbuster  Movie HD  l  Ashroy ; Superhit Bengali Blockbuster  Movie HD  l  Bhagya ; Superhit Bengali Dubbing Movie l  Ichchhadhari Naa | UCrNlibMKawzoZq35KOBevIQ |
 | Marathi Chitrapat (मराठी चित्रपट) @marathichitrapat | mr | 96 | 2.0M | 657K | IN | Bol Baby Bol New Comedy Marathi Movie 🤣; धाव मन्या धाव; जिजाऊंनी तलवार हाती घेऊन मुघलांवर धाडसी हल्ला केला | UCVbCd1MIXr23-44SJwg_z0g |
 | Bengali Movies - Entertainment Media @entertainmentmediabengalimovie | bn | 95 | 8.9M | 452K | IN | Superhit Blockbuster Action Romantic Bengali Movie; Superhit Bengali Full Movie; Lady Singham | UCrsAXt8tH2s5eg4nRd-UZng |
@@ -114,6 +115,8 @@ Checked 2026-12-17. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Pen Movies @penmovies | gu | 46 | 703.6M | 30.1M | IN | Chatrapathi Hindi Movie 2024; Bhai; Akhanda Hindi Dubbed Movie 2024 | UC3ar28GS6o1p0m_wabfk2zw |
 | Punjabi Gold Cinema @user-wl5zt8en4c | pa | 45 | 996K | 2K | IN | Jogi da viah (new punjabi movie) gurnam bhuller & ; Teri Sardarni; Chak De Fatte | UCX4Ix3tIq91_2IUOr2ce0Rg |
 | Bengali Movies with English Subtitle @angelmoviessubtitle | bn | 43 | 15.1M | 5.8M | IN | Tomake Chai; Ekai Eksho; Iswar Parameswar | UCOoxUGGeYIHLzhZ2_ZagOpQ |
+| GoldminesAction @goldminesactionmovies | bn | 43 | 8.3M | 15.3M | IN | कंचना 2 (HD); सन ऑफ़ सत्यमूर्ति (HD); येवडु (HD) | UCY7tB-mpvlQeWgaCCS1Cmwg |
+| Goldmines Movies @goldmineshindi | bn | 43 | 9.2M | 31.0M |  | सुपर खिलाडी 4 (HD); पुलिसवाला गुंडा 2 (HD); Bhaskar The Rascal (HD) | UCs570zdFq_NNA5OcV8chnHw |
 | NH Studioz @nhstudioz | pa | 42 | 6.0M | 21.4M | IN | Kasak (1992) Hindi Full Love Story Movie; दीपावली के शुभ अवसर पर देखिए धमाकेदार पारिवारिक मन; Karwa Chauth (करवा चौथ) Special Movie | UCxtwjNPrymSvS4UD_6HgcxQ |
 | Tiger Media @tigermediaofficial | bn | 42 | 67.2M | 5.0M | BD | Tamil Bangla Movie; MAFIA; Shatru | UCUCHZJaVG-79d5xf891DvMg |
 | Punjabi Filmi Station @punjabifilmistation3819 | pa | 41 | 2.9M | 1.8M |  | Binnu Dhillon Superhit Action Movie; New Full Punjabi Movie 2026; Neeru Bajwa Comedy Movie | UCY4LAw90QUoy1UxzgnSMPCQ |
@@ -175,6 +178,7 @@ Checked 2026-12-17. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Apex Haryanvi Comedy @apexharyanvicomedy | pa | 21 | 45K | 2K | IN | New Punjabi Movie 2027; New Punjabi Movies 2027; New Haryanvi Natak | UCNZ2oErQeSxPH-v8GBD8p7A |
 | Movies Tree @moviestreechannel | pa | 21 | 20.2M | 38K |  | New Punjabi Full Movies 2025; New Punjabi Movies 2024; New Punjabi Movies 2025 | UC1oEZXM7_e_T1kbFU3AIKPA |
 | Dramaa House @dramaahouse9691 | bn | 21 | 465K | 3K | IN | Mombati 1976 II মোমবাতি (FULL) II SUPERHIT BENGALI; Abak Prithibi 1959 II অবাক পৃথিবী (FULL) II SUPERH; Sonar Khancha 1973 II সোনার খাঁচা (FULL) II SUPERH | UC8oYxB0sPdySFzy2R1CvRGg |
+| Reelmohar Cinema @reelmoharcinema | bn | 21 | 39.8M | 50K | US | SCIENCE (2027) Mahesh Babu New Released Hindi Dubb; AGENTS (2026); BLAST (2027) | UCYxDHiAIiZgjv-rJ9Up36IA |
 | PUNJABI world @ohii_arshh | pa | 20 | 9.9M | 70K |  | Honsla Rakh full HD movie 2021; Galwakdi full HD Punjabi movie; Saunkan saunkne full HD Punjabi movie | UCVPKWkLZJ0wgrj6vjQEYFwA |
 | Punjabi Talkies @punjabi_talkies | pa | 20 | 92.8M | 273K | IN | Shareek (ਸ਼ਰੀਕ) - Punjabi Full Movie; Mukhtiar Chadha (Full HD); Chaar Sahibzaade 2: Rise Of Banda Singh Bahadur | UCMXW2KDo3AfN_ONERPhVsew |
 | Ram Audio @ramaudio | gu | 20 | 12.6M | 5.3M | IN | Ramjaane; મારી હંભાળ લેનારી જતી રહી; Dj Titoda Remix | UC15sUwufvfo5Z62KBZVzHRQ |
@@ -468,3 +472,8 @@ Checked 2026-12-17. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Punjabi Chaska @punjabichaska1 | pa | 1 | 468K | 11K | IN | Moh | UCbHvxGS7NAlIERXrxwof0RA |
 | Sidhu Brothers Entertainment @sidhubrothersentertainment | pa | 1 | 1.6M | 159K | IN | Ielts Wale Yaar | UCbjoSN0Cj9mS9tXutgpu_XQ |
 | ভোজপুরি চ্যানেল @news.channel.2026 | bn | 1 | 891K | 1K |  | CHALLENGE 2 (2012) | UC2yX08u7c2STIyOVKoE5s4g |
+| Rafy YT @rafyyt-c7k | bn | 1 | 11 | 24 |  | KGF Chapter 3 (2026) | UClCgjewncLxuGX-bkL8Ij_Q |
+| lt's Trend  @ltstrend-d1l | bn | 1 | 29K | 8K | BD | Arundhati (2014) | UCNzSmD4Xyr3PSHqrZ0-BAzw |
+| Islamic Zone @islamic.7818 | bn | 1 | 112K | 8K | BD | BDSaat Paake Bandha 2025 Full Movie Jeet Koel Mall | UCzi14ZbF1x76GwnCe2mrhgw |
+| Born To Create @borntocreate-c9n | bn | 1 | 799K | 922 |  | Shubho Drishti শুভদৃষ্টি মুভি | UCkkfTjARY6AMMYnz6PygwFw |
+| OPINDER FILMY VLOG @opinderfilmyvlog | pa | 1 | 4.0M | 20K | IN | New Punjabi Movies 2022 Full Movie   Punjabi Movie | UCeLr2DpsUTGDcqy10GLGJ2w |
