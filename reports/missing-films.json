@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "languages": [
   {
    "code": "te",
@@ -26,14 +26,6 @@
      "id": 1516092,
      "title": "Sahaa - Life of Sanju",
      "released": "2026-09-04",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1628882,
-     "title": "Shabara",
-     "released": "2026-10-02",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -307,6 +299,14 @@
    "name": "Malayalam",
    "checked": 39,
    "missing": [
+    {
+     "id": 1533928,
+     "title": "Bachelor Party D'eux",
+     "released": "2026-11-19",
+     "popularity": 5,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
     {
      "id": 1612811,
      "title": "Disco",

@@ -1,13 +1,13 @@
-# Missing films - 2026-12-18
+# Missing films - 2026-12-19
 
 Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per original language) with no platform in the live feed.
 
 | Language | Checked | In feed | Missing | TMDB says streaming (our bug) | Rent/buy only | Unknown |
 |---|---:|---:|---:|---:|---:|---:|
-| Telugu | 40 | 36 | 4 | 0 | 0 | 4 |
+| Telugu | 40 | 37 | 3 | 0 | 0 | 3 |
 | Hindi | 38 | 17 | 21 | 0 | 0 | 21 |
 | Tamil | 40 | 30 | 10 | 0 | 0 | 10 |
-| Malayalam | 39 | 24 | 15 | 0 | 0 | 15 |
+| Malayalam | 39 | 23 | 16 | 0 | 0 | 16 |
 | Kannada | 26 | 9 | 17 | 0 | 0 | 17 |
 | Bengali | 18 | 3 | 15 | 0 | 0 | 15 |
 | Marathi | 17 | 3 | 14 | 1 | 0 | 13 |
@@ -19,7 +19,6 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Mayookha (2026-10-09, popularity 2, tmdb 1620668) - no platform known anywhere
 - Adhey Neevu Adhey Nenu (2026-07-31, popularity 1, tmdb 1814023) - no platform known anywhere
 - Sahaa - Life of Sanju (2026-09-04, popularity 1, tmdb 1516092) - no platform known anywhere
-- Shabara (2026-10-02, popularity 1, tmdb 1628882) - no platform known anywhere
 
 ## Hindi
 
@@ -60,6 +59,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 
 ## Malayalam
 
+- Bachelor Party D'eux (2026-11-19, popularity 5, tmdb 1533928) - no platform known anywhere
 - Disco (2026-11-06, popularity 3, tmdb 1612811) - no platform known anywhere
 - Spring (2026-10-30, popularity 1, tmdb 1811490) - no platform known anywhere
 - Vivaah (2026-08-07, popularity 1, tmdb 1731502) - no platform known anywhere
