@@ -46,9 +46,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1389153,
-     "title": "Jeevan Ya Bheema Con?",
-     "released": "2026-09-04",
+     "id": 1772549,
+     "title": "Pehla Pyaar Doosri Baar",
+     "released": "2026-10-23",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -62,9 +62,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1772549,
-     "title": "Pehla Pyaar Doosri Baar",
-     "released": "2026-10-23",
+     "id": 1389153,
+     "title": "Jeevan Ya Bheema Con?",
+     "released": "2026-09-04",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -316,10 +316,10 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1811490,
-     "title": "Spring",
-     "released": "2026-10-30",
-     "popularity": 1,
+     "id": 1788020,
+     "title": "Crime 302",
+     "released": "2026-10-23",
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -408,8 +408,10 @@
      "title": "Aali",
      "released": "2026-08-14",
      "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
+     "tmdb": "streaming",
+     "tmdbPlatforms": [
+      "ManoramaMAX Amazon Channel"
+     ]
     },
     {
      "id": 1791863,
@@ -594,17 +596,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1728829,
-     "title": "Bhootu Aaya Bhago",
-     "released": "2026-10-02",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 917372,
-     "title": "Daktar Kaku",
-     "released": "2026-09-18",
+     "id": 1373504,
+     "title": "Maya Satya Bhram",
+     "released": "2026-08-28",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -618,10 +612,18 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1666714,
-     "title": "Chobiwala",
-     "released": "2026-07-24",
-     "popularity": 0,
+     "id": 917372,
+     "title": "Daktar Kaku",
+     "released": "2026-09-18",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1728829,
+     "title": "Bhootu Aaya Bhago",
+     "released": "2026-10-02",
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -634,17 +636,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1373504,
-     "title": "Maya Satya Bhram",
-     "released": "2026-08-28",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1825838,
-     "title": "Odhikar - The Right",
-     "released": "2026-08-07",
+     "id": 1666714,
+     "title": "Chobiwala",
+     "released": "2026-07-24",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -653,6 +647,14 @@
      "id": 1767365,
      "title": "Ghun Gaon",
      "released": "2026-09-11",
+     "popularity": 0,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1825838,
+     "title": "Odhikar - The Right",
+     "released": "2026-08-07",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -808,14 +810,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1649791,
-     "title": "Ishqnama",
-     "released": "2026-07-24",
-     "popularity": 2,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1738641,
      "title": "Kankaan De Ohle",
      "released": "2026-07-31",
@@ -879,6 +873,14 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1793713,
+     "title": "Andhkar",
+     "released": "2026-10-16",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1739294,
      "title": "Maaran",
      "released": "2026-07-31",
@@ -895,22 +897,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1793713,
-     "title": "Andhkar",
-     "released": "2026-10-16",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1775289,
-     "title": "Asambhauuu",
-     "released": "2026-09-04",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1776954,
      "title": "Mitrata",
      "released": "2026-09-25",
@@ -922,6 +908,14 @@
      "id": 1766408,
      "title": "Pidha Pachhi...",
      "released": "2026-09-11",
+     "popularity": 0,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1775289,
+     "title": "Asambhauuu",
+     "released": "2026-09-04",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
