@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-18",
+ "_ran": "2026-12-19",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7630,5 +7630,69 @@
    "बड़की PM मझलकी CM छोटकी DM - NEW BHOJPURI MOVIE 202"
   ],
   "found": "2026-12-18"
+ },
+ "UCeT6YnWEmCkr8tZhl48XQAQ": {
+  "id": "UCeT6YnWEmCkr8tZhl48XQAQ",
+  "name": "Purple Movies Originals",
+  "handle": "@purplemoviesoriginals",
+  "subs": 725000,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 15,
+  "views": 9668547,
+  "sample": [
+   "Relationship with Aunty",
+   "Piklu",
+   "Beauty Kakima 2"
+  ],
+  "found": "2026-12-19"
+ },
+ "UC8vOQAthgVq2nQuOHowulDQ": {
+  "id": "UC8vOQAthgVq2nQuOHowulDQ",
+  "name": "SSR CINEMAS PVT LTD",
+  "handle": "@ssrcinemaspvtltd",
+  "subs": 34300,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 12,
+  "views": 1225530,
+  "sample": [
+   "Rohosyo (রহস্য)",
+   "Bwkha Official Full Movie",
+   "Kwmajak Official Full Movie"
+  ],
+  "found": "2026-12-19"
+ },
+ "UCM7kH2y_orlUKaOkyjCFKKA": {
+  "id": "UCM7kH2y_orlUKaOkyjCFKKA",
+  "name": "The Cinema City",
+  "handle": "@thecinemacity-p4b",
+  "subs": 11300,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 26,
+  "views": 7680243,
+  "sample": [
+   "Mookuthi Amman 2 Full Movie In Hindi Dubbed 2026",
+   "Gadar 2 Full Movie 2023",
+   "Mohabbatein Full Movie 2000"
+  ],
+  "found": "2026-12-19"
+ },
+ "UC2e1-OfCDLilfpXwCeZvWYg": {
+  "id": "UC2e1-OfCDLilfpXwCeZvWYg",
+  "name": "RK Filmy Galaxy ",
+  "handle": "@deepukanojiya-p2r",
+  "subs": 579,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 23,
+  "views": 426194,
+  "sample": [
+   "Mujhse Dosti Karoge Full Movie",
+   "Eetha Full Movie In Hindi Dubbed",
+   "Main Hoon Na Full Movie"
+  ],
+  "found": "2026-12-19"
  }
 }

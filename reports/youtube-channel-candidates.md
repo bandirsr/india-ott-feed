@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-18. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-19. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -157,6 +157,7 @@ Checked 2026-12-18. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | RAJRISHIFILMS @rajrishifilms | mr | 27 | 1.8M | 1.5M | IN | Khooni Mahal; Sampoorna Ramayana; Roohani Taaqat | UCVr1IzZSVzOXi7WOrp2stXg |
 | IconicLollywood @iconiclollywood | pa | 27 | 6.3M | 266K | AE | ALLAH RAKHA (1987) - SULTAN RAHI, ANJUMAN, YOUSAF ; PEERA BADMASH (2002)  - SHAAN, SANA, NOOR, BABAR A; SONA CHANDI  (PUNJABI) ALI EJAZ, RANI, NANHA, RANG | UCO-d3twSv0L1dfKzPED2n5Q |
 | Movies space  @moviesspacehd | mr | 26 | 2.8M | 4K |  | Raja Shivaji Full Movie 2026; Palang Tod: Aadha Adhura Pyaar 😱; Aakhri Sawal (2026) Full Movie HD | UCRfRpgnM0zzetegMZ8n1F8w |
+| The Cinema City @thecinemacity-p4b | gu | 26 | 7.7M | 11K | IN | Mookuthi Amman 2 Full Movie In Hindi Dubbed 2026; Gadar 2 Full Movie 2023; Mohabbatein Full Movie 2000 | UCM7kH2y_orlUKaOkyjCFKKA |
 | Zee Movies Marathi @zeemoviesmarathi3464 | mr | 25 | 6.3M | 244K | IN | Zombivli - Marathi Full Movie - Amey Wagh, Vaidehi; Manjha (मांजा) - Marathi Full Movie - Rohit Phalke; Sant Tukaram (1936) - Marathi Full Movie | UC8tNP23u9rokmWjsZW_H-0A |
 | Eros Universe Big Picture @erosuniversebigpicture | pa | 25 | 3.8M | 1.7M | IN | Banjo (2016) Full Movie in 8K/4K UHD; Tere Naam (तेरे नाम) 8K/4K Movie; Raanjhanaa - (रांझणा) 8K/4K Full Movie | UCCo9xACnSNwW1m6zjJkzSgQ |
 | Bhojpuriya Parivaar @bhojpuriyaparivaarofficial | gu | 25 | 13.3M | 1.1M | IN | TULSI VIVAH I तुलसी विवाह I FULL MOVIE 2026 I SANJ; बहन हो तो ऐसी; PIYARI | UCIaFwo77Ten60Mw8n-IrnkQ |
@@ -171,6 +172,7 @@ Checked 2026-12-18. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Pollywood Punjab @pollywoodpunjab | pa | 23 | 8.2M | 8K | IN | Tere Mera Hubby Punjabi Movie; New Punjabi Movie; Mera Dhol Sharabi | UCOcZ0rbxOl_UuVaukVQxJWw |
 | Panth Cinema @panthcinema | pa | 23 | 6.5M | 22K | PL | Bambukat 2 Full Movie 2026; CHAND 2 : Full Punjabi Movie; SCORE 99 Full Movie In Hindi | UCwxLol_RFkjGRIXiT7LFi0w |
 | Real Cinema Hub @realcinemahub63 | pa | 23 | 16.8M | 26K | IN | Saukan Saukane 2(Full Movie)Ammy Virk; Rose Rosy Te Gulab(Full Movie)Gurnam Bhullar; Sufna 2(Full Movie)Ammy Virk | UCv3kiTjSZuk-3NlWc5TMShw |
+| RK Filmy Galaxy  @deepukanojiya-p2r | gu | 23 | 426K | 579 | IN | Mujhse Dosti Karoge Full Movie; Eetha Full Movie In Hindi Dubbed; Main Hoon Na Full Movie | UC2e1-OfCDLilfpXwCeZvWYg |
 | Shemaroo Bengali @shemaroobengali | bn | 22 | 11.0M | 6.0M | IN | দেবীপক্ষ ব্লকবাস্টার; Matir Manush (1997); Bidhatar Khela | UCqwUQ-gb3ucBowxk3867p-A |
 | Marathi MoviePlex @marathimovieplex | mr | 22 | 369K | 792K | IN | राजकारणाचा खरा चेहरा उघड करणारा मराठी चित्रपट; Aata Vel Zaali (आता वेळ झाली); Garbh (गर्भ) | UCZEsPRX84fxOsQu2vbGwhSA |
 | Gold Vintage @goldvintagemovies | pa | 22 | 71K | 3.4M | IN | Chhaila Babu - 1967 - छैला बाबू l Bollywood Vintag; Gustakhi Maaf - 1969 - गुस्ताखी माफ़ l Bollywood V; Sab Ka Ustad - 1965 - सबका उस्ताद l Bollywood Vint | UCxrT8mcDpBM6z_a21fsWHRA |
@@ -208,6 +210,7 @@ Checked 2026-12-18. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Classic Marathi @classicmarathi5496 | mr | 15 | 140K | 191K | IN | चित्रपट - मोहित्यांची मंजुला - 𝐌𝐨𝐡𝐢𝐭𝐲𝐚𝐧𝐜�; चित्रपट - वैशाख वनवा - 𝐕𝐚𝐢𝐬𝐡𝐚𝐤𝐡 𝐕𝐚𝐧𝐯𝐚; चित्रपट - थोरातांची कमला - Thoratanchi Kamala - 19 | UCRb9Gu9cQeuFHuxtVAiB1SA |
 | Cineshrushti Pictures @cineshrustipictures1234 | mr | 15 | 1.2M | 3K | IN | Gatta Kusthi 2 - Movie In Hindi 2026; Toxic Movie Hindi; Thukra Ke Mera Pyaar 2 Movie | UCUsYSxpqLQULcIGQBR3C9Vg |
 | PB Movie Records @pbmovierecords | pa | 15 | 450K | 17K | IN | Bhootni - Gippy Grewal New Movie; JE JATT VIGARH GYA (FULL MOVIE); JE JATT VIGARH GYA (FULL MOVIE) | UCwMWr89-PS5HkHTuqroL5-Q |
+| Purple Movies Originals @purplemoviesoriginals | bn | 15 | 9.7M | 725K | IN | Relationship with Aunty; Piklu; Beauty Kakima 2 | UCeT6YnWEmCkr8tZhl48XQAQ |
 | Grand Pictures @grandpictures-n9y | pa | 14 | 434K | 2K | IN | Jatt's In Yamlog - Gippy Grewal, Jaswinder Bhalla ; Mere Viah Karwado - latest movie; Sher Singh (2026) Full Punjabi Movie | UC44_pTpJtq7G5VdIhKfRgVQ |
 | Dhamaal Comedy @dhamaalcomedy | mr | 14 | 3.7M | 125K |  | Yaari Dosti - Full Movie HD - Latest Marathi Movie; बकुळा नामदेव घोटाळे - Full Movie - सिद्धार्थ जाधव ; धरपकड - फुल्ल मूवी - अशोक सराफ यांची कॉमेडी चित्रप | UCFdPI47u6CGmk6QwAMVpKlw |
 | Punjabi Express @punjabiexpress-w7v | pa | 14 | 1.9M | 5K |  | ਕੱਬਡੀ ਵੰਮ ਅਗੇਨ Kabaddi Once Again   Full Punjabi M; Yaar Anmulle; ਯਾਰੀਆਂ YAARIYAN - Full Punjabi Movie HD | UCWuzM-YDohXxRvCp49aFghQ |
@@ -224,6 +227,7 @@ Checked 2026-12-18. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Shemaroo MarathiBana @shemaroomarathibana | mr | 12 | 1.6M | 2.3M | IN | एक गाडी बाकी अनाडी - लक्ष्मीकांत बेर्डे अशोक सराफ ; बकुळा नामदेव घोटाळे - सुपरहिट मराठी कॉमेडी मूवी - ; गौराचा नवरा - लक्ष्मीकांत बेर्डे उषा चव्हाण कुलदीप | UCBETHYM36RTO6CaMZFw4OWg |
 | Uttam Kumar Movies @uttamkumarmoviess | bn | 12 | 730K | 812K | IN | Bicharak; Bikaley Bhorer Phool; Rajbansha - Bengali Full Movie | UCBdN0UL0aN2S6tvm41J50wQ |
 | Everything is Here @debcanfly | bn | 12 | 743K | 34K | US | Bengali Detective Movie; Kaya, Detective Full Bengali Movie; Hindi Suspense Movie | UC3SKkjH4Pxy7ynDk7Va2Iiw |
+| SSR CINEMAS PVT LTD @ssrcinemaspvtltd | bn | 12 | 1.2M | 34K | IN | Rohosyo (রহস্য); Bwkha Official Full Movie; Kwmajak Official Full Movie | UC8vOQAthgVq2nQuOHowulDQ |
 | Bolly Screen Hits @bollyscreenhits | pa | 11 | 3.8M | 11K | AE | AWARAPAN 2 Full Movie; Bambukat 2 Full Movie 2026; Chori Chori Full Movie | UCCyCqje8lfpRkoq_pejI1NA |
 | Cinepoka @cinepokatrandingnow | bn | 11 | 18.5M | 63K | BD | Juboraaj; সুহাসিনী (Suhashini); বুক ভরা কষ্ট | UCYJ6I_YBnWsZ8ukjbHKQguw |
 | MY Bollywood Media . 2.4M views.3 hours ago… @mybollymedia2025 | mr | 11 | 109K | 459 | IN | Ved Marathi Movie; Krantijyoti Vidyalay full Marathi Movie; Jayanti 2 Marathi Movie | UCHQ9wTdjnOjgVMwTnMwVlDA |
