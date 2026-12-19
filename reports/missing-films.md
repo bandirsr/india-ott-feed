@@ -5,9 +5,9 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 | Language | Checked | In feed | Missing | TMDB says streaming (our bug) | Rent/buy only | Unknown |
 |---|---:|---:|---:|---:|---:|---:|
 | Telugu | 40 | 37 | 3 | 0 | 0 | 3 |
-| Hindi | 38 | 17 | 21 | 0 | 0 | 21 |
+| Hindi | 38 | 18 | 20 | 0 | 0 | 20 |
 | Tamil | 40 | 30 | 10 | 0 | 0 | 10 |
-| Malayalam | 39 | 24 | 15 | 1 | 0 | 14 |
+| Malayalam | 39 | 25 | 14 | 0 | 0 | 14 |
 | Kannada | 25 | 9 | 16 | 0 | 0 | 16 |
 | Bengali | 18 | 3 | 15 | 0 | 0 | 15 |
 | Marathi | 17 | 4 | 13 | 0 | 0 | 13 |
@@ -31,64 +31,62 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Tu Hai Meri Kiran (2026-10-23, popularity 2, tmdb 1785611) - no platform known anywhere
 - Almari (2026-10-07, popularity 1, tmdb 1715215) - no platform known anywhere
 - Aryabhatt Ka Zero (2026-08-07, popularity 1, tmdb 1714993) - no platform known anywhere
-- Tum Mere Ho (2026-10-23, popularity 1, tmdb 1806232) - no platform known anywhere
-- The Ink-Stained Hand and the Missing Thumb (2026-10-30, popularity 1, tmdb 1707360) - no platform known anywhere
 - Mahakavya: Shri Ramayan Katha (2026-09-25, popularity 1, tmdb 1285815) - no platform known anywhere
+- Tum Mere Ho (2026-10-23, popularity 1, tmdb 1806232) - no platform known anywhere
 - Tera Yaar Hoon Main (2026-07-24, popularity 1, tmdb 1384512) - no platform known anywhere
-- Mahaprabhu Jagannath (2026-08-28, popularity 1, tmdb 1765342) - no platform known anywhere
-- The Bose Files: Sach Ya Sazish (2026-07-30, popularity 1, tmdb 1740946) - no platform known anywhere
-- Little Thomas (2026-10-23, popularity 1, tmdb 1416312) - no platform known anywhere
-- Love Lottery (2026-09-25, popularity 1, tmdb 1640649) - no platform known anywhere
 - Lakadbaggha 2: The Monkey Business (2026-11-06, popularity 1, tmdb 1495662) - no platform known anywhere
-- Hari Ka Om (2026-09-18, popularity 1, tmdb 1453317) - no platform known anywhere
+- Little Thomas (2026-10-23, popularity 1, tmdb 1416312) - no platform known anywhere
 - Dongri: Gangster's Paradise (2026-10-09, popularity 1, tmdb 1564177) - no platform known anywhere
-- Doosra (2026-10-23, popularity 1, tmdb 1794929) - no platform known anywhere
+- The Bose Files: Sach Ya Sazish (2026-07-30, popularity 1, tmdb 1740946) - no platform known anywhere
+- The Ink-Stained Hand and the Missing Thumb (2026-10-30, popularity 1, tmdb 1707360) - no platform known anywhere
+- Love Lottery (2026-09-25, popularity 1, tmdb 1640649) - no platform known anywhere
+- Mahaprabhu Jagannath (2026-08-28, popularity 1, tmdb 1765342) - no platform known anywhere
+- Dhood (Sandstorm) (2026-10-23, popularity 1, tmdb 1799668) - no platform known anywhere
 
 ## Tamil
 
 - Lenin Pandiyan (2026-09-25, popularity 2, tmdb 1563192) - no platform known anywhere
-- Black Gold (2026-11-13, popularity 1, tmdb 1531050) - no platform known anywhere
 - Ram and Leela (2026-08-21, popularity 1, tmdb 1590380) - no platform known anywhere
-- The Grand Master (2026-09-25, popularity 1, tmdb 1329084) - no platform known anywhere
-- Sandakari (2026-09-18, popularity 1, tmdb 1627516) - no platform known anywhere
+- Black Gold (2026-11-13, popularity 1, tmdb 1531050) - no platform known anywhere
+- Yen Ennai Edho Seidhai (2026-09-04, popularity 1, tmdb 1764201) - no platform known anywhere
 - Thaainilam (2026-10-09, popularity 1, tmdb 1010608) - no platform known anywhere
-- Cold Call (2026-09-18, popularity 1, tmdb 1773328) - no platform known anywhere
 - Yezhu Kadal Yezhu Malai (2026-10-01, popularity 1, tmdb 954445) - no platform known anywhere
+- Sandakari (2026-09-18, popularity 1, tmdb 1627516) - no platform known anywhere
 - Maaruvesham (2026-10-01, popularity 1, tmdb 1732327) - no platform known anywhere
 - Rage (2026-09-18, popularity 1, tmdb 1576223) - no platform known anywhere
+- The Grand Master (2026-09-25, popularity 1, tmdb 1329084) - no platform known anywhere
 
 ## Malayalam
 
 - Bachelor Party D'eux (2026-11-19, popularity 5, tmdb 1533928) - no platform known anywhere
 - Disco (2026-11-06, popularity 2, tmdb 1612811) - no platform known anywhere
 - Crime 302 (2026-10-23, popularity 2, tmdb 1788020) - no platform known anywhere
+- Spring (2026-10-30, popularity 1, tmdb 1811490) - no platform known anywhere
 - Vivaah (2026-08-07, popularity 1, tmdb 1731502) - no platform known anywhere
-- Crime 302 (2026-10-23, popularity 2, tmdb 1788020) - no platform known anywhere
-- Jennifer (2026-10-30, popularity 1, tmdb 1813865) - no platform known anywhere
 - Kalari Kid – She Hits Back (2026-09-01, popularity 1, tmdb 1585736) - no platform known anywhere
-- Kushpu (2026-11-06, popularity 1, tmdb 1814423) - no platform known anywhere
-- Peter's Spectacle (2026-10-23, popularity 0, tmdb 1845938) - no platform known anywhere
 - Dhanushkodiyilekku (2026-10-09, popularity 1, tmdb 1790417) - no platform known anywhere
+- Kushpu (2026-11-06, popularity 1, tmdb 1814423) - no platform known anywhere
 - Between us (2026-11-01, popularity 1, tmdb 1871046) - no platform known anywhere
+- Jennifer (2026-10-30, popularity 1, tmdb 1813865) - no platform known anywhere
+- Peter's Spectacle (2026-10-23, popularity 0, tmdb 1845938) - no platform known anywhere
 - Izhakalkkappuram (2026-10-02, popularity 0, tmdb 1776596) - no platform known anywhere
-- Madhumozhi (2026-11-13, popularity 0, tmdb 1848324) - no platform known anywhere
-- Aali (2026-08-14, popularity 1, tmdb 1748380) - TMDB lists it on ManoramaMAX Amazon Channel - should be in the feed
 - Aarambham Oru Albaniyo Katha (2026-10-09, popularity 0, tmdb 1791863) - no platform known anywhere
+- Madhumozhi (2026-11-13, popularity 0, tmdb 1848324) - no platform known anywhere
 
 ## Kannada
 
 - Toxic (2026-08-26, popularity 11, tmdb 1213243) - no platform known anywhere
 - Bail (2026-10-02, popularity 1, tmdb 1703067) - no platform known anywhere
-- Detective Teekshanaa (2026-08-07, popularity 0, tmdb 1093467) - no platform known anywhere
 - Picture (2026-08-07, popularity 0, tmdb 1744541) - no platform known anywhere
 - Amartha (2026-09-18, popularity 0, tmdb 1771300) - no platform known anywhere
+- Detective Teekshanaa (2026-08-07, popularity 0, tmdb 1093467) - no platform known anywhere
 - Life Today (2026-08-06, popularity 0, tmdb 1792171) - no platform known anywhere
 - Lambodhara 2.0 (2026-11-13, popularity 0, tmdb 1805816) - no platform known anywhere
-- Pinaka (2026-10-02, popularity 0, tmdb 1726972) - no platform known anywhere
-- Bhāvāntara (2026-11-06, popularity 0, tmdb 1820073) - no platform known anywhere
-- Manduka (2026-10-30, popularity 0, tmdb 1187038) - no platform known anywhere
-- Tadviruddha (2026-07-31, popularity 0, tmdb 1740534) - no platform known anywhere
 - Jolly (2026-07-31, popularity 0, tmdb 1747816) - no platform known anywhere
+- Pinaka (2026-10-02, popularity 0, tmdb 1726972) - no platform known anywhere
+- Tadviruddha (2026-07-31, popularity 0, tmdb 1740534) - no platform known anywhere
+- Manduka (2026-10-30, popularity 0, tmdb 1187038) - no platform known anywhere
+- Bhāvāntara (2026-11-06, popularity 0, tmdb 1820073) - no platform known anywhere
 - Mr. Lucky (2026-10-30, popularity 0, tmdb 1806780) - no platform known anywhere
 - Nee Nange Allava (2026-11-13, popularity 0, tmdb 1727517) - no platform known anywhere
 - Sumaa the Flower (2026-10-02, popularity 0, tmdb 1788984) - no platform known anywhere
@@ -114,16 +112,16 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 
 ## Marathi
 
-- Bandkhor (2026-09-24, popularity 1, tmdb 1780846) - no platform known anywhere
 - Jayanti 2 (2026-09-11, popularity 1, tmdb 1747479) - no platform known anywhere
+- Bandkhor (2026-09-24, popularity 1, tmdb 1780846) - no platform known anywhere
 - Paach Futaacha Bachchan (2026-10-09, popularity 1, tmdb 1831372) - no platform known anywhere
 - Sammarth (2026-08-14, popularity 1, tmdb 1747939) - no platform known anywhere
 - Magazine (2026-10-23, popularity 1, tmdb 1728425) - no platform known anywhere
 - MANJAR (2026-09-18, popularity 1, tmdb 1774540) - no platform known anywhere
 - Maharashtra Epstein Files (2026-10-02, popularity 0, tmdb 1726314) - no platform known anywhere
+- Sohla (2026-10-16, popularity 0, tmdb 1609047) - no platform known anywhere
 - Aali Mothi Shahani (2026-10-02, popularity 0, tmdb 1783048) - no platform known anywhere
 - Janak (2026-11-13, popularity 0, tmdb 1839875) - no platform known anywhere
-- Sohla (2026-10-16, popularity 0, tmdb 1609047) - no platform known anywhere
 - Tujhya Aai La (2026-09-25, popularity 0, tmdb 1747950) - no platform known anywhere
 - Dilemma (2026-09-04, popularity 0, tmdb 1609031) - no platform known anywhere
 - Gaman (2026-10-02, popularity 0, tmdb 1608281) - no platform known anywhere
