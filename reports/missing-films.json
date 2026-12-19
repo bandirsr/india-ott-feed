@@ -41,7 +41,7 @@
      "id": 1169537,
      "title": "Batwara 1947",
      "released": "2026-08-13",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -89,7 +89,7 @@
      "id": 1785611,
      "title": "Tu Hai Meri Kiran",
      "released": "2026-10-23",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -311,7 +311,7 @@
      "id": 1612811,
      "title": "Disco",
      "released": "2026-11-06",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -335,7 +335,7 @@
      "id": 1788020,
      "title": "Crime 302",
      "released": "2026-10-23",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -356,14 +356,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1244547,
-     "title": "Udumbanchola Vision",
-     "released": "2026-10-23",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1814423,
      "title": "Kushpu",
      "released": "2026-11-06",
@@ -375,7 +367,7 @@
      "id": 1845938,
      "title": "Peter's Spectacle",
      "released": "2026-10-23",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -391,7 +383,7 @@
      "id": 1871046,
      "title": "Between us",
      "released": "2026-11-01",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -415,7 +407,7 @@
      "id": 1748380,
      "title": "Aali",
      "released": "2026-08-14",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -432,7 +424,7 @@
   {
    "code": "kn",
    "name": "Kannada",
-   "checked": 26,
+   "checked": 25,
    "missing": [
     {
      "id": 1213243,
@@ -446,14 +438,6 @@
      "id": 1703067,
      "title": "Bail",
      "released": "2026-10-02",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1770836,
-     "title": "Border Diaries",
-     "released": "2026-10-23",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -581,7 +565,7 @@
      "id": 1591522,
      "title": "The Eken: Kerala-e Kurukshetra",
      "released": "2026-10-15",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -621,7 +605,7 @@
      "id": 917372,
      "title": "Daktar Kaku",
      "released": "2026-09-18",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -629,7 +613,7 @@
      "id": 1242197,
      "title": "Beporoya",
      "released": "2026-09-17",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -653,7 +637,7 @@
      "id": 1373504,
      "title": "Maya Satya Bhram",
      "released": "2026-08-28",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -727,17 +711,6 @@
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
-    },
-    {
-     "id": 1825111,
-     "title": "Aadi Anant",
-     "released": "2026-11-12",
-     "popularity": 1,
-     "tmdb": "streaming",
-     "tmdbPlatforms": [
-      "Amazon Prime Video",
-      "Amazon Prime Video with Ads"
-     ]
     },
     {
      "id": 1747939,
@@ -838,7 +811,7 @@
      "id": 1649791,
      "title": "Ishqnama",
      "released": "2026-07-24",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -917,7 +890,7 @@
      "id": 1808613,
      "title": "Chatni",
      "released": "2026-09-18",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -925,7 +898,7 @@
      "id": 1793713,
      "title": "Andhkar",
      "released": "2026-10-16",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
