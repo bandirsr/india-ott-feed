@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-19. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -125,6 +125,7 @@ Checked 2026-12-19. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Latest Punjabi Comedy @latestpunjabicomedy | pa | 40 | 873K | 390K | IN | Dev Kharoud (Full Movie HD); Happi Gosal (2026) Punjabi Full Movie; Latest Punjabi Comedy Movie | UCqlnY3DrzKG_Lwrtfim3tAg |
 | Eros Universe Bengali @erosuniversebengali | bn | 39 | 32.7M | 118K |  | ডাবল ফেলুদা - Double Feluda; অমর প্রেম; Monchora (মঞ্চৰ ) | UCSxpVg6DduXoWCk7gb7Q5BQ |
 | Maharashtracha Crorepati @kbcmarathihd | mr | 39 | 2.9M | 38K | IN | ❤️ माहेरचा आहेर Full Movie; नाना पाटेकरांच्या शब्दांनी सचिन खेडेकर झाले भावूक!; 😱 स्वतःच्या अंत्यविधीसाठी नानांनी आधीच लाकडं काढू | UCwlh857K6-IaC-Xub1U_mmg |
+| FILMAZIA PUNJABI @filmaziapunjabitv | pa | 39 | 426K | 99K | US | Curfew Order - Full Punjabi Movie HD; Jabar Khan - Full Punjabi Movie HD; Jithay Vagdi A Ravi - Full Movie | UCp8LV3ljju-Fd2gBlynpkDw |
 | Sony WAH @sonywah | mr | 38 | 12.1M | 7.3M | IN | Toby; Pravinkoodu Shappu; Varshangalkku Shesham | UCfNPmyLCMkTOFoHzjB_YeJg |
 | Eagle Punjabi Express @eaglepunjabiexpress | pa | 37 | 30.5M | 162K | IN | ਬਲਬੀਰੋ ਭਾਬੀ Punjabi Full Movie; SHO Sher SIngh (Thana Sadar) Jaswinder Bhalla, Bal; ਮੈਮੋਠੱਗਣੀਆਂ Punjabi Movie | UC7Vdv6PgqgslpjEJnqKO1tw |
 | Dhamaal Entertainment @dhamaalentertainment-o1ua | pa | 37 | 5.1M | 9K | US | श्मनों का दुश्मन; Lootera Full HD Movie; Welcome To Jungle Bhoot Uncle | UCZzWRK5M5Yjh6j67t8U27Ig |
@@ -346,6 +347,7 @@ Checked 2026-12-19. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | API Indian Movie Hub @apiindianmoviehub | gu | 3 | 527K | 74K | IN | खुश राज; અગિયાર; ഹാപ്പി రాజ్ | UCV60DDM_rBGyxA08ViYwwMw |
 | Desi Movies @desi-moviess | pa | 3 | 2.9M | 6K |  | Sher Bagga Full Movie (2022) in Punjabi; Honsla Rakh (2021) with English Subtitles I Diljit; Nikka Zaildar 3 (2019) Full Punjabi Movie with Eng | UCUT6cUsyfCoT4ppGdLGR3OA |
 | CBitss Entertainment @cbitssentertainment | pa | 3 | 19.0M | 83K | IN | Bapu Ni Manda Mera (Full Movie) Karamjit Anmol; Jee Ve Sohneya Jee; The Error (Full Movie) | UCzsOF-a3OGgGq4OCAh8H_5g |
+| VidPlex Edits @vidplexedits | bn | 3 | 624K | 6K | IN | Devi 1960 FULL MOVIE; Aranyer Din Ratri 1970 FULL MOVIE; Bou Thakuranir Haat 1953 Full Movie | UC16zcvZJJ15K1_f_DHLJx2Q |
 | Bangla films @banglafilms-s8r | bn | 2 | 427K | 880 |  | Mon Je Kore Uru Uru (2010) Bengali full move Kolka; Prem amar bangla full move (2009) romantic move so | UCP-CpGwYAZiNyieYEYwf1yQ |
 | Habijabi Talkies @habijabitalkies | bn | 2 | 2.9M | 10K |  | Suryatapa (1965) - Bengali Cinema । Story, Context; Mayamriga (মায়ামৃগ) | UCaEXLZuvHdkKoLB8hderftQ |
 | EpicFlicks🎬 @illuminatii22 | mr | 2 | 55K | 46 |  | Ti Sadhya Kay Karte Marathi Full Movie; Chi Va Chi Sau Ka | UCP7Q7PtQUWIVlpjHayKWOrA |
