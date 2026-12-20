@@ -1,7 +1,8 @@
 # User reports - 2026-12-20
 
-154 reports, newest first.
+155 reports, newest first.
 
+- **Hanuman Ansh** - Also in another language (2026-12-20; Telugu, android) [audio: te]
 - **Delivery Boy** - Also in another language (2026-12-17; android) [audio: te]
 - **Aadarsha Kutumbam House No 47** - Also in another language (2026-12-16; Telugu, android) [audio: te]
 - **Aadarsha Kutumbam House No 47** - Also in another language (2026-12-16; Telugu, android) [audio: te]
