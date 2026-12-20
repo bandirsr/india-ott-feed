@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "languages": [
   {
    "code": "te",
@@ -18,7 +18,7 @@
      "id": 1814023,
      "title": "Adhey Neevu Adhey Nenu",
      "released": "2026-07-31",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -54,6 +54,14 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1698932,
+     "title": "Kaali Kheti",
+     "released": "2026-11-20",
+     "popularity": 3,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1475799,
      "title": "Haiwaan",
      "released": "2026-09-11",
@@ -65,6 +73,14 @@
      "id": 1389153,
      "title": "Jeevan Ya Bheema Con?",
      "released": "2026-09-04",
+     "popularity": 2,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1783280,
+     "title": "Party Animals",
+     "released": "2026-11-20",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -90,6 +106,14 @@
      "title": "Tu Hai Meri Kiran",
      "released": "2026-10-23",
      "popularity": 2,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1836066,
+     "title": "Nanhey Dil",
+     "released": "2026-11-20",
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -142,6 +166,14 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1808244,
+     "title": "Pratap",
+     "released": "2026-11-20",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1416312,
      "title": "Little Thomas",
      "released": "2026-10-23",
@@ -172,30 +204,6 @@
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
-    },
-    {
-     "id": 1640649,
-     "title": "Love Lottery",
-     "released": "2026-09-25",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1765342,
-     "title": "Mahaprabhu Jagannath",
-     "released": "2026-08-28",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1799668,
-     "title": "Dhood (Sandstorm)",
-     "released": "2026-10-23",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
     }
    ]
   },
@@ -205,9 +213,25 @@
    "checked": 40,
    "missing": [
     {
+     "id": 1540824,
+     "title": "Sathyavan Savithiri",
+     "released": "2026-11-20",
+     "popularity": 5,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1563192,
      "title": "Lenin Pandiyan",
      "released": "2026-09-25",
+     "popularity": 2,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1618539,
+     "title": "Pulse",
+     "released": "2026-11-20",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -256,30 +280,6 @@
      "id": 1627516,
      "title": "Sandakari",
      "released": "2026-09-18",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1732327,
-     "title": "Maaruvesham",
-     "released": "2026-10-01",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1576223,
-     "title": "Rage",
-     "released": "2026-09-18",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1329084,
-     "title": "The Grand Master",
-     "released": "2026-09-25",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -408,13 +408,13 @@
   {
    "code": "kn",
    "name": "Kannada",
-   "checked": 25,
+   "checked": 28,
    "missing": [
     {
      "id": 1213243,
      "title": "Toxic",
      "released": "2026-08-26",
-     "popularity": 11,
+     "popularity": 10,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -422,6 +422,22 @@
      "id": 1703067,
      "title": "Bail",
      "released": "2026-10-02",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1735403,
+     "title": "Brindavihari",
+     "released": "2026-11-20",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1733594,
+     "title": "Shankarabharanna",
+     "released": "2026-11-20",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -462,6 +478,14 @@
      "id": 1805816,
      "title": "Lambodhara 2.0",
      "released": "2026-11-13",
+     "popularity": 0,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1830175,
+     "title": "Maarige Daari",
+     "released": "2026-11-20",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -543,13 +567,21 @@
   {
    "code": "bn",
    "name": "Bengali",
-   "checked": 18,
+   "checked": 19,
    "missing": [
+    {
+     "id": 1441306,
+     "title": "Sadhak Bamakhyapa",
+     "released": "2026-11-20",
+     "popularity": 2,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
     {
      "id": 1591522,
      "title": "The Eken: Kerala-e Kurukshetra",
      "released": "2026-10-15",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -613,7 +645,7 @@
      "id": 1736398,
      "title": "Autobi",
      "released": "2026-09-25",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -716,7 +748,7 @@
      "id": 1774540,
      "title": "MANJAR",
      "released": "2026-09-18",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -781,12 +813,20 @@
   {
    "code": "pa",
    "name": "Punjabi",
-   "checked": 15,
+   "checked": 17,
    "missing": [
     {
      "id": 1803812,
      "title": "Patakka Guddiyan",
      "released": "2026-10-30",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1665741,
+     "title": "Beparwah",
+     "released": "2026-11-20",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -866,7 +906,7 @@
      "id": 1739294,
      "title": "Maaran",
      "released": "2026-07-31",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
