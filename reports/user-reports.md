@@ -1,7 +1,9 @@
 # User reports - 2026-12-21
 
-155 reports, newest first.
+157 reports, newest first.
 
+- **Aakasamlo Oka Tara** - Also in another language (2026-12-21; Telugu, android) [audio: te]
+- **Aali** - Also in another language (2026-12-21; android) [audio: te]
 - **Hanuman Ansh** - Also in another language (2026-12-20; Telugu, android) [audio: te]
 - **Delivery Boy** - Also in another language (2026-12-17; android) [audio: te]
 - **Aadarsha Kutumbam House No 47** - Also in another language (2026-12-16; Telugu, android) [audio: te]
