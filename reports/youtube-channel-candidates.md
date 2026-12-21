@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-21. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -91,7 +91,9 @@ Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Speed Records Movies @speedrecords-movies | pa | 64 | 3.9M | 450K | IN | Ena Kam Mann Saab Karange ?; Ik Pind Di Kahani (Full Movie); Jindua (Full Movie) | UCwJCgyvoIC85eKH6LdMe4rg |
 | Nova Movies Hindi @novamovieshindi | pa | 64 | 46.8M | 788K | IN | INCIDENT CHAPTER 1 - Full Horror Movie Hindi Dubbe; BAJAARI (2025) New Released Full Horror Movie Hind; DESI LOVE STORY - Hindi Dubbed Full Movie | UCbRXSZFlVyzVfX2KMTqGEig |
 | New Movie Adda  @movieadda-e1z | pa | 64 | 5.2M | 7K | IN | Bambukat 2; Sarpanch; Judaa ( Full Movie ) Gulab Sidhu | UC4Q7cseLAPZfo-_J0LC0FIg |
+| PM Gujarati Film @pmgujarati | gu | 64 | 2.2M | 282K | IN | કિંગ ઓફ સાળંગપુર; માત્ર ૨ મિનિટનો સમય કાઢીને આ નાટક જરૂર નિહાળજો!; વહુના અસલી રંગ લગ્ન પછી દેખાયા! | UCzx5rwtEleocFyCxclbIdQw |
 | Bhalo Bashi @bhalobashi-y3n | bn | 63 | 13.2M | 21K | IN | PYAAR MEIN JHUKEGA NAHIN (প্যার মেইন ঝুকেগা নাহিন); যশ & প্রকাশ রাজ; হাইওয়ানিয়াত (HAIWANIYAT) | UCZnTD00Q12hZJQNgErMenWQ |
+| Movie Topic @moviietopic | pa | 63 | 74.9M | 275K | SG | VAJRA (2026) New Released Hindi Dubbed Movie; ROWDY 2 (2026) Full Action Movie; Peddi Full Movie In Hindi | UCqn0PcOplEf--P00fo8CXbA |
 | Marathi Shorts Katta  @marathishortskatta | mr | 62 | 2.1M | 265K | AU | 'सावित्री’ मधून पुन्हा अनुभवूया नाना पाटेकरांचा दम; गणपतीच्या आधी पाहा ही भन्नाट मराठी कॉमेडी  😂🔥; मनसोक्त हसवणारा मराठी चित्रपट 😂 | UCrxgon5YUQhjBfmSTusU3Hg |
 | Bhuli Gayeli Filmo (ભૂલી ગયેલી ફિલ્મો) @underrated_movies | gu | 62 | 105K | 323 |  | પાતળી પરમાર; કાદુ મકરાણી; મણિયારો | UCM3137S4yXFWX6IRs3pcLJA |
 | Speed Records Entertainment @speedrecordsentertainment | pa | 60 | 3.4M | 143K | IN | Sajjan Singh Rangroot (Full Movie); Jatt & Juliet 2; Paisa Hi Paisa (Full Movie) | UCpmTAmmn5du3Ep2ubve_ZEA |
@@ -133,6 +135,7 @@ Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Pollywood Dhamaka @pollywooddhamaka-g4g | pa | 36 | 2.6M | 4K | IN | Raja Jatt Punjabi Movie; Adab Prouna - Ammy Virk; Pind Da Sardar | UCs7az8hLBT9H7uGSG671wNA |
 | Tadka Punjabi @punjaabitadka | pa | 36 | 555K | 2.9M | IN | Dev Kharoud New Action Movie 2026; Gippy Grewal - New Full Punjabi Comedy Movie; Latest Punjabi Movie 2026 | UCYLwXIJgRSA9kjEzXJrRNxA |
 | Studio Nandini Junagadh @studionandinijunagad | gu | 36 | 20.6M | 1.6M | IN | અવતારી આઈ ખોડીયાર; Sorath Ni Sati Ranak Devi Raa Khengar - Full Movie; માં મેલડી કરે નૂરીયા મસાણી નો વધ | UCM4vFL0YBMEPQYkd-8H_DTg |
+| THE MOVIE STUDIOZ @themoviestudioz | gu | 36 | 6.6M | 13K | IN | DilWale Dulhaniya Le Jayenge Full Movie 1995; Maatrubhumi Full Movie Hindi 2026; Mookuthi Amman 2 Full Movie Hindi Dubbed 2026 | UC55frALx2o0ndCQc9S2hu1A |
 | Ballewood @ballewood | pa | 35 | 141K | 3.0M | IN | New Punjabi Film 2026; New Punjabi Movie 2026; New Romantic Punjabi Movie 2026 | UC-lNHm45-1hH9bnOYecdfuA |
 | Thakoro Na Thakor @thakoronathakor | gu | 35 | 9.6M | 576K | IN | રક્ષાબંધન સ્પેશિયલ ગુજરાતી ફિલ્મ 2026; દિલની દગાબાજી; દિલવાળો દેવદાસ | UCoygDZzKz7NRem0p0QD5Ueg |
 | સાધના ફિલ્મ @sadhana_film | gu | 34 | 7.4M | 97K | IN | પ્રસૂતિની પીડા...!! ફૂલ મૂવી; નવી નવાયની નાની વહું..! ફૂલ મૂવી; સિંધરી બળી ગઈ, પણ વળ નો ગયો...!! ફુલ મૂવી | UCFOEGo6pOn_khRwoWZyrvuw |
@@ -152,6 +155,7 @@ Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | NovaHit Cinema @novahitcinema | bn | 30 | 42.0M | 74K | IN | Shah Rukh Khan Blockbuster Bollywood Action HD Mov; Kamathipura (2026) New Crime Thriller Bollywood Mo; AASHRAM (Hindi) | UCk2j3Kc2VMKaeSell2IoM2A |
 | Apex Movies & Pictures @apexmoviespictures | pa | 29 | 1.0M | 1K | IN | Latest Punjabi Movie :Faasla; Sharaabi - Ammy Virk; Jattan Da Raule - Gippy Grewal | UCiQmyrPgyjqexuua8iR7Ehw |
 | Goldmines Gujarati Movies @goldminesgujarati | gu | 29 | 64.7M | 360K |  | Mehndi Rang Lagyo; Jesal Toral; Halo Manvyu Na Mele | UCXA3PRK_b3eQk0h1RFe0k6g |
+| Rajbhar Web Cinema @rajbharwebcinema | pa | 29 | 939K | 1K | IN | New Punjabi Movie; Humshakal Vinod Khanna & Meenakshi Seshadri & Rekh; आस्था Aastha Om Puri Rekha Navin Nischol Dinesh Th | UCMragv8QuTBHhIKHrOLeXfA |
 | Ultra Marathi @ultramarathi | mr | 28 | 1.7M | 4.3M | IN | ढ लेकाचा (Dhh Lekacha); काय आहे कळशेकरांच्या बंगल्यातील रहस्य?😱; आंबट-गोड | UCXv0AGtxxRzxJ7lP1M2l4jA |
 | Marathi Movie Hub @marathimovie_hub | mr | 28 | 74.4M | 193K | IN | Baban (बबन) Full Marathi Movie; Gavthi (गावठी) Full Marathi Movie; Guru (गुरु) Full Marathi Movie 2016 | UCCMep7XXgjlue4GoiB7IKmQ |
 | Rangla Punjab @ranglapunjab | pa | 27 | 15.0M | 409K |  | DUKH BHANJAN TERA NAAM; Jatt Te Zameen; NEW ACTION PUNJABI MOVIE 2023 | UCEO-Jkf1C_ra_u6GX6-IIRQ |
@@ -275,6 +279,7 @@ Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Mini Movie @minimovieangeldigital | bn | 6 | 57K | 2.4M | IN | Jyoti; Paapi; Kaal | UC5oehLD1DWEa4ErAa7h9f9Q |
 | Everything Old is Gold @everythingoldisgold2019 | pa | 6 | 646K | 23K | IN | Hollywood Hindi Dubbed -Horror  Movie-Part of Evil; ਕਣਕਾਂ ਦੇ ਓਹਲੇ; Full-Punjabi-Film-- Bharjaee (1964)-everything- ol | UCHgAqcJk-Vq0dGq7h7vunsQ |
 | Punjab Flix Channel @punjabflixchannel | pa | 6 | 1.6M | 2K | IN | Mitti De Putt Punjabi Movies 2025 Full movie; Warring 3 Punjabi Movies 2026 Full movie; HATHYAR 2 Full Punjabi Movie | UCaskmpzydfzqlJYwwE-CVvA |
+| Mahesh Bhaliya @maheshbhaliya-t5n | gu | 6 | 60K | 58 |  | Dhabkaaro Full Movie; Chatni New Release Movie 2026; Ramdevpir No Rankar - Gujarati Full Movie | UCuFr46ggwRTG5Fxo7g0ozBg |
 | Mirchi Kolkata @mirchikolkata1391 | bn | 5 | 2.4M | 8K | IN | Byomkesh Phire Elo [2014]; Bengali Byomkesh Bakshi 2010; Feluda | UCPR-pTHJ6hwiIyERRuZcRDQ |
 | MovieVerse 2.0 @movieverse2.0-m | bn | 5 | 583K | 3K | BD | Dev & Subhashree New Movie 2026; DeSu7 (2026) Bengali Full Movie; Deva (দেবা) | UCNKumz8o0_RM0x9uCePqs5Q |
 | White Hill Entertainment @whitehillentertainment | pa | 5 | 1.4M | 2.5M | IN | Ardab Mutiyaran (Full Movie) Sonam Bajwa; JIND MAHI (FULL MOVIE) HINDI DUBBED; SHAREEK 2 (Full Movie) | UCuMDOGECl2CBEe02-k2bi_A |
@@ -348,6 +353,7 @@ Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Desi Movies @desi-moviess | pa | 3 | 2.9M | 6K |  | Sher Bagga Full Movie (2022) in Punjabi; Honsla Rakh (2021) with English Subtitles I Diljit; Nikka Zaildar 3 (2019) Full Punjabi Movie with Eng | UCUT6cUsyfCoT4ppGdLGR3OA |
 | CBitss Entertainment @cbitssentertainment | pa | 3 | 19.0M | 83K | IN | Bapu Ni Manda Mera (Full Movie) Karamjit Anmol; Jee Ve Sohneya Jee; The Error (Full Movie) | UCzsOF-a3OGgGq4OCAh8H_5g |
 | VidPlex Edits @vidplexedits | bn | 3 | 624K | 6K | IN | Devi 1960 FULL MOVIE; Aranyer Din Ratri 1970 FULL MOVIE; Bou Thakuranir Haat 1953 Full Movie | UC16zcvZJJ15K1_f_DHLJx2Q |
+| Sadda Punjab Movie Scenes @saddapunjabscenes | pa | 3 | 1.5M | 15K | IN | Sarbala Ji Movie - 2025; Sarbala Ji - 2025; Dil Apna Punjabi - 2006 | UCVAZgF86kH1K8x_35T3v7Ww |
 | Bangla films @banglafilms-s8r | bn | 2 | 427K | 880 |  | Mon Je Kore Uru Uru (2010) Bengali full move Kolka; Prem amar bangla full move (2009) romantic move so | UCP-CpGwYAZiNyieYEYwf1yQ |
 | Habijabi Talkies @habijabitalkies | bn | 2 | 2.9M | 10K |  | Suryatapa (1965) - Bengali Cinema । Story, Context; Mayamriga (মায়ামৃগ) | UCaEXLZuvHdkKoLB8hderftQ |
 | EpicFlicks🎬 @illuminatii22 | mr | 2 | 55K | 46 |  | Ti Sadhya Kay Karte Marathi Full Movie; Chi Va Chi Sau Ka | UCP7Q7PtQUWIVlpjHayKWOrA |
@@ -483,3 +489,4 @@ Checked 2026-12-20. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Islamic Zone @islamic.7818 | bn | 1 | 112K | 8K | BD | BDSaat Paake Bandha 2025 Full Movie Jeet Koel Mall | UCzi14ZbF1x76GwnCe2mrhgw |
 | Born To Create @borntocreate-c9n | bn | 1 | 799K | 922 |  | Shubho Drishti শুভদৃষ্টি মুভি | UCkkfTjARY6AMMYnz6PygwFw |
 | OPINDER FILMY VLOG @opinderfilmyvlog | pa | 1 | 4.0M | 20K | IN | New Punjabi Movies 2022 Full Movie   Punjabi Movie | UCeLr2DpsUTGDcqy10GLGJ2w |
+| Latest Punjabi Movies  @punjabimovies-i3h | pa | 1 | 52K | 137 | IN | Jodi Full Movie | UC91Q1tXQAGOQrP3XTsgf3hw |

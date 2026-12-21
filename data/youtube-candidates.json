@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-20",
+ "_ran": "2026-12-21",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7726,5 +7726,115 @@
    "Jithay Vagdi A Ravi - Full Movie"
   ],
   "found": "2026-12-20"
+ },
+ "UC91Q1tXQAGOQrP3XTsgf3hw": {
+  "id": "UC91Q1tXQAGOQrP3XTsgf3hw",
+  "name": "Latest Punjabi Movies ",
+  "handle": "@punjabimovies-i3h",
+  "subs": 137,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 1,
+  "views": 51926,
+  "sample": [
+   "Jodi Full Movie"
+  ],
+  "found": "2026-12-21"
+ },
+ "UCVAZgF86kH1K8x_35T3v7Ww": {
+  "id": "UCVAZgF86kH1K8x_35T3v7Ww",
+  "name": "Sadda Punjab Movie Scenes",
+  "handle": "@saddapunjabscenes",
+  "subs": 14900,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 3,
+  "views": 1480883,
+  "sample": [
+   "Sarbala Ji Movie - 2025",
+   "Sarbala Ji - 2025",
+   "Dil Apna Punjabi - 2006"
+  ],
+  "found": "2026-12-21"
+ },
+ "UCqn0PcOplEf--P00fo8CXbA": {
+  "id": "UCqn0PcOplEf--P00fo8CXbA",
+  "name": "Movie Topic",
+  "handle": "@moviietopic",
+  "subs": 275000,
+  "country": "SG",
+  "langs": "pa",
+  "movies": 63,
+  "views": 74937948,
+  "sample": [
+   "VAJRA (2026) New Released Hindi Dubbed Movie",
+   "ROWDY 2 (2026) Full Action Movie",
+   "Peddi Full Movie In Hindi"
+  ],
+  "found": "2026-12-21"
+ },
+ "UCMragv8QuTBHhIKHrOLeXfA": {
+  "id": "UCMragv8QuTBHhIKHrOLeXfA",
+  "name": "Rajbhar Web Cinema",
+  "handle": "@rajbharwebcinema",
+  "subs": 1430,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 29,
+  "views": 939229,
+  "sample": [
+   "New Punjabi Movie",
+   "Humshakal Vinod Khanna & Meenakshi Seshadri & Rekh",
+   "आस्था Aastha Om Puri Rekha Navin Nischol Dinesh Th"
+  ],
+  "found": "2026-12-21"
+ },
+ "UCzx5rwtEleocFyCxclbIdQw": {
+  "id": "UCzx5rwtEleocFyCxclbIdQw",
+  "name": "PM Gujarati Film",
+  "handle": "@pmgujarati",
+  "subs": 282000,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 64,
+  "views": 2170714,
+  "sample": [
+   "કિંગ ઓફ સાળંગપુર",
+   "માત્ર ૨ મિનિટનો સમય કાઢીને આ નાટક જરૂર નિહાળજો!",
+   "વહુના અસલી રંગ લગ્ન પછી દેખાયા!"
+  ],
+  "found": "2026-12-21"
+ },
+ "UC55frALx2o0ndCQc9S2hu1A": {
+  "id": "UC55frALx2o0ndCQc9S2hu1A",
+  "name": "THE MOVIE STUDIOZ",
+  "handle": "@themoviestudioz",
+  "subs": 12600,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 36,
+  "views": 6563863,
+  "sample": [
+   "DilWale Dulhaniya Le Jayenge Full Movie 1995",
+   "Maatrubhumi Full Movie Hindi 2026",
+   "Mookuthi Amman 2 Full Movie Hindi Dubbed 2026"
+  ],
+  "found": "2026-12-21"
+ },
+ "UCuFr46ggwRTG5Fxo7g0ozBg": {
+  "id": "UCuFr46ggwRTG5Fxo7g0ozBg",
+  "name": "Mahesh Bhaliya",
+  "handle": "@maheshbhaliya-t5n",
+  "subs": 58,
+  "country": "",
+  "langs": "gu",
+  "movies": 6,
+  "views": 60025,
+  "sample": [
+   "Dhabkaaro Full Movie",
+   "Chatni New Release Movie 2026",
+   "Ramdevpir No Rankar - Gujarati Full Movie"
+  ],
+  "found": "2026-12-21"
  }
 }
