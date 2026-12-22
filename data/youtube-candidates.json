@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-21",
+ "_ran": "2026-12-22",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7836,5 +7836,83 @@
    "Ramdevpir No Rankar - Gujarati Full Movie"
   ],
   "found": "2026-12-21"
+ },
+ "UCY4QbSGvI4C8-5GIPrT2uWQ": {
+  "id": "UCY4QbSGvI4C8-5GIPrT2uWQ",
+  "name": "Tolly Stream ",
+  "handle": "@tollystream",
+  "subs": 128,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 23,
+  "views": 126183,
+  "sample": [
+   "Nimki Phulki (নিমকি ফুলকি) Full Movie",
+   "Asha Jaoar Majhe (আশা যাওয়ার মাঝে) Bengali Full Mo",
+   "Ka Kha Ga Gha (ক খ গ ঘ) Full Movie"
+  ],
+  "found": "2026-12-22"
+ },
+ "UC1KZP4EOwWLtYmVwndnW-Gg": {
+  "id": "UC1KZP4EOwWLtYmVwndnW-Gg",
+  "name": "Venus Marathi",
+  "handle": "@venusmarathi",
+  "subs": 9490,
+  "country": "",
+  "langs": "mr",
+  "movies": 18,
+  "views": 1583835,
+  "sample": [
+   "Hirwa Chuda",
+   "Lagin Majhya Khandobach",
+   "Kartey Koni Bhartay Koni"
+  ],
+  "found": "2026-12-22"
+ },
+ "UCip7ipXs0b1lLq7mi2PX0kg": {
+  "id": "UCip7ipXs0b1lLq7mi2PX0kg",
+  "name": "Movie Pitaara",
+  "handle": "@moivepitaarareview",
+  "subs": 4830,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 55,
+  "views": 3050272,
+  "sample": [
+   "Jana Nayagan Full Movie Hindi Dubbed 2026",
+   "Thukara Ke Mera Pyar Full Movie In Hindi",
+   "Mookuthi Amman 2 Full Movie In Hindi 2026"
+  ],
+  "found": "2026-12-22"
+ },
+ "UCXn2PWc0MiRkLd005rCBhVQ": {
+  "id": "UCXn2PWc0MiRkLd005rCBhVQ",
+  "name": "Bandidhari 007 ",
+  "handle": "@00pankaj100",
+  "subs": 16900,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 1,
+  "views": 242011,
+  "sample": [
+   "અંબા _ ફૂલ મૂવી _ Full gujrati movie #amba #gujrat"
+  ],
+  "found": "2026-12-22"
+ },
+ "UCxExkgWKB2EoyukEH_nPeKg": {
+  "id": "UCxExkgWKB2EoyukEH_nPeKg",
+  "name": "The Cinema Decode ",
+  "handle": "@thecinemadecode-m8u",
+  "subs": 2260,
+  "country": "",
+  "langs": "gu",
+  "movies": 24,
+  "views": 1335509,
+  "sample": [
+   "Amba Full Movie 2026",
+   "Eetha Full Movie 2026",
+   "Vivah  Movie"
+  ],
+  "found": "2026-12-22"
  }
 }

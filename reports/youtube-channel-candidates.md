@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-21. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-22. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -102,6 +102,7 @@ Checked 2026-12-21. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Madhu Entertainment @madhuentertainment | gu | 56 | 25.0M | 552K | IN | Kamlu ( कमलू ) Hindi Animated Film; Kamathipura; SHARDULA - Full Hindi Dubbed Movie | UCTNsIn-oB5q0UqJsRoLyRaw |
 | Echo Bengali Movie @echobengalimovies | bn | 55 | 20.4M | 5.1M | IN | Anusandhan (অনুসন্ধান); Ananda Ashram (আনন্দ আশ্রম); Phool Aur Patthar (ফুল অর পাথর) South Action Movie | UCbLL4MzG1lU-TwBYdAGZtug |
 | Kathiyawadi Moj @kathiyawadi_moj | gu | 55 | 3.5M | 17K |  | Dikri No Mandwo - Gujarati Movie; Mena Gurjari Full Gujarati Movie; Garvo Garasiyo (1979) ગરવો ગરાસિયો Upendra Trivedi | UC54VzZKOrhpAvCN_W2fL4Lw |
+| Movie Pitaara @moivepitaarareview | gu | 55 | 3.1M | 5K | IN | Jana Nayagan Full Movie Hindi Dubbed 2026; Thukara Ke Mera Pyar Full Movie In Hindi; Mookuthi Amman 2 Full Movie In Hindi 2026 | UCip7ipXs0b1lLq7mi2PX0kg |
 | Bengali Movies- Angel Digital @bengalimoviesangeldigital | bn | 54 | 10.6M | 8.3M | IN | Bhoy Peona - Bengali Full Movie; Sunday Double Dhamaka; Annaya Attayachar - Bengali Full Movie | UCiCnPY--pbn5S8JkJdV2PbQ |
 | Web Flix @webflixshows | mr | 54 | 1.8M | 143K | IN | The Hunter 2026 Latest Hindi Dubbed Movie In Hindi; Safarchand; Dharavi Bank | UCRB2DEi2T3M-oLQGnT2l98Q |
 | ScreenSaga @screensaga00 | mr | 53 | 443K | 533 |  | পরিবার Bangla Paribar Bengali Movie; আমার মায়ের শপথ; Ram Ram Gangaram (1977)Marathi Movie | UCOIBP8pWnSq_T4a_1sUeybg |
@@ -174,10 +175,12 @@ Checked 2026-12-21. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | 𝓢𝓪𝓱𝓪 𝓜𝓸𝓿𝓲𝓮'𝓼 @sahamovies-v7 | bn | 24 | 498K | 1K |  | Deva; Shatru; Bor Asbe Ekhuni | UCLxSK1s97-QOoaQZLcpWzsg |
 | Smeep Kang @smeepkangofficial | pa | 24 | 43.0M | 395K | IN | Jonde Raho Bhoot Ji (Official Movie); Daddy Samjheya Karo (Full Movie) Jaswinder Bhalla; Master Scheme Singh (Full Movie) Gurpreet Ghuggi | UCLJlxnyAI80uEEXsuJ8vRtg |
 | MoviesDukan  @omoviesdukan | pa | 24 | 606K | 723 | PK | Chal Mera Putt 3 Full Movie; Mar Gaye Oye Loko Full Movie; Mar Gaye Oye Loko Full Movie | UCfJRleEZjmo5Zl9Mfphv1ig |
+| The Cinema Decode  @thecinemadecode-m8u | gu | 24 | 1.3M | 2K |  | Amba Full Movie 2026; Eetha Full Movie 2026; Vivah  Movie | UCxExkgWKB2EoyukEH_nPeKg |
 | Pollywood Punjab @pollywoodpunjab | pa | 23 | 8.2M | 8K | IN | Tere Mera Hubby Punjabi Movie; New Punjabi Movie; Mera Dhol Sharabi | UCOcZ0rbxOl_UuVaukVQxJWw |
 | Panth Cinema @panthcinema | pa | 23 | 6.5M | 22K | PL | Bambukat 2 Full Movie 2026; CHAND 2 : Full Punjabi Movie; SCORE 99 Full Movie In Hindi | UCwxLol_RFkjGRIXiT7LFi0w |
 | Real Cinema Hub @realcinemahub63 | pa | 23 | 16.8M | 26K | IN | Saukan Saukane 2(Full Movie)Ammy Virk; Rose Rosy Te Gulab(Full Movie)Gurnam Bhullar; Sufna 2(Full Movie)Ammy Virk | UCv3kiTjSZuk-3NlWc5TMShw |
 | RK Filmy Galaxy  @deepukanojiya-p2r | gu | 23 | 426K | 579 | IN | Mujhse Dosti Karoge Full Movie; Eetha Full Movie In Hindi Dubbed; Main Hoon Na Full Movie | UC2e1-OfCDLilfpXwCeZvWYg |
+| Tolly Stream  @tollystream | bn | 23 | 126K | 128 | IN | Nimki Phulki (নিমকি ফুলকি) Full Movie; Asha Jaoar Majhe (আশা যাওয়ার মাঝে) Bengali Full Mo; Ka Kha Ga Gha (ক খ গ ঘ) Full Movie | UCY4QbSGvI4C8-5GIPrT2uWQ |
 | Shemaroo Bengali @shemaroobengali | bn | 22 | 11.0M | 6.0M | IN | দেবীপক্ষ ব্লকবাস্টার; Matir Manush (1997); Bidhatar Khela | UCqwUQ-gb3ucBowxk3867p-A |
 | Marathi MoviePlex @marathimovieplex | mr | 22 | 369K | 792K | IN | राजकारणाचा खरा चेहरा उघड करणारा मराठी चित्रपट; Aata Vel Zaali (आता वेळ झाली); Garbh (गर्भ) | UCZEsPRX84fxOsQu2vbGwhSA |
 | Gold Vintage @goldvintagemovies | pa | 22 | 71K | 3.4M | IN | Chhaila Babu - 1967 - छैला बाबू l Bollywood Vintag; Gustakhi Maaf - 1969 - गुस्ताखी माफ़ l Bollywood V; Sab Ka Ustad - 1965 - सबका उस्ताद l Bollywood Vint | UCxrT8mcDpBM6z_a21fsWHRA |
@@ -204,6 +207,7 @@ Checked 2026-12-21. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | FullMovies4u @fullmoviezz4u | gu | 19 | 14K | 37 |  | Reva (2018) Gujarati Movie 🌿; Baahubali: The Beginning (2015) 🔥; Kevi Rite Jaish (2012) Gujarati Movie | UC9WQrtfAZtn2Xt1ywCHXvYQ |
 | Globe Music @globemusic01 | pa | 18 | 3.0M | 5K | IN | New Punjabi Comedy Movie 2026; New Punjabi Comedy Film; KRAZZY TABBAR | UCB4CICtn1ZGYQ3V6zS9zF7w |
 | Preme Films @premefilms-n1n | pa | 18 | 879K | 928 | IN | Chudail Oye - Ammy Virk & Sonam Bajwa; Oye Makhna 2 Full Movie; Manje Bistra 3 | UC0HK5I2DRPfWKZ5HOVwnMTw |
+| Venus Marathi @venusmarathi | mr | 18 | 1.6M | 9K |  | Hirwa Chuda; Lagin Majhya Khandobach; Kartey Koni Bhartay Koni | UC1KZP4EOwWLtYmVwndnW-Gg |
 | Eros Universe Punjabi @erosuniversepunjabi | pa | 17 | 1.5M | 948K | IN | Chaar Sahibzaade 2:  Rise of Banda Singh Bahadur; Shareek Full Punjabi Movie HD; Tera Mera Ki Rishta Full Movie | UCyb987C4Y7UxEkHaHX-GocA |
 | Omjee Punjabi @omjeepunjabi | pa | 17 | 6.0M | 127K | IN | MAIN TERE QURBAAN (Full Movie); Surrender (Official Full Movie); CHOR DIL | UC1yNlmO2gqHweMziybb-dQA |
 | Hassi Jao @hassijao | pa | 17 | 3.6M | 7K | IN | New Punjabi Comedy Movie; New Punjabi Movie; New Punjabi Action Movie | UCPzs8cWlo317PZ5pGZNNxOA |
@@ -490,3 +494,4 @@ Checked 2026-12-21. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Born To Create @borntocreate-c9n | bn | 1 | 799K | 922 |  | Shubho Drishti শুভদৃষ্টি মুভি | UCkkfTjARY6AMMYnz6PygwFw |
 | OPINDER FILMY VLOG @opinderfilmyvlog | pa | 1 | 4.0M | 20K | IN | New Punjabi Movies 2022 Full Movie   Punjabi Movie | UCeLr2DpsUTGDcqy10GLGJ2w |
 | Latest Punjabi Movies  @punjabimovies-i3h | pa | 1 | 52K | 137 | IN | Jodi Full Movie | UC91Q1tXQAGOQrP3XTsgf3hw |
+| Bandidhari 007  @00pankaj100 | gu | 1 | 242K | 17K | IN | અંબા _ ફૂલ મૂવી _ Full gujrati movie #amba #gujrat | UCXn2PWc0MiRkLd005rCBhVQ |
