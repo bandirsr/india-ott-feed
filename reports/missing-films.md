@@ -5,7 +5,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 | Language | Checked | In feed | Missing | TMDB says streaming (our bug) | Rent/buy only | Unknown |
 |---|---:|---:|---:|---:|---:|---:|
 | Telugu | 40 | 35 | 5 | 0 | 0 | 5 |
-| Hindi | 38 | 15 | 23 | 0 | 0 | 23 |
+| Hindi | 38 | 16 | 22 | 0 | 0 | 22 |
 | Tamil | 40 | 31 | 9 | 0 | 0 | 9 |
 | Malayalam | 38 | 24 | 14 | 0 | 0 | 14 |
 | Kannada | 27 | 8 | 19 | 0 | 0 | 19 |
@@ -28,7 +28,6 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Kaali Kheti (2026-11-20, popularity 3, tmdb 1698932) - no platform known anywhere
 - Love Lottery (2026-09-25, popularity 3, tmdb 1640649) - no platform known anywhere
 - Batwara 1947 (2026-08-13, popularity 3, tmdb 1169537) - no platform known anywhere
-- Pehla Pyaar Doosri Baar (2026-10-23, popularity 2, tmdb 1772549) - no platform known anywhere
 - Haiwaan (2026-09-11, popularity 2, tmdb 1475799) - no platform known anywhere
 - Party Animals (2026-11-20, popularity 2, tmdb 1783280) - no platform known anywhere
 - Tu Hai Meri Kiran (2026-10-23, popularity 2, tmdb 1785611) - no platform known anywhere
