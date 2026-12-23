@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "languages": [
   {
    "code": "te",
@@ -78,17 +78,17 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1772549,
-     "title": "Pehla Pyaar Doosri Baar",
-     "released": "2026-10-23",
-     "popularity": 2,
+     "id": 1169537,
+     "title": "Batwara 1947",
+     "released": "2026-08-13",
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1169537,
-     "title": "Batwara 1947",
-     "released": "2026-08-13",
+     "id": 1772549,
+     "title": "Pehla Pyaar Doosri Baar",
+     "released": "2026-10-23",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -233,7 +233,7 @@
      "id": 1202167,
      "title": "Nakhrewaalii",
      "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
@@ -248,7 +248,7 @@
      "id": 1540824,
      "title": "Sathyavan Savithiri",
      "released": "2026-11-20",
-     "popularity": 5,
+     "popularity": 6,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -446,7 +446,7 @@
      "id": 1213243,
      "title": "Toxic",
      "released": "2026-08-26",
-     "popularity": 9,
+     "popularity": 10,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -478,7 +478,7 @@
      "id": 1830175,
      "title": "Maarige Daari",
      "released": "2026-11-20",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -669,7 +669,7 @@
      "id": 1242197,
      "title": "Beporoya",
      "released": "2026-09-17",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -812,7 +812,7 @@
      "id": 1839875,
      "title": "Janak",
      "released": "2026-11-13",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -867,7 +867,7 @@
      "id": 1651316,
      "title": "Eh Din Roz Ni Aune",
      "released": "2026-10-09",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -875,7 +875,7 @@
      "id": 1665741,
      "title": "Beparwah",
      "released": "2026-11-20",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
