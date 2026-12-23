@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-22. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-23. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -59,6 +59,7 @@ Checked 2026-12-22. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Marathi Chitrapat (मराठी चित्रपट) @marathichitrapat | mr | 96 | 2.0M | 657K | IN | Bol Baby Bol New Comedy Marathi Movie 🤣; धाव मन्या धाव; जिजाऊंनी तलवार हाती घेऊन मुघलांवर धाडसी हल्ला केला | UCVbCd1MIXr23-44SJwg_z0g |
 | Bengali Movies - Entertainment Media @entertainmentmediabengalimovie | bn | 95 | 8.9M | 452K | IN | Superhit Blockbuster Action Romantic Bengali Movie; Superhit Bengali Full Movie; Lady Singham | UCrsAXt8tH2s5eg4nRd-UZng |
 | Raival Movies @raival_movies | bn | 95 | 23.2M | 568K | AE | Ronotabdob; কোটিপতি আম্মাজান; হঠাৎ তুফান,HOTATH TUFAN | UClOJLuJl2h6H1Hws4TjfpzQ |
+| Captain Digital TV @digitaltvcaptain | pa | 95 | 4.8M | 1.0M | IN | सुपरहिट (HD) ब्लॉकबस्टर साउथ इंडियन हिंदी डब्ड एक्; Ranam Full Dubbed Action Movie 🔥; नागार्जुन का सबसे खूंखार एक्शन - VISWA Full Dubbed | UCBEd1Z9qKhUtxawY76SVqCg |
 | NH Golden Plaza  @nhgoldenplaza | mr | 94 | 9.3M | 582K | IN | लक्ष्मीकांत बेर्डे, वर्षा उसगावकर यांचा सुपरहिट रो; अशोक सराफ, लक्ष्मीकांत बेर्डे, अश्विनी भावे यांचा ; अशोक सराफ, रीमा लागू, रेखा राव यांचा गाजलेला क्लास | UCMVH_msH5Ltc1bXck446LPA |
 | Punjabi Movie Tadka @punjabimovietadka6510 | pa | 94 | 11.3M | 132K | IN | Ishqan De Lekhe (Full Movie) Gurnam Bhullar; Lekh Full Punjabi Movie; Carry on Jatta 4 Full Punjabi Movie 2026 | UCT5KD-xmCykR-lqHtQTX2UQ |
 | Eagle Marathi Movies @eaglemarathimovies | mr | 93 | 1.9M | 245K | IN | पांच नार एक बेजार (मराठी); तमाशा हाच खेल उड़्या पुन्हा (मराठी) फुल मूवी; Maajhi Aayi Naaglaxmi | UC3LAZqpCUA6zfRPzqvhBMcw |
@@ -122,6 +123,7 @@ Checked 2026-12-22. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Goldmines Movies @goldmineshindi | bn | 43 | 9.2M | 31.0M |  | सुपर खिलाडी 4 (HD); पुलिसवाला गुंडा 2 (HD); Bhaskar The Rascal (HD) | UCs570zdFq_NNA5OcV8chnHw |
 | NH Studioz @nhstudioz | pa | 42 | 6.0M | 21.4M | IN | Kasak (1992) Hindi Full Love Story Movie; दीपावली के शुभ अवसर पर देखिए धमाकेदार पारिवारिक मन; Karwa Chauth (करवा चौथ) Special Movie | UCxtwjNPrymSvS4UD_6HgcxQ |
 | Tiger Media @tigermediaofficial | bn | 42 | 67.2M | 5.0M | BD | Tamil Bangla Movie; MAFIA; Shatru | UCUCHZJaVG-79d5xf891DvMg |
+| South Movies Maza @southmoviesmaza-m9c | pa | 42 | 6.8M | 7K | IN | भूतिया दुल्हन "Diljit Dosanjh, Neeru Bajwa" 2026 N; CEO "Nikhil Gowda" सुपरहिट (HD) ब्लॉकबस्टर साउथ इं; SPY 2.0 "Nithin, Arjun Sarja" सुपरहिट (HD) ब्लॉकबस | UC2ehUG3cm0SzCoa8c2l2NpQ |
 | Punjabi Filmi Station @punjabifilmistation3819 | pa | 41 | 2.9M | 1.8M |  | Binnu Dhillon Superhit Action Movie; New Full Punjabi Movie 2026; Neeru Bajwa Comedy Movie | UCY4LAw90QUoy1UxzgnSMPCQ |
 | Punjabi Movie House @punjabimoviehouse-r4d | pa | 41 | 2.7M | 4K | IN | Mr. 420 - Harish Verma; Sarpanch in Canada (2026); Naseeb (2026) | UCeWQ2UG8PHDk3UWUaUk1Q8w |
 | Cinekorn Gujarati @cinekorngujarati | gu | 40 | 142.7M | 584K | IN | Rakhewal (રખેવાલ) Full HD Gujarati Movie; Radha Tara Vina Mane Gamtu Nathi; Amar Prem (અમર પ્રેમ) Full Gujarati Movie | UCK9pFVypohNbF3PwXJu-2ag |
@@ -495,3 +497,5 @@ Checked 2026-12-22. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | OPINDER FILMY VLOG @opinderfilmyvlog | pa | 1 | 4.0M | 20K | IN | New Punjabi Movies 2022 Full Movie   Punjabi Movie | UCeLr2DpsUTGDcqy10GLGJ2w |
 | Latest Punjabi Movies  @punjabimovies-i3h | pa | 1 | 52K | 137 | IN | Jodi Full Movie | UC91Q1tXQAGOQrP3XTsgf3hw |
 | Bandidhari 007  @00pankaj100 | gu | 1 | 242K | 17K | IN | અંબા _ ફૂલ મૂવી _ Full gujrati movie #amba #gujrat | UCXn2PWc0MiRkLd005rCBhVQ |
+| Zyvo @zyvoen | bn | 1 | 1.3M | 2K | BD | JAMAI 420 Full Movie | UC9hQ730oAstN4q5hW5v3BLw |
+| Luchcha Guru @luchchaguru | bn | 1 | 14.0M | 29K | IN | Sneher Pratidan।  Prosenjit ✓ Rochona ।  Kolkata O | UCAAb-lThagbDjLsdMz8YOhg |

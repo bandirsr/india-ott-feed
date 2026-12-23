@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-22",
+ "_ran": "2026-12-23",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7914,5 +7914,65 @@
    "Vivah  Movie"
   ],
   "found": "2026-12-22"
+ },
+ "UC9hQ730oAstN4q5hW5v3BLw": {
+  "id": "UC9hQ730oAstN4q5hW5v3BLw",
+  "name": "Zyvo",
+  "handle": "@zyvoen",
+  "subs": 1670,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 1,
+  "views": 1289446,
+  "sample": [
+   "JAMAI 420 Full Movie"
+  ],
+  "found": "2026-12-23"
+ },
+ "UCAAb-lThagbDjLsdMz8YOhg": {
+  "id": "UCAAb-lThagbDjLsdMz8YOhg",
+  "name": "Luchcha Guru",
+  "handle": "@luchchaguru",
+  "subs": 28500,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 1,
+  "views": 13977349,
+  "sample": [
+   "Sneher Pratidan।  Prosenjit ✓ Rochona ।  Kolkata O"
+  ],
+  "found": "2026-12-23"
+ },
+ "UC2ehUG3cm0SzCoa8c2l2NpQ": {
+  "id": "UC2ehUG3cm0SzCoa8c2l2NpQ",
+  "name": "South Movies Maza",
+  "handle": "@southmoviesmaza-m9c",
+  "subs": 6840,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 42,
+  "views": 6787064,
+  "sample": [
+   "भूतिया दुल्हन \"Diljit Dosanjh, Neeru Bajwa\" 2026 N",
+   "CEO \"Nikhil Gowda\" सुपरहिट (HD) ब्लॉकबस्टर साउथ इं",
+   "SPY 2.0 \"Nithin, Arjun Sarja\" सुपरहिट (HD) ब्लॉकबस"
+  ],
+  "found": "2026-12-23"
+ },
+ "UCBEd1Z9qKhUtxawY76SVqCg": {
+  "id": "UCBEd1Z9qKhUtxawY76SVqCg",
+  "name": "Captain Digital TV",
+  "handle": "@digitaltvcaptain",
+  "subs": 1020000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 95,
+  "views": 4790166,
+  "sample": [
+   "सुपरहिट (HD) ब्लॉकबस्टर साउथ इंडियन हिंदी डब्ड एक्",
+   "Ranam Full Dubbed Action Movie 🔥",
+   "नागार्जुन का सबसे खूंखार एक्शन - VISWA Full Dubbed"
+  ],
+  "found": "2026-12-23"
  }
 }
