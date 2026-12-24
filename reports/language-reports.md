@@ -1,9 +1,9 @@
 # Language reports - 2026-12-24
 
-98 "also in another language" reports; 2 agreeing reports add a language.
+100 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- none
+- Na Wife Missing (movie:1804176) +te from 2 reports
 
 ## Waiting for more reports
 - Aakasamlo Oka Tara (movie:1322273) +te: 1/2
