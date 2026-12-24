@@ -8,7 +8,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 | Hindi | 38 | 17 | 21 | 0 | 0 | 21 |
 | Tamil | 40 | 31 | 9 | 0 | 0 | 9 |
 | Malayalam | 38 | 24 | 14 | 0 | 0 | 14 |
-| Kannada | 27 | 8 | 19 | 0 | 0 | 19 |
+| Kannada | 28 | 8 | 20 | 0 | 0 | 20 |
 | Bengali | 17 | 2 | 15 | 0 | 0 | 15 |
 | Marathi | 15 | 2 | 13 | 0 | 0 | 13 |
 | Punjabi | 16 | 8 | 8 | 0 | 0 | 8 |
@@ -38,11 +38,11 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Little Thomas (2026-10-23, popularity 1, tmdb 1416312) - no platform known anywhere
 - The Ink-Stained Hand and the Missing Thumb (2026-10-30, popularity 1, tmdb 1707360) - no platform known anywhere
 - Nanhey Dil (2026-11-20, popularity 1, tmdb 1836066) - no platform known anywhere
+- Doosra (2026-10-23, popularity 1, tmdb 1794929) - no platform known anywhere
 - Pratap (2026-11-20, popularity 1, tmdb 1808244) - no platform known anywhere
 - Pastt Tense (2026-08-21, popularity 1, tmdb 1878591) - no platform known anywhere
 - Saheb's stolen Redmi (2026-11-08, popularity 0, tmdb 1820980) - no platform known anywhere
 - Dhood (Sandstorm) (2026-10-23, popularity 1, tmdb 1799668) - no platform known anywhere
-- Tum Mere Ho (2026-10-23, popularity 1, tmdb 1806232) - no platform known anywhere
 
 ## Tamil
 
@@ -91,6 +91,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Jolly (2026-07-31, popularity 0, tmdb 1747816) - no platform known anywhere
 - Manduka (2026-10-30, popularity 0, tmdb 1187038) - no platform known anywhere
 - Bhāvāntara (2026-11-06, popularity 0, tmdb 1820073) - no platform known anywhere
+- Star (2026-11-20, popularity 0, tmdb 1876354) - no platform known anywhere
 - Nee Nange Allava (2026-11-13, popularity 0, tmdb 1727517) - no platform known anywhere
 - Sumaa the Flower (2026-10-02, popularity 0, tmdb 1788984) - no platform known anywhere
 - Amalaamrutha (2026-11-13, popularity 0, tmdb 1827272) - no platform known anywhere

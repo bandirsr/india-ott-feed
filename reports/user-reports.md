@@ -1,7 +1,9 @@
 # User reports - 2026-12-24
 
-157 reports, newest first.
+159 reports, newest first.
 
+- **Na Wife Missing** - Also in another language (2026-12-24; Telugu, android) [audio: te]
+- **Na Wife Missing** - Also in another language (2026-12-24; Telugu, android) [audio: te]
 - **Aakasamlo Oka Tara** - Also in another language (2026-12-21; Telugu, android) [audio: te]
 - **Aali** - Also in another language (2026-12-21; android) [audio: te]
 - **Hanuman Ansh** - Also in another language (2026-12-20; Telugu, android) [audio: te]
