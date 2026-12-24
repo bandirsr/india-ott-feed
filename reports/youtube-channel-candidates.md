@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-23. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-24. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -13,11 +13,14 @@ Checked 2026-12-23. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | 2000s Ki Filmein @2000skifilmein | pa | 199 | 155.0M | 4.6M | IN | Koi... Mil Gaya (2003) Full Movie 4K; Gadar: Ek Prem Katha- Full Movie: India Pakistan L; Vijay’s THUPPAKKI ~ THALAPATHY | UCkVF2PNHACXdkSHO6fLtezg |
 | Sur Movies Multiplex @surmoviesmultiplex | mr | 199 | 96.7M | 1.0M |  | Soundarya; न्यू ब्लॉकबस्टर सुपरहिट हिंदी डब एक्शन मूवी; Dharmadhikari | UCJKrntQKrpWZvIHKJQJiAaQ |
 | MOVIES TOMBI @moviestombi | mr | 199 | 100.1M | 225K | IN | The Vvaan Full Movie 2026; Toxic Full Movie in Hindi Dubbed 2026; Spider Man Brand New Day Full Movie in Hindi 2026 | UCZiLMBB6LlgHdqFzGUn3FLg |
+| WamIndia Select Movies @wamindiaselectmovieshindi | pa | 199 | 24.5M | 1.9M | IN | New Released "Gabbar Sher (2026)" Action Thriller ; Yamlok; Mufti | UC_sXBvPWlKbvKfrzHiqxYhg |
 | Film City HD @filmcityhd | pa | 198 | 69.3M | 4.2M | IN | Karan Arjun (1995) Shah Rukh Khan & Salman Khan – ; Kaho Naa.. Pyaar Hai (2000) - Superhit Hindi Movie; Saugandh (1991) Akshay Kumar – Hindi Full Movie | UCmly8yFk82bDeWrPMm2HInA |
 | Shaandaar Movies @shaandaarmovies | mr | 197 | 18.6M | 963K | IN | ये फिल्म आज भी सबके रोंगटे खड़े कर देती है! ⚡ Meet; 💥 Mithun Chakraborty की सुपरहिट Comedy Movie; 😨 ऐसी डरावनी फिल्म जो नींद उड़ा दे | UCEg02ZyLQ-K0Goz6Lmezgcg |
 | Jordaar Movies @jordaarmovies | bn | 196 | 102.3M | 1.2M | IN | Middle Class; Tamannaah Super Hit Telugu Horror Thriller FULL HD; #Single | UC-Cr9d3RRxPWFAd2ALXGfWQ |
 | Ultra 4K Movies @ultramovies4k | pa | 196 | 116.2M | 2.5M | IN | KARAN ARJUN 1995 Action Full Movie 4K; NAYANTHARA'S New South Blockbuster ANNAPOORANI 202; VARUN DHAWAN's Superhit Action MAIN TERA HERO 2014 | UCh7chdVHhcQmzQgZopUrbxQ |
+| Movies Digital @moviesdigital18 | bn | 196 | 39.9M | 6.5M | IN | New (2026) Released South Indian Movie Dubbed In H; Thalapathy Vijay; अवतारम | UCTYkYwMwp1z_WDa7b8LZrSw |
 | Dumdar HD Movies @dumdarhdmovies | mr | 193 | 159.9M | 1.6M |  | Superhit Hindi Dubbed Blockbuster Action Romantic ; South Hindi Dubbed Action Romantic Movie Full HD 1; New Movie 2026 Superhit (HD) Blockbuster South Ind | UCjbDr8EBDdGq9cOGXNf9z2Q |
+| Plus Action @plusaction2024 | bn | 193 | 17.2M | 1.4M | US | South Indian Full Hindi Dubbed Action Movie; Ram Charan; Ram Charan | UCflCNzVLlDseP3slhGs_Ekw |
 | tommydan55 @tommydan55 | bn | 192 | 51.5M | 237K | US | Chaoa Paoa - Bengali - Uttam, Suchitra; Sare Chuattar - Bengali - Tulsi Chakraborty, Molin; Saptapadi - Bengali - Uttam, Suchitra | UCodYv3Bc-NXDNTz8ntYVMIg |
 | South Dub Marathi @southdubmarathi | mr | 187 | 2.0M | 19K |  | जंगलराज (JUNGLERAAJ) : एक भयंकर सत्य; अशी थ्रिलर-सस्पेन्स की तुमची झोप उडेल: एक छोटं दुक; गुप्तहेर : रहस्यमय खुनाचा तपास | UCbWTlW10VIoQj0_HH4wyCGQ |
 | Ultra Talkies @अलटराटॉकीज | mr | 184 | 23.6M | 297K | IN | Mrs. Sarpanch Bai (मिसेस सरपंच बाई); Delivery Boy (डिलिव्हरी बॉय); Better Half Chi Love Story(2025) | UCPM7Xibv2B5RFv7KR-JZ4ag |
@@ -26,6 +29,7 @@ Checked 2026-12-23. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | RDC Movie @rdcmoviez | pa | 182 | 300.2M | 9.6M | IN | SURYA THE SOLDIER -"Allu Arjun" New Released South; DIYA (2026) New Released Full Hindi Dubbed Horror ; PARTNER (2026) New Released South Superhit Comedy  | UCX3wXnsJnWxHZfqle6fLZKw |
 | Superhit Movies Junction @superhitmoviesjunction | pa | 176 | 251.0M | 706K |  | Superhit Hindi Dubbed Blockbuster Action Movie Ful; Dum The Power Man 3" Hindi Dubbed Action Movie Ful; Wanted | UC5tZTH8atIMtgxfTbEmFYbA |
 | ROHIT RATAN Entertainment @rohitratanentertainment6253 | pa | 172 | 18.8M | 544K | IN | Sonam Bajwa Comedy; Punjabi Movies 2026; Latest Punjabi Movie | UCSc-iXXQkg9PMiuUZcEwMew |
+| RDC Bollywood Buzz @rdcbollywoodbuzz | pa | 171 | 32.4M | 201K | IN | Sunny Deol New Blockbuster Full Action Hindi Movie; UDAAN (HD) Full Movie; IN CAR (2026) "Ritika Singh" New Released Bollywoo | UCGz-Pp3reSIFjNJWeD9ONEg |
 | Apex Punjabi Movies @apexpunjabimovies | pa | 170 | 80.5M | 112K | IN | Abir Gulaal; Sarbala Ji Full Punjabi Movie 2025; Jinde Meriye Full Movie | UCqNABs8Bu3BJe9o-R-SDp_w |
 | Premium Digiplex Movies @premiumdigiplexmoviesdubbed | bn | 164 | 46.4M | 10.0M | IN | Dhurrandhar Girl; Tamil Nadu CM; MISSION 118 | UCFTtrxmEhd1pu-_ShK8XeIg |
 | DOTHU PICTURES @dothupictures | mr | 161 | 39.8M | 65K |  | Hanuman Ansh Full Movie 2026; Awarapan Full Movie 2007; KD The Devil Full Movie in Hindi Dubbed 2026 | UClO2MieytCq9m1qiAAwhWsw |
@@ -405,6 +409,7 @@ Checked 2026-12-23. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | IVY Gujarati @ivy-gujarati | gu | 2 | 58K | 4K | IN | 🎬 Jignesh Barot Full Movie - Gujarati Film; Techno Garba - Jigardan Gadhavi | UCs0AROb7Te6krYDi0GiDqNA |
 | AH Movies @ahmoviespunjabi | pa | 2 | 538K | 4K | IN | Chal Mera Putt 4; Panchhi Full Movie | UClcrJavudy251eYSeHSx1QA |
 | Apex Punjabi @apexpunjabi | pa | 2 | 181K | 936K | IN | "Ringa Ringa Roses" ( Full Movie ) A New Punjabi H; Tere Larh Laggi Ha (Full Movie) Fateh Siyan | UCLFMy_lMGqQueNZHy7bUtIg |
+| Humble Motion Pictures  @humblemotionpictures | pa | 2 | 65.7M | 424K | IN | WARNING 2 (Full Movie) Gippy Grewal; CRIMINAL (Full Movie) | UCIMekpvbZzdZaIyBf1uN_ZA |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |
@@ -499,3 +504,5 @@ Checked 2026-12-23. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Bandidhari 007  @00pankaj100 | gu | 1 | 242K | 17K | IN | અંબા _ ફૂલ મૂવી _ Full gujrati movie #amba #gujrat | UCXn2PWc0MiRkLd005rCBhVQ |
 | Zyvo @zyvoen | bn | 1 | 1.3M | 2K | BD | JAMAI 420 Full Movie | UC9hQ730oAstN4q5hW5v3BLw |
 | Luchcha Guru @luchchaguru | bn | 1 | 14.0M | 29K | IN | Sneher Pratidan।  Prosenjit ✓ Rochona ।  Kolkata O | UCAAb-lThagbDjLsdMz8YOhg |
+| ARAAF MUSIC  @araafmusic | bn | 1 | 77K | 1K | BD | Dui Prithibi (দুই পৃথিবী) Full Movie | UC2fuI0DjCN4RZY8nXkPIV9g |
+| Akshar Communications @aksharcommunications | gu | 1 | 30.2M | 269K |  | Love Ni Bhavai - Official Full Movie | UC7e5rvEU8kdezLBKyh9F_Iw |

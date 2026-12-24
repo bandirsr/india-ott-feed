@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-23",
+ "_ran": "2026-12-24",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -7974,5 +7974,124 @@
    "नागार्जुन का सबसे खूंखार एक्शन - VISWA Full Dubbed"
   ],
   "found": "2026-12-23"
+ },
+ "UCTYkYwMwp1z_WDa7b8LZrSw": {
+  "id": "UCTYkYwMwp1z_WDa7b8LZrSw",
+  "name": "Movies Digital",
+  "handle": "@moviesdigital18",
+  "subs": 6460000,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 196,
+  "views": 39860177,
+  "sample": [
+   "New (2026) Released South Indian Movie Dubbed In H",
+   "Thalapathy Vijay",
+   "अवतारम"
+  ],
+  "found": "2026-12-24"
+ },
+ "UC2fuI0DjCN4RZY8nXkPIV9g": {
+  "id": "UC2fuI0DjCN4RZY8nXkPIV9g",
+  "name": "ARAAF MUSIC ",
+  "handle": "@araafmusic",
+  "subs": 1210,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 1,
+  "views": 76585,
+  "sample": [
+   "Dui Prithibi (দুই পৃথিবী) Full Movie"
+  ],
+  "found": "2026-12-24"
+ },
+ "UCflCNzVLlDseP3slhGs_Ekw": {
+  "id": "UCflCNzVLlDseP3slhGs_Ekw",
+  "name": "Plus Action",
+  "handle": "@plusaction2024",
+  "subs": 1380000,
+  "country": "US",
+  "langs": "bn",
+  "movies": 193,
+  "views": 17205685,
+  "sample": [
+   "South Indian Full Hindi Dubbed Action Movie",
+   "Ram Charan",
+   "Ram Charan"
+  ],
+  "found": "2026-12-24"
+ },
+ "UC_sXBvPWlKbvKfrzHiqxYhg": {
+  "id": "UC_sXBvPWlKbvKfrzHiqxYhg",
+  "name": "WamIndia Select Movies",
+  "handle": "@wamindiaselectmovieshindi",
+  "subs": 1850000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 199,
+  "views": 24520417,
+  "sample": [
+   "New Released \"Gabbar Sher (2026)\" Action Thriller ",
+   "Yamlok",
+   "Mufti"
+  ],
+  "found": "2026-12-24"
+ },
+ "UCIMekpvbZzdZaIyBf1uN_ZA": {
+  "id": "UCIMekpvbZzdZaIyBf1uN_ZA",
+  "name": "Humble Motion Pictures ",
+  "handle": "@humblemotionpictures",
+  "subs": 424000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 2,
+  "views": 65716822,
+  "sample": [
+   "WARNING 2 (Full Movie) Gippy Grewal",
+   "CRIMINAL (Full Movie)"
+  ],
+  "found": "2026-12-24"
+ },
+ "UCGz-Pp3reSIFjNJWeD9ONEg": {
+  "id": "UCGz-Pp3reSIFjNJWeD9ONEg",
+  "name": "RDC Bollywood Buzz",
+  "handle": "@rdcbollywoodbuzz",
+  "subs": 201000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 171,
+  "views": 32395037,
+  "sample": [
+   "Sunny Deol New Blockbuster Full Action Hindi Movie",
+   "UDAAN (HD) Full Movie",
+   "IN CAR (2026) \"Ritika Singh\" New Released Bollywoo"
+  ],
+  "found": "2026-12-24"
+ },
+ "UCj81RiWe5iUhogZFPT8ml2Q": {
+  "id": "UCj81RiWe5iUhogZFPT8ml2Q",
+  "name": "10xAKSHAY",
+  "handle": "@10xakshay",
+  "subs": 6760,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 0,
+  "views": 0,
+  "sample": [],
+  "found": "2026-12-24"
+ },
+ "UC7e5rvEU8kdezLBKyh9F_Iw": {
+  "id": "UC7e5rvEU8kdezLBKyh9F_Iw",
+  "name": "Akshar Communications",
+  "handle": "@aksharcommunications",
+  "subs": 269000,
+  "country": "",
+  "langs": "gu",
+  "movies": 1,
+  "views": 30229452,
+  "sample": [
+   "Love Ni Bhavai - Official Full Movie"
+  ],
+  "found": "2026-12-24"
  }
 }
