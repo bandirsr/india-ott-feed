@@ -76,13 +76,13 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Toxic (2026-08-26, popularity 12, tmdb 1213243) - no platform known anywhere
 - Maarige Daari (2026-11-20, popularity 2, tmdb 1830175) - no platform known anywhere
 - Bail (2026-10-02, popularity 1, tmdb 1703067) - no platform known anywhere
+- Lambodhara 2.0 (2026-11-13, popularity 1, tmdb 1805816) - no platform known anywhere
 - Shankarabharanna (2026-11-20, popularity 1, tmdb 1733594) - no platform known anywhere
 - Brindavihari (2026-11-20, popularity 1, tmdb 1735403) - no platform known anywhere
 - Amartha (2026-09-18, popularity 0, tmdb 1771300) - no platform known anywhere
 - Life Today (2026-08-06, popularity 0, tmdb 1792171) - no platform known anywhere
 - Tadviruddha (2026-07-31, popularity 0, tmdb 1740534) - no platform known anywhere
 - Bhāvāntara (2026-11-06, popularity 0, tmdb 1820073) - no platform known anywhere
-- Lambodhara 2.0 (2026-11-13, popularity 1, tmdb 1805816) - no platform known anywhere
 - Pinaka (2026-10-02, popularity 0, tmdb 1726972) - no platform known anywhere
 - Detective Teekshanaa (2026-08-07, popularity 0, tmdb 1093467) - no platform known anywhere
 - Picture (2026-08-07, popularity 0, tmdb 1744541) - no platform known anywhere

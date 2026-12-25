@@ -419,6 +419,14 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1805816,
+     "title": "Lambodhara 2.0",
+     "released": "2026-11-13",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1733594,
      "title": "Shankarabharanna",
      "released": "2026-11-20",
@@ -463,14 +471,6 @@
      "title": "Bhāvāntara",
      "released": "2026-11-06",
      "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1805816,
-     "title": "Lambodhara 2.0",
-     "released": "2026-11-13",
-     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
