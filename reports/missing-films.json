@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "languages": [
   {
    "code": "te",
@@ -57,7 +57,7 @@
      "id": 1169537,
      "title": "Batwara 1947",
      "released": "2026-08-13",
-     "popularity": 3,
+     "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -81,7 +81,7 @@
      "id": 1475799,
      "title": "Haiwaan",
      "released": "2026-09-11",
-     "popularity": 2,
+     "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -97,7 +97,7 @@
      "id": 1715215,
      "title": "Almari",
      "released": "2026-10-07",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -105,7 +105,7 @@
      "id": 1714993,
      "title": "Aryabhatt Ka Zero",
      "released": "2026-08-07",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -158,17 +158,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1794929,
-     "title": "Doosra",
-     "released": "2026-10-23",
-     "popularity": 1,
-     "tmdb": "streaming",
-     "tmdbPlatforms": [
-      "Amazon Prime Video",
-      "Amazon Prime Video with Ads"
-     ]
-    },
-    {
      "id": 1799668,
      "title": "Dhood (Sandstorm)",
      "released": "2026-10-23",
@@ -219,7 +208,7 @@
      "id": 1563192,
      "title": "Lenin Pandiyan",
      "released": "2026-09-25",
-     "popularity": 3,
+     "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -290,7 +279,7 @@
      "id": 1533928,
      "title": "Bachelor Party D'eux",
      "released": "2026-11-19",
-     "popularity": 4,
+     "popularity": 6,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -378,7 +367,7 @@
      "id": 1814423,
      "title": "Kushpu",
      "released": "2026-11-06",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -409,7 +398,7 @@
      "id": 1213243,
      "title": "Toxic",
      "released": "2026-08-26",
-     "popularity": 10,
+     "popularity": 12,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -481,7 +470,7 @@
      "id": 1805816,
      "title": "Lambodhara 2.0",
      "released": "2026-11-13",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -584,7 +573,7 @@
      "id": 1591522,
      "title": "The Eken: Kerala-e Kurukshetra",
      "released": "2026-10-15",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -703,7 +692,7 @@
      "id": 1747479,
      "title": "Jayanti 2",
      "released": "2026-09-11",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -711,7 +700,7 @@
      "id": 1747939,
      "title": "Sammarth",
      "released": "2026-08-14",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -811,6 +800,16 @@
    "checked": 16,
    "missing": [
     {
+     "id": 1657464,
+     "title": "The Great Punjab Robbery",
+     "released": "2026-08-07",
+     "popularity": 1,
+     "tmdb": "streaming",
+     "tmdbPlatforms": [
+      "KableOne"
+     ]
+    },
+    {
      "id": 1803812,
      "title": "Patakka Guddiyan",
      "released": "2026-10-30",
@@ -827,6 +826,16 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1771989,
+     "title": "Mitti De Putt",
+     "released": "2026-09-18",
+     "popularity": 1,
+     "tmdb": "streaming",
+     "tmdbPlatforms": [
+      "KableOne"
+     ]
+    },
+    {
      "id": 1665741,
      "title": "Beparwah",
      "released": "2026-11-20",
@@ -841,6 +850,16 @@
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
+    },
+    {
+     "id": 1650834,
+     "title": "Chakkven",
+     "released": "2026-11-20",
+     "popularity": 0,
+     "tmdb": "streaming",
+     "tmdbPlatforms": [
+      "KableOne"
+     ]
     },
     {
      "id": 1651316,
@@ -909,7 +928,7 @@
      "id": 1766408,
      "title": "Pidha Pachhi...",
      "released": "2026-09-11",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
