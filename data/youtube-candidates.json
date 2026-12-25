@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-24",
+ "_ran": "2026-12-25",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -8093,5 +8093,142 @@
    "Love Ni Bhavai - Official Full Movie"
   ],
   "found": "2026-12-24"
+ },
+ "UCGq6LpUZo1MdTAibR2dKxLA": {
+  "id": "UCGq6LpUZo1MdTAibR2dKxLA",
+  "name": "Jaaz Multimedia Movie",
+  "handle": "@jaazmultimediamovie-b6j",
+  "subs": 47300,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 11,
+  "views": 18324186,
+  "sample": [
+   "Onek dame kena",
+   "Mona Jinn 2 Full movie",
+   "New Bangla Full Movie"
+  ],
+  "found": "2026-12-25"
+ },
+ "UCSOxPY5jnnmBC6BRFIDvztw": {
+  "id": "UCSOxPY5jnnmBC6BRFIDvztw",
+  "name": "Peacock Fun",
+  "handle": "@peacockfunbd",
+  "subs": 401000,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 5,
+  "views": 24411900,
+  "sample": [
+   "Premer Lorai (প্রেমের লড়াই ) Full Natok",
+   "দিল বুঝে না",
+   "মেঘ হবো"
+  ],
+  "found": "2026-12-25"
+ },
+ "UCBw9GueeKXSdKXLwRAJeipg": {
+  "id": "UCBw9GueeKXSdKXLwRAJeipg",
+  "name": "onenessfilms",
+  "handle": "@1nessfilms",
+  "subs": 34600,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 0,
+  "views": 0,
+  "sample": [],
+  "found": "2026-12-25"
+ },
+ "UCLAzw3MIwerIhjC4r6NWN7w": {
+  "id": "UCLAzw3MIwerIhjC4r6NWN7w",
+  "name": "MapLine History ",
+  "handle": "@maplinehistury",
+  "subs": 185,
+  "country": "US",
+  "langs": "pa",
+  "movies": 4,
+  "views": 263657,
+  "sample": [
+   "Oye Bhole Oye 2 Full Movie",
+   "Singh VS Kaur 2 Full movie 2026",
+   "Mitti De Putt Full Movie (4K Ultra HD)"
+  ],
+  "found": "2026-12-25"
+ },
+ "UC5KThi2TNkjlVGqfCHjCVkw": {
+  "id": "UC5KThi2TNkjlVGqfCHjCVkw",
+  "name": "Cinema loader ",
+  "handle": "@cinemaloader-x3e",
+  "subs": 13100,
+  "country": "",
+  "langs": "pa",
+  "movies": 79,
+  "views": 6424934,
+  "sample": [
+   "Premistunnaa Full Movie In Hindi Dubbed",
+   "Mitti De Putt Full Punjabi Movie 2026",
+   "Yaar Jigree Kasooti Degree Full Punjabi Movie 2026"
+  ],
+  "found": "2026-12-25"
+ },
+ "UCchL5hzx_QvCV3NI6InAp6A": {
+  "id": "UCchL5hzx_QvCV3NI6InAp6A",
+  "name": "Zoom Pro Update",
+  "handle": "@zoomproupdate",
+  "subs": 102,
+  "country": "",
+  "langs": "gu",
+  "movies": 21,
+  "views": 93278,
+  "sample": [
+   "Saankal Full Movie Rajasthani 2026",
+   "Asambhauuu Full Movie 2026",
+   "I'm Game Full Movie Hindi Dubbed 2026"
+  ],
+  "found": "2026-12-25"
+ },
+ "UCMuBqB_-1fDKDf0vdKl2POQ": {
+  "id": "UCMuBqB_-1fDKDf0vdKl2POQ",
+  "name": "RAMA67 Studiø",
+  "handle": "@rama00067",
+  "subs": 5370,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 80,
+  "views": 1371000,
+  "sample": [
+   "Rab Ne Bana Di Jodi 2008 Hindi",
+   "Mookuthi Amman 2 Hindi 2026",
+   "Jailer 2 Rajinikanth 2026"
+  ],
+  "found": "2026-12-25"
+ },
+ "UCxXkidppM5Zzkd2TEkApanA": {
+  "id": "UCxXkidppM5Zzkd2TEkApanA",
+  "name": "Movies to india ",
+  "handle": "@moviestoindia",
+  "subs": 606,
+  "country": "",
+  "langs": "gu",
+  "movies": 1,
+  "views": 216964,
+  "sample": [
+   "Reva 2018 720p WEB DL Gujrati"
+  ],
+  "found": "2026-12-25"
+ },
+ "UCzL3bxu_3nWWc3huAylSuZg": {
+  "id": "UCzL3bxu_3nWWc3huAylSuZg",
+  "name": "Govind sinojiya ",
+  "handle": "@govindsinojiya",
+  "subs": 805,
+  "country": "",
+  "langs": "gu",
+  "movies": 2,
+  "views": 99527,
+  "sample": [
+   "Amba full  movie 2026 અંબા ગુજરાતી મુવી",
+   "Amba ful movie Gujarati 2026/અંબા ગુજરાતી મુવી ચાર"
+  ],
+  "found": "2026-12-25"
  }
 }
