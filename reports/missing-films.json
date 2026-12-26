@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "languages": [
   {
    "code": "te",
@@ -8,9 +8,9 @@
    "missing": [
     {
      "id": 1322273,
-     "title": "Aakasam Lo Oka Tara",
+     "title": "Aakasamlo Oka Tara",
      "released": "2026-11-20",
-     "popularity": 8,
+     "popularity": 19,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -18,7 +18,7 @@
      "id": 1688459,
      "title": "KillR",
      "released": "2026-10-30",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -45,14 +45,6 @@
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
-    },
-    {
-     "id": 1826465,
-     "title": "Jayannth & The Jingo Pen",
-     "released": "2026-11-14",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
     }
    ]
   },
@@ -65,7 +57,7 @@
      "id": 1475799,
      "title": "Haiwaan",
      "released": "2026-09-11",
-     "popularity": 4,
+     "popularity": 7,
      "tmdb": "streaming",
      "tmdbPlatforms": [
       "Sonyliv Amazon Channel"
@@ -107,7 +99,7 @@
      "id": 1714993,
      "title": "Aryabhatt Ka Zero",
      "released": "2026-08-07",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -123,7 +115,7 @@
      "id": 1202167,
      "title": "Nakhrewaalii",
      "released": "2026-10-30",
-     "popularity": 2,
+     "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -131,7 +123,7 @@
      "id": 1836066,
      "title": "Nanhey Dil",
      "released": "2026-11-20",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -226,7 +218,7 @@
      "id": 1563192,
      "title": "Lenin Pandiyan",
      "released": "2026-09-25",
-     "popularity": 4,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -305,7 +297,7 @@
      "id": 1533928,
      "title": "Bachelor Party D'eux",
      "released": "2026-11-19",
-     "popularity": 6,
+     "popularity": 8,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -329,7 +321,7 @@
      "id": 1871046,
      "title": "Between us",
      "released": "2026-11-01",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -361,7 +353,7 @@
      "id": 1813865,
      "title": "Jennifer",
      "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -401,15 +393,7 @@
      "id": 1845938,
      "title": "Peter's Spectacle",
      "released": "2026-10-23",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1848324,
-     "title": "Madhumozhi",
-     "released": "2026-11-13",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
@@ -424,7 +408,7 @@
      "id": 1213243,
      "title": "Toxic",
      "released": "2026-08-26",
-     "popularity": 12,
+     "popularity": 11,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -432,7 +416,7 @@
      "id": 1830175,
      "title": "Maarige Daari",
      "released": "2026-11-20",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -591,7 +575,7 @@
      "id": 1441306,
      "title": "Sadhak Bamakhyapa",
      "released": "2026-11-20",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -647,7 +631,7 @@
      "id": 1242197,
      "title": "Beporoya",
      "released": "2026-09-17",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -655,7 +639,7 @@
      "id": 1736398,
      "title": "Autobi",
      "released": "2026-09-25",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -695,7 +679,7 @@
      "id": 1767365,
      "title": "Ghun Gaon",
      "released": "2026-09-11",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
@@ -758,7 +742,7 @@
      "id": 1609047,
      "title": "Sohla",
      "released": "2026-10-16",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -774,7 +758,7 @@
      "id": 1839875,
      "title": "Janak",
      "released": "2026-11-13",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -782,7 +766,7 @@
      "id": 1747950,
      "title": "Tujhya Aai La",
      "released": "2026-09-25",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -853,7 +837,7 @@
      "id": 1651316,
      "title": "Eh Din Roz Ni Aune",
      "released": "2026-10-09",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
