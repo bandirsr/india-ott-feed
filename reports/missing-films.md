@@ -4,7 +4,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 
 | Language | Checked | In feed | Missing | TMDB says streaming (our bug) | Rent/buy only | Unknown |
 |---|---:|---:|---:|---:|---:|---:|
-| Telugu | 40 | 35 | 5 | 0 | 0 | 5 |
+| Telugu | 40 | 36 | 4 | 0 | 0 | 4 |
 | Hindi | 38 | 19 | 19 | 1 | 0 | 18 |
 | Tamil | 40 | 31 | 9 | 0 | 0 | 9 |
 | Malayalam | 38 | 25 | 13 | 0 | 0 | 13 |
@@ -16,7 +16,6 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 
 ## Telugu
 
-- Aakasamlo Oka Tara (2026-11-20, popularity 19, tmdb 1322273) - no platform known anywhere
 - KillR (2026-10-30, popularity 3, tmdb 1688459) - no platform known anywhere
 - Mayookha (2026-10-09, popularity 2, tmdb 1620668) - no platform known anywhere
 - Adhey Neevu Adhey Nenu (2026-07-31, popularity 2, tmdb 1814023) - no platform known anywhere
@@ -25,13 +24,13 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 ## Hindi
 
 - Haiwaan (2026-09-11, popularity 7, tmdb 1475799) - TMDB lists it on Sonyliv Amazon Channel - should be in the feed
+- Nakhrewaalii (2026-10-30, popularity 4, tmdb 1202167) - no platform known anywhere
 - Batwara 1947 (2026-08-13, popularity 4, tmdb 1169537) - no platform known anywhere
 - Jeevan Ya Bheema Con? (2026-09-04, popularity 3, tmdb 1389153) - no platform known anywhere
 - Kaali Kheti (2026-11-20, popularity 3, tmdb 1698932) - no platform known anywhere
 - Party Animals (2026-11-20, popularity 2, tmdb 1783280) - no platform known anywhere
 - Aryabhatt Ka Zero (2026-08-07, popularity 1, tmdb 1714993) - no platform known anywhere
 - Almari (2026-10-07, popularity 2, tmdb 1715215) - no platform known anywhere
-- Nakhrewaalii (2026-10-30, popularity 4, tmdb 1202167) - no platform known anywhere
 - Nanhey Dil (2026-11-20, popularity 2, tmdb 1836066) - no platform known anywhere
 - Pyre (2026-10-30, popularity 1, tmdb 1374689) - no platform known anywhere
 - Mahaprabhu Jagannath (2026-08-28, popularity 1, tmdb 1765342) - no platform known anywhere
