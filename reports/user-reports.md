@@ -1,7 +1,10 @@
 # User reports - 2026-12-26
 
-159 reports, newest first.
+162 reports, newest first.
 
+- **Vrushakarma** - Also in another language (2026-12-26; Telugu, android) [audio: te]
+- **Vrushakarma** - Also in another language (2026-12-26; Telugu, android) [audio: te]
+- **Lambodhara 2.0** - Also in another language (2026-12-26; android) [audio: te]
 - **Na Wife Missing** - Also in another language (2026-12-24; Telugu, android) [audio: te]
 - **Na Wife Missing** - Also in another language (2026-12-24; Telugu, android) [audio: te]
 - **Aakasamlo Oka Tara** - Also in another language (2026-12-21; Telugu, android) [audio: te]
