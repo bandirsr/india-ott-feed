@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-25",
+ "_ran": "2026-12-26",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -8230,5 +8230,85 @@
    "Amba ful movie Gujarati 2026/અંબા ગુજરાતી મુવી ચાર"
   ],
   "found": "2026-12-25"
+ },
+ "UCizVFrSHvX25OjbVveIEbSg": {
+  "id": "UCizVFrSHvX25OjbVveIEbSg",
+  "name": "Lollywood Hits",
+  "handle": "@lollywoodhits-pk",
+  "subs": 766,
+  "country": "",
+  "langs": "pa",
+  "movies": 19,
+  "views": 155078,
+  "sample": [
+   "Dhi Rani",
+   "Sajan Be Parwah",
+   "Rango Jutt (Punjabi B/W Full Movie)"
+  ],
+  "found": "2026-12-26"
+ },
+ "UCmDyywrjb7zDybONbU58A6g": {
+  "id": "UCmDyywrjb7zDybONbU58A6g",
+  "name": "The Mild Pictures",
+  "handle": "@themildpicturesofficial",
+  "subs": 749000,
+  "country": "IN",
+  "langs": "pa",
+  "movies": 8,
+  "views": 600846,
+  "sample": [
+   "New Punjabi Movie 2026",
+   "New Punjabi Movie",
+   "New Punjabi Comedy Movie"
+  ],
+  "found": "2026-12-26"
+ },
+ "UCv-VhysciULHAE5hsYlXtJw": {
+  "id": "UCv-VhysciULHAE5hsYlXtJw",
+  "name": "SJ Retro Vault",
+  "handle": "@shanijuttthenameofbrand",
+  "subs": 29100,
+  "country": "PK",
+  "langs": "pa",
+  "movies": 7,
+  "views": 580190,
+  "sample": [
+   "Wehshi Dogar",
+   "Chahat 1992",
+   "Ibra 1993 - Pakistani Punjabi Film"
+  ],
+  "found": "2026-12-26"
+ },
+ "UCMlGWm_woMhMcVYhJu8zsvA": {
+  "id": "UCMlGWm_woMhMcVYhJu8zsvA",
+  "name": "LollywoodCinema",
+  "handle": "@lollywoodcinema7557",
+  "subs": 468000,
+  "country": "GB",
+  "langs": "pa",
+  "movies": 14,
+  "views": 1543028,
+  "sample": [
+   "JADOO GARNI (1991)",
+   "GERNAIL SINGH (1987)",
+   "Kalu (2002) Full Movie"
+  ],
+  "found": "2026-12-26"
+ },
+ "UCdV0xQy71HJ_54Egw8N4ubQ": {
+  "id": "UCdV0xQy71HJ_54Egw8N4ubQ",
+  "name": "Golden Gujarat ",
+  "handle": "@goldengujarat9",
+  "subs": 1860,
+  "country": "",
+  "langs": "gu",
+  "movies": 38,
+  "views": 24255,
+  "sample": [
+   "Patli Parmar (1978 ) Upendra Trivedi, Snehlata, Gu",
+   "Dada Ho Dikri (1977) Gujarati Full Movie, Vishnu K",
+   "Kasam Khoon Ki 1977 Hindi Movie"
+  ],
+  "found": "2026-12-26"
  }
 }

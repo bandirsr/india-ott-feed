@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-25. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-26. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -138,6 +138,7 @@ Checked 2026-12-25. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Maharashtracha Crorepati @kbcmarathihd | mr | 39 | 2.9M | 38K | IN | ❤️ माहेरचा आहेर Full Movie; नाना पाटेकरांच्या शब्दांनी सचिन खेडेकर झाले भावूक!; 😱 स्वतःच्या अंत्यविधीसाठी नानांनी आधीच लाकडं काढू | UCwlh857K6-IaC-Xub1U_mmg |
 | FILMAZIA PUNJABI @filmaziapunjabitv | pa | 39 | 426K | 99K | US | Curfew Order - Full Punjabi Movie HD; Jabar Khan - Full Punjabi Movie HD; Jithay Vagdi A Ravi - Full Movie | UCp8LV3ljju-Fd2gBlynpkDw |
 | Sony WAH @sonywah | mr | 38 | 12.1M | 7.3M | IN | Toby; Pravinkoodu Shappu; Varshangalkku Shesham | UCfNPmyLCMkTOFoHzjB_YeJg |
+| Golden Gujarat  @goldengujarat9 | gu | 38 | 24K | 2K |  | Patli Parmar (1978 ) Upendra Trivedi, Snehlata, Gu; Dada Ho Dikri (1977) Gujarati Full Movie, Vishnu K; Kasam Khoon Ki 1977 Hindi Movie | UCdV0xQy71HJ_54Egw8N4ubQ |
 | Eagle Punjabi Express @eaglepunjabiexpress | pa | 37 | 30.5M | 162K | IN | ਬਲਬੀਰੋ ਭਾਬੀ Punjabi Full Movie; SHO Sher SIngh (Thana Sadar) Jaswinder Bhalla, Bal; ਮੈਮੋਠੱਗਣੀਆਂ Punjabi Movie | UC7Vdv6PgqgslpjEJnqKO1tw |
 | Dhamaal Entertainment @dhamaalentertainment-o1ua | pa | 37 | 5.1M | 9K | US | श्मनों का दुश्मन; Lootera Full HD Movie; Welcome To Jungle Bhoot Uncle | UCZzWRK5M5Yjh6j67t8U27Ig |
 | Ultra Chitranagari @अलटराचितरनगरी | mr | 36 | 890K | 255K | IN | कडक बायको (Kadak Bayko); Kiran Kulkarni Vs Kiran Kulkarni; दरवर्षी नवरात्री आली कि तुला नऊ रंगाच्या साड्या ला | UCxQy6x2kS7pkYRV-UmXzlkw |
@@ -214,6 +215,7 @@ Checked 2026-12-25. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Filma Di Pitaari @filmadipitaari | pa | 19 | 2.4M | 9K | IN | Latest Punjabi Action Movie; Jaswinder Bhalla Best Comedy Movie; Latest Punjabi Comedy Movie | UCiYz3qOfrOqoPAKis1cT5zA |
 | Dhaval Hariyani @dhavalhariyani | gu | 19 | 584K | 5K | IN | કુંવરબાઇ નું મામેરું (૧૯૭૪); કંકુ (૧૯૬૯) ગુજરાતી ફિલ્મ; 🔴 Red Dead Redemption 2 | UCIDWLp5f8zkIFPor96YhQdA |
 | FullMovies4u @fullmoviezz4u | gu | 19 | 14K | 37 |  | Reva (2018) Gujarati Movie 🌿; Baahubali: The Beginning (2015) 🔥; Kevi Rite Jaish (2012) Gujarati Movie | UC9WQrtfAZtn2Xt1ywCHXvYQ |
+| Lollywood Hits @lollywoodhits-pk | pa | 19 | 155K | 766 |  | Dhi Rani; Sajan Be Parwah; Rango Jutt (Punjabi B/W Full Movie) | UCizVFrSHvX25OjbVveIEbSg |
 | Globe Music @globemusic01 | pa | 18 | 3.0M | 5K | IN | New Punjabi Comedy Movie 2026; New Punjabi Comedy Film; KRAZZY TABBAR | UCB4CICtn1ZGYQ3V6zS9zF7w |
 | Preme Films @premefilms-n1n | pa | 18 | 879K | 928 | IN | Chudail Oye - Ammy Virk & Sonam Bajwa; Oye Makhna 2 Full Movie; Manje Bistra 3 | UC0HK5I2DRPfWKZ5HOVwnMTw |
 | Venus Marathi @venusmarathi | mr | 18 | 1.6M | 9K |  | Hirwa Chuda; Lagin Majhya Khandobach; Kartey Koni Bhartay Koni | UC1KZP4EOwWLtYmVwndnW-Gg |
@@ -235,6 +237,7 @@ Checked 2026-12-25. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | સાધના ફિલ્મ્સ @સાધનાફિલમસ | gu | 14 | 1.0M | 108K | IN | ગરીબી માં એક રોટલી ની કિંમત..! ફૂલ મૂવી; નાની વહુ ને નોકરી નો પડારો; Mavtar Thi Moti Koi Milkat Nathi Full Movie | UCZ978rvMgC9BwNJRk5gPDvg |
 | Movie Box Entertainment @movieboxentertainment-i7r | pa | 14 | 10.7M | 40K |  | New Punjabi Movies 2024; Punjabi Movies 2025 Full Movie; New Punjabi Movies 2025 | UCAU50gFYadu8mGn6mfH6qYA |
 | Dimension_Plus_Bangla @dimensionplusbangla | bn | 14 | 1.4M | 4K | IN | রেন্ডেল: বদলার তুফান - বাংলা মুভি; দ্য ওডিসি - বাংলা মুভি; দ্য অ্যানাকোন্ডাস - বাংলা মুভি | UCM9mxfNdR-QRUSJEo6HbPmw |
+| LollywoodCinema @lollywoodcinema7557 | pa | 14 | 1.5M | 468K | GB | JADOO GARNI (1991); GERNAIL SINGH (1987); Kalu (2002) Full Movie | UCMlGWm_woMhMcVYhJu8zsvA |
 | Dhamaal Marathi @dhamaalmarathi1765 | mr | 13 | 834K | 925K | IN | किशोरी शहाणे अभिजीत केळकर चेतन दळवीचा सुपरहिट मराठ; मकरंद अनासपुरे मिताली जगताप ह्यांचा जबरदस्त मराठी ; आईच्या ममतेची जाणीव करून देणारा जबरदस्त मराठी मूवी | UCWSrv-TZ05YSiKpwlhCtgAA |
 | Eros Universe Marathi  @erosuniversemarathi | mr | 13 | 1.6M | 212K |  | Baban; Asehi Ekada Vhave Full Movie; Gotya - गोट्या (2018) HD | UCh-MzsQuhPe6cxNPlBhXAvw |
 | Matinee Now HD @matineenowhd | pa | 13 | 4.4M | 70K | IN | New Malayalam Movie; Spadikam Full Movie; Mohanlal Comedy Full Movie | UCKH7E8Jr7_pFraJ9QEF5wdg |
@@ -277,6 +280,7 @@ Checked 2026-12-25. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Aradhana Film @aradhanafilm | gu | 8 | 3.3M | 987K | IN | મર્યાદા મૂકવી પડી..!! ફૂલ મૂવી; સમય કોઈનો સગો નથી...!!; સાસુમાં ની સેવા..!! ફૂલ મૂવી | UCog9Wf6qnqc-wO-rZ_DhXFw |
 | Marathi Superhit Movies @marathisuperhitmovies | mr | 8 | 395K | 2K | IN | RAAKSHAS (2026); HALAL (हलाल) 2026; CARRY ON MARATHA (HD) Gashmeer Mahajani & Kashmira | UCYYEN55tb3ZKmZVf408aSUg |
 | Cine Mansion  @cinemansion24_7 | mr | 8 | 79K | 76 |  | Timepass 3 full movie; Susheela Sujeet । सुशीला सुजीत । New Marathi Movie; Rege । रेगे । Superhit Marathi Movie #marathimovie | UC5zvg_ItNJ2YBFAOtDO7G1A |
+| The Mild Pictures @themildpicturesofficial | pa | 8 | 601K | 749K | IN | New Punjabi Movie 2026; New Punjabi Movie; New Punjabi Comedy Movie | UCmDyywrjb7zDybONbU58A6g |
 | RoyalFrame Cinema   @royalframecinema | pa | 7 | 1.0M | 929 | IN | Shubh Full Punjabi Movie; South Indian Full Hindi Dubbed Action Movie; Mahesh Babu, Shruti Haasan | UCZ_F4yBzOF9dUgE3rGdRqdA |
 | Worldwide Records Gujarati @wwrgujarati | gu | 7 | 70.3M | 727K | IN | Maiyar Ma Mandu Nathi Lagtu; Maiyar Ma Mandu Nathi Lagtu Part - 2; Mein To Palavade Bandhi Preet | UC3rHdnHlSdEDX7M67hxwCew |
 | IVY Meshwa Films @ivymeshwafilms | gu | 7 | 9.3M | 5.7M | IN | Krushna Bhajan Sangarh; Shree Nathji Ni Zankhi; Ramdevpir Bhajan Sangarh | UCW8BWcgpCtPRG3nLSGLAK2g |
@@ -284,6 +288,7 @@ Checked 2026-12-25. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Anand Music @anandmusic | pa | 7 | 5.6M | 2.1M | IN | Meri Pyari Dadi l New Punjabi Full Movie 2026; Teda Meda Chal Canada l New Punjabi Full Movie 202; ਮਹਿਲ ਸਿੱਖੀ ਦਾ | UCeAw6cAKz3Kyyt_6mHrTOOg |
 | Vid Evolution Originals @banglatelefilms | bn | 7 | 329K | 338K | US | নিষিদ্ধ সম্পর্ক(Nishiddho Shomporko) Bangla Horror; প্রেমের শেষ রায় (Premer Shesh Ray) Bangla Dubbed ; ভৌতিক মহল - Bhoutik Mahal | UCrGBklCrVnu5h_REDJsoJeQ |
 | AkPrs A New  Movies 1 @akprsnewmovies1 | mr | 7 | 167K | 610 | IN | KHO-KHO 🏃🔥; Shaandaar full movie(1080P_HD); 🎬 Chhota Chetan Movie – YouTube Description | UChnxHwfqoK2SyFvtUR9W-OA |
+| SJ Retro Vault @shanijuttthenameofbrand | pa | 7 | 580K | 29K | PK | Wehshi Dogar; Chahat 1992; Ibra 1993 - Pakistani Punjabi Film | UCv-VhysciULHAE5hsYlXtJw |
 | Marathi Movie World @marathimovieworld1 | mr | 6 | 92K | 688 |  | Bin Lagnachi Goshta (2025) Full Marathi Movie HD; Shikari (2018) Full Marathi Movie HD; Sant Dnyaneshwar Muktai (2026) Full Marathi Movie  | UCp_OXCIlgEgZNotbFLfXhmg |
 | MB Films India @mbfilms_india | gu | 6 | 25K | 236K | IN | ભવ ભવ ના ભેરુ   Bhav Bhav Na Bheru   Superhit Guja; Dada Khetarpal   દાદા ખેતરપાલ   ક્લાસિક ગુજરાતી ફિ; Jai Khodiyar Maa   જય ખોડિયાર મા   Classic Gujarat | UCLcuaEjSzPa34Wx3lzUv7XQ |
 | GOD MOVIE PREMIER @godanil2026 | gu | 6 | 462K | 1K | IN | Duniya Jale To Jale HD Movies 2025; Maa Baap Na Aashirwad; O Gori Meto Dil Thi Bandhi Preet Full Movie | UCh2VPfABovJwmajiPANRnPw |
