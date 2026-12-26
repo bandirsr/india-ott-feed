@@ -1,11 +1,12 @@
 # Language reports - 2026-12-26
 
-100 "also in another language" reports; 2 agreeing reports add a language.
+103 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
 
 ## Waiting for more reports
+- Lambodhara 2.0 (movie:1805816) +te: 1/2
 - Aakasamlo Oka Tara (movie:1322273) +te: 1/2
 - Aali (movie:1748380) +te: 1/2
 - Delivery Boy (movie:1728047) +te: 1/2
