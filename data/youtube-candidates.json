@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-26",
+ "_ran": "2026-12-27",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -8310,5 +8310,83 @@
    "Kasam Khoon Ki 1977 Hindi Movie"
   ],
   "found": "2026-12-26"
+ },
+ "UCrLKLljlryfEI1G68oEXOqg": {
+  "id": "UCrLKLljlryfEI1G68oEXOqg",
+  "name": "BanglaMovie-38",
+  "handle": "@banglamovie-38",
+  "subs": 10100,
+  "country": "",
+  "langs": "bn",
+  "movies": 2,
+  "views": 4253678,
+  "sample": [
+   "full movieLe Halua Le(লে হালুয়া লে) Full movie",
+   "ফানি মুভি ভারতি বাংলা মুভি তামিল বাংলা মুভি"
+  ],
+  "found": "2026-12-27"
+ },
+ "UCYDJaXd2-w2tFJt882SJTUA": {
+  "id": "UCYDJaXd2-w2tFJt882SJTUA",
+  "name": "movie& song",
+  "handle": "@moviesong-c5f",
+  "subs": 248,
+  "country": "",
+  "langs": "bn",
+  "movies": 4,
+  "views": 70163,
+  "sample": [
+   "Rakhi Purnima  Bengali AT Ronjitmorlik,Tapos Pul.C",
+   "Bidhilipi",
+   "The Ancient Power Awakens  Bengali Dubbed Movie OR"
+  ],
+  "found": "2026-12-27"
+ },
+ "UCmvAIxycyzVPaB9qdou2QhA": {
+  "id": "UCmvAIxycyzVPaB9qdou2QhA",
+  "name": "ABHYAA CREATION ",
+  "handle": "@abhyaa_creation",
+  "subs": 4210,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 2,
+  "views": 1122151,
+  "sample": [
+   "UNAAD FULL MOVIE",
+   "Killa (किल्ला) Full Movie"
+  ],
+  "found": "2026-12-27"
+ },
+ "UCTWYxvlBgMlFXXKAjF_pV5g": {
+  "id": "UCTWYxvlBgMlFXXKAjF_pV5g",
+  "name": "South Movie Anu",
+  "handle": "@southmovieanu",
+  "subs": 4270,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 61,
+  "views": 1875646,
+  "sample": [
+   "Vishwanath And Sons Full Movie In Hindi Dubbed 202",
+   "The Raja Saab Full Movie Hindi Dubbed",
+   "Dridam Full Movie In Hindi Dubbed"
+  ],
+  "found": "2026-12-27"
+ },
+ "UCrU1Iy4CK8cHIFvvWiSKuQQ": {
+  "id": "UCrU1Iy4CK8cHIFvvWiSKuQQ",
+  "name": "HINDI MOVIE HUB",
+  "handle": "@arsalaan-v8f",
+  "subs": 1750,
+  "country": "",
+  "langs": "gu",
+  "movies": 14,
+  "views": 753579,
+  "sample": [
+   "Mujhse Dosti Karoge Full Movie 2002",
+   "Shahrukh Khan Mohabbatein Full Movie",
+   "King Full Movie 2026"
+  ],
+  "found": "2026-12-27"
  }
 }

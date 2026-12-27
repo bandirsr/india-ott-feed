@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-26. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-27. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -103,6 +103,7 @@ Checked 2026-12-26. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Movie Topic @moviietopic | pa | 63 | 74.9M | 275K | SG | VAJRA (2026) New Released Hindi Dubbed Movie; ROWDY 2 (2026) Full Action Movie; Peddi Full Movie In Hindi | UCqn0PcOplEf--P00fo8CXbA |
 | Marathi Shorts Katta  @marathishortskatta | mr | 62 | 2.1M | 265K | AU | 'सावित्री’ मधून पुन्हा अनुभवूया नाना पाटेकरांचा दम; गणपतीच्या आधी पाहा ही भन्नाट मराठी कॉमेडी  😂🔥; मनसोक्त हसवणारा मराठी चित्रपट 😂 | UCrxgon5YUQhjBfmSTusU3Hg |
 | Bhuli Gayeli Filmo (ભૂલી ગયેલી ફિલ્મો) @underrated_movies | gu | 62 | 105K | 323 |  | પાતળી પરમાર; કાદુ મકરાણી; મણિયારો | UCM3137S4yXFWX6IRs3pcLJA |
+| South Movie Anu @southmovieanu | gu | 61 | 1.9M | 4K | IN | Vishwanath And Sons Full Movie In Hindi Dubbed 202; The Raja Saab Full Movie Hindi Dubbed; Dridam Full Movie In Hindi Dubbed | UCTWYxvlBgMlFXXKAjF_pV5g |
 | Speed Records Entertainment @speedrecordsentertainment | pa | 60 | 3.4M | 143K | IN | Sajjan Singh Rangroot (Full Movie); Jatt & Juliet 2; Paisa Hi Paisa (Full Movie) | UCpmTAmmn5du3Ep2ubve_ZEA |
 | Rajshri Gujarati @rajshrigujarati | gu | 59 | 4.1M | 1.1M | IN | વાલી ભરવાડણ; માયિયર મારું લાખનું, સાસરિયું સવા લાખનું; Dikri Chali Sasariye (1985) | UCZcxGN9PHUx4PeotR2ywCzA |
 | September World @entertainingindia-w7n1 | pa | 56 | 5.7M | 8K | IN | Tere Jaisa Pyar Kahan Full Movie; Sher-E-Hind (1997) Full Movie; हैवान (1994) 🔥 | UCA2sa0cRJLVdITFWZ1mUqRg |
@@ -238,6 +239,7 @@ Checked 2026-12-26. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Movie Box Entertainment @movieboxentertainment-i7r | pa | 14 | 10.7M | 40K |  | New Punjabi Movies 2024; Punjabi Movies 2025 Full Movie; New Punjabi Movies 2025 | UCAU50gFYadu8mGn6mfH6qYA |
 | Dimension_Plus_Bangla @dimensionplusbangla | bn | 14 | 1.4M | 4K | IN | রেন্ডেল: বদলার তুফান - বাংলা মুভি; দ্য ওডিসি - বাংলা মুভি; দ্য অ্যানাকোন্ডাস - বাংলা মুভি | UCM9mxfNdR-QRUSJEo6HbPmw |
 | LollywoodCinema @lollywoodcinema7557 | pa | 14 | 1.5M | 468K | GB | JADOO GARNI (1991); GERNAIL SINGH (1987); Kalu (2002) Full Movie | UCMlGWm_woMhMcVYhJu8zsvA |
+| HINDI MOVIE HUB @arsalaan-v8f | gu | 14 | 754K | 2K |  | Mujhse Dosti Karoge Full Movie 2002; Shahrukh Khan Mohabbatein Full Movie; King Full Movie 2026 | UCrU1Iy4CK8cHIFvvWiSKuQQ |
 | Dhamaal Marathi @dhamaalmarathi1765 | mr | 13 | 834K | 925K | IN | किशोरी शहाणे अभिजीत केळकर चेतन दळवीचा सुपरहिट मराठ; मकरंद अनासपुरे मिताली जगताप ह्यांचा जबरदस्त मराठी ; आईच्या ममतेची जाणीव करून देणारा जबरदस्त मराठी मूवी | UCWSrv-TZ05YSiKpwlhCtgAA |
 | Eros Universe Marathi  @erosuniversemarathi | mr | 13 | 1.6M | 212K |  | Baban; Asehi Ekada Vhave Full Movie; Gotya - गोट्या (2018) HD | UCh-MzsQuhPe6cxNPlBhXAvw |
 | Matinee Now HD @matineenowhd | pa | 13 | 4.4M | 70K | IN | New Malayalam Movie; Spadikam Full Movie; Mohanlal Comedy Full Movie | UCKH7E8Jr7_pFraJ9QEF5wdg |
@@ -343,6 +345,7 @@ Checked 2026-12-26. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Md Mainuddin @mdmainuddin-q6b9y | bn | 4 | 2.4M | 4K |  | Khoka 420 (খোকা ৪২০); Khoka Babu; Priyotoma | UCyOXw2MxlnwLy03ZrLNMXcQ |
 | Ashwin davipujak  @ashwin.devipujak | gu | 4 | 1.1M | 5K | IN | Manvi Ni Bhavai 1993; Vir Mangdavalo 1976; વિજય સંઘ કિરણ ભાગ 2 | UC00X_f9HIxNrbWGmiyWwAjQ |
 | MapLine History  @maplinehistury | pa | 4 | 264K | 185 | US | Oye Bhole Oye 2 Full Movie; Singh VS Kaur 2 Full movie 2026; Mitti De Putt Full Movie (4K Ultra HD) | UCLAzw3MIwerIhjC4r6NWN7w |
+| movie& song @moviesong-c5f | bn | 4 | 70K | 248 |  | Rakhi Purnima  Bengali AT Ronjitmorlik,Tapos Pul.C; Bidhilipi; The Ancient Power Awakens  Bengali Dubbed Movie OR | UCYDJaXd2-w2tFJt882SJTUA |
 | Grey Matter. @nobody6377 | bn | 3 | 243K | 191 | IN | Meghnadbodh Rohoshyo (2017) 720p HDRip Full movie; Byomkesh Bakshi - Kohen Kobi Kalidas (Full Movie); Kapurush 1965 Movie of Satyajit Ray   কাপুরুষ ১৯৬৫ | UCE64nTPTHOwCH5yO7Kd8zOg |
 | Faijan Cinema Zone @faijan_payak | gu | 3 | 74K | 182 | IN | Locha Lapsi; SAHEB Gujarati Best Movie; JAAT ~ Sunny Deol New Released Action Hindi Movies | UCYWZMtU_iMawMvJJwjsvvXA |
 | Zio Recaps @ziorecaps | bn | 3 | 4.8M | 8K | BD | তিন বন্ধু প্রেম করতে গিয়ে জড়িয়ে পড়ল বিয়ের মহা; Born in a Magical World With No Magic? His Story W; Rimuru vs Eastern Empire! The Biggest War in Tensu | UC5CniiDQEWWCWU36wp8zrTQ |
@@ -422,6 +425,8 @@ Checked 2026-12-26. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Apex Punjabi @apexpunjabi | pa | 2 | 181K | 936K | IN | "Ringa Ringa Roses" ( Full Movie ) A New Punjabi H; Tere Larh Laggi Ha (Full Movie) Fateh Siyan | UCLFMy_lMGqQueNZHy7bUtIg |
 | Humble Motion Pictures  @humblemotionpictures | pa | 2 | 65.7M | 424K | IN | WARNING 2 (Full Movie) Gippy Grewal; CRIMINAL (Full Movie) | UCIMekpvbZzdZaIyBf1uN_ZA |
 | Govind sinojiya  @govindsinojiya | gu | 2 | 100K | 805 |  | Amba full  movie 2026 અંબા ગુજરાતી મુવી; Amba ful movie Gujarati 2026/અંબા ગુજરાતી મુવી ચાર | UCzL3bxu_3nWWc3huAylSuZg |
+| BanglaMovie-38 @banglamovie-38 | bn | 2 | 4.3M | 10K |  | full movieLe Halua Le(লে হালুয়া লে) Full movie; ফানি মুভি ভারতি বাংলা মুভি তামিল বাংলা মুভি | UCrLKLljlryfEI1G68oEXOqg |
+| ABHYAA CREATION  @abhyaa_creation | mr | 2 | 1.1M | 4K | IN | UNAAD FULL MOVIE; Killa (किल्ला) Full Movie | UCmvAIxycyzVPaB9qdou2QhA |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |
