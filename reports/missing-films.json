@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "languages": [
   {
    "code": "te",
@@ -18,7 +18,7 @@
      "id": 1620668,
      "title": "Mayookha",
      "released": "2026-10-09",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -45,6 +45,14 @@
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
+    },
+    {
+     "id": 1631306,
+     "title": "High",
+     "released": "2026-11-27",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
     }
    ]
   },
@@ -57,7 +65,7 @@
      "id": 1209723,
      "title": "Yeh Prem Mol Liya",
      "released": "2026-11-27",
-     "popularity": 7,
+     "popularity": 8,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -73,7 +81,7 @@
      "id": 1169537,
      "title": "Batwara 1947",
      "released": "2026-08-13",
-     "popularity": 3,
+     "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -145,7 +153,7 @@
      "id": 1416312,
      "title": "Little Thomas",
      "released": "2026-10-23",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -279,7 +287,7 @@
      "id": 1612811,
      "title": "Disco",
      "released": "2026-11-06",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -287,7 +295,7 @@
      "id": 1811490,
      "title": "Spring",
      "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -343,7 +351,7 @@
      "id": 1766084,
      "title": "Gandharva",
      "released": "2026-09-12",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -351,7 +359,7 @@
      "id": 1845938,
      "title": "Peter's Spectacle",
      "released": "2026-10-23",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -359,7 +367,15 @@
      "id": 1791863,
      "title": "Aarambham Oru Albaniyo Katha",
      "released": "2026-10-09",
-     "popularity": 0,
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1813865,
+     "title": "Jennifer",
+     "released": "2026-10-30",
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
@@ -374,7 +390,7 @@
      "id": 1213243,
      "title": "Toxic",
      "released": "2026-08-26",
-     "popularity": 11,
+     "popularity": 12,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -478,7 +494,7 @@
      "id": 1806780,
      "title": "Mr. Lucky",
      "released": "2026-10-30",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -565,7 +581,7 @@
      "id": 1591522,
      "title": "The Eken: Kerala-e Kurukshetra",
      "released": "2026-10-15",
-     "popularity": 3,
+     "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -653,7 +669,7 @@
      "id": 1767365,
      "title": "Ghun Gaon",
      "released": "2026-09-11",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -780,7 +796,7 @@
      "id": 1609047,
      "title": "Sohla",
      "released": "2026-10-16",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -851,7 +867,7 @@
      "id": 1756456,
      "title": "Bardaasht",
      "released": "2026-08-21",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -859,7 +875,7 @@
      "id": 1738641,
      "title": "Kankaan De Ohle",
      "released": "2026-07-31",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -867,7 +883,7 @@
      "id": 1650810,
      "title": "Baggo",
      "released": "2026-08-28",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -892,7 +908,7 @@
   {
    "code": "gu",
    "name": "Gujarati",
-   "checked": 8,
+   "checked": 7,
    "missing": [
     {
      "id": 1793713,
@@ -930,7 +946,7 @@
      "id": 1776954,
      "title": "Mitrata",
      "released": "2026-09-25",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -938,15 +954,7 @@
      "id": 1766408,
      "title": "Pidha Pachhi...",
      "released": "2026-09-11",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1741858,
-     "title": "Hip Hip Hurray",
-     "released": "2026-07-30",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },

@@ -1,32 +1,33 @@
-# Missing films - 2026-12-27
+# Missing films - 2026-12-28
 
 Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per original language) with no platform in the live feed.
 
 | Language | Checked | In feed | Missing | TMDB says streaming (our bug) | Rent/buy only | Unknown |
 |---|---:|---:|---:|---:|---:|---:|
-| Telugu | 40 | 35 | 5 | 0 | 0 | 5 |
+| Telugu | 40 | 34 | 6 | 0 | 0 | 6 |
 | Hindi | 38 | 20 | 18 | 0 | 0 | 18 |
 | Tamil | 40 | 33 | 7 | 0 | 0 | 7 |
-| Malayalam | 39 | 27 | 12 | 0 | 0 | 12 |
+| Malayalam | 39 | 26 | 13 | 0 | 0 | 13 |
 | Kannada | 32 | 9 | 23 | 0 | 0 | 23 |
 | Bengali | 18 | 2 | 16 | 0 | 0 | 16 |
 | Marathi | 17 | 2 | 15 | 0 | 0 | 15 |
 | Punjabi | 16 | 8 | 8 | 0 | 0 | 8 |
-| Gujarati | 8 | 0 | 8 | 0 | 0 | 8 |
+| Gujarati | 7 | 0 | 7 | 0 | 0 | 7 |
 
 ## Telugu
 
 - KillR (2026-10-30, popularity 3, tmdb 1688459) - no platform known anywhere
-- Mayookha (2026-10-09, popularity 2, tmdb 1620668) - no platform known anywhere
+- Mayookha (2026-10-09, popularity 3, tmdb 1620668) - no platform known anywhere
 - Haindava (2026-11-27, popularity 2, tmdb 1417808) - no platform known anywhere
 - Adhey Neevu Adhey Nenu (2026-07-31, popularity 2, tmdb 1814023) - no platform known anywhere
 - Sahaa - Life of Sanju (2026-09-04, popularity 1, tmdb 1516092) - no platform known anywhere
+- High (2026-11-27, popularity 1, tmdb 1631306) - no platform known anywhere
 
 ## Hindi
 
-- Yeh Prem Mol Liya (2026-11-27, popularity 7, tmdb 1209723) - no platform known anywhere
+- Yeh Prem Mol Liya (2026-11-27, popularity 8, tmdb 1209723) - no platform known anywhere
 - Gunmaaster G9 (2026-11-27, popularity 4, tmdb 1510775) - no platform known anywhere
-- Batwara 1947 (2026-08-13, popularity 3, tmdb 1169537) - no platform known anywhere
+- Batwara 1947 (2026-08-13, popularity 4, tmdb 1169537) - no platform known anywhere
 - Kaali Kheti (2026-11-20, popularity 3, tmdb 1698932) - no platform known anywhere
 - Jeevan Ya Bheema Con? (2026-09-04, popularity 3, tmdb 1389153) - no platform known anywhere
 - Party Animals (2026-11-20, popularity 2, tmdb 1783280) - no platform known anywhere
@@ -35,7 +36,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Pyre (2026-10-30, popularity 2, tmdb 1374689) - no platform known anywhere
 - Aryabhatt Ka Zero (2026-08-07, popularity 1, tmdb 1714993) - no platform known anywhere
 - Pratap (2026-11-20, popularity 1, tmdb 1808244) - no platform known anywhere
-- Little Thomas (2026-10-23, popularity 1, tmdb 1416312) - no platform known anywhere
+- Little Thomas (2026-10-23, popularity 2, tmdb 1416312) - no platform known anywhere
 - Mahaprabhu Jagannath (2026-08-28, popularity 1, tmdb 1765342) - no platform known anywhere
 - Mahakavya: Shri Ramayan Katha (2026-09-25, popularity 1, tmdb 1285815) - no platform known anywhere
 - Om Ka Hari (2026-09-18, popularity 1, tmdb 1453317) - no platform known anywhere
@@ -56,21 +57,22 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 ## Malayalam
 
 - Prempaatta (2026-11-27, popularity 5, tmdb 1555984) - no platform known anywhere
-- Disco (2026-11-06, popularity 2, tmdb 1612811) - no platform known anywhere
-- Spring (2026-10-30, popularity 1, tmdb 1811490) - no platform known anywhere
+- Disco (2026-11-06, popularity 3, tmdb 1612811) - no platform known anywhere
+- Spring (2026-10-30, popularity 2, tmdb 1811490) - no platform known anywhere
 - Between us (2026-11-01, popularity 1, tmdb 1871046) - no platform known anywhere
 - Sidhu (2026-11-27, popularity 1, tmdb 1842602) - no platform known anywhere
 - Vivaah (2026-08-07, popularity 1, tmdb 1731502) - no platform known anywhere
 - Dhanushkodiyilekku (2026-10-09, popularity 1, tmdb 1790417) - no platform known anywhere
 - Kushpu (2026-11-06, popularity 1, tmdb 1814423) - no platform known anywhere
 - Kalari Kid – She Hits Back (2026-09-01, popularity 1, tmdb 1585736) - no platform known anywhere
-- Gandharva (2026-09-12, popularity 1, tmdb 1766084) - no platform known anywhere
-- Peter's Spectacle (2026-10-23, popularity 0, tmdb 1845938) - no platform known anywhere
-- Aarambham Oru Albaniyo Katha (2026-10-09, popularity 0, tmdb 1791863) - no platform known anywhere
+- Gandharva (2026-09-12, popularity 0, tmdb 1766084) - no platform known anywhere
+- Peter's Spectacle (2026-10-23, popularity 1, tmdb 1845938) - no platform known anywhere
+- Aarambham Oru Albaniyo Katha (2026-10-09, popularity 1, tmdb 1791863) - no platform known anywhere
+- Jennifer (2026-10-30, popularity 1, tmdb 1813865) - no platform known anywhere
 
 ## Kannada
 
-- Toxic (2026-08-26, popularity 11, tmdb 1213243) - no platform known anywhere
+- Toxic (2026-08-26, popularity 12, tmdb 1213243) - no platform known anywhere
 - Maarige Daari (2026-11-20, popularity 3, tmdb 1830175) - no platform known anywhere
 - Bail (2026-10-02, popularity 1, tmdb 1703067) - no platform known anywhere
 - Relax (2026-11-27, popularity 1, tmdb 1847055) - no platform known anywhere
@@ -83,7 +85,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Bhāvāntara (2026-11-06, popularity 0, tmdb 1820073) - no platform known anywhere
 - Tadviruddha (2026-07-31, popularity 0, tmdb 1740534) - no platform known anywhere
 - Ananthapayana (2026-11-27, popularity 0, tmdb 1847770) - no platform known anywhere
-- Mr. Lucky (2026-10-30, popularity 0, tmdb 1806780) - no platform known anywhere
+- Mr. Lucky (2026-10-30, popularity 1, tmdb 1806780) - no platform known anywhere
 - Life Today (2026-08-06, popularity 0, tmdb 1792171) - no platform known anywhere
 - Jolly (2026-07-31, popularity 0, tmdb 1747816) - no platform known anywhere
 - Pinaka (2026-10-02, popularity 0, tmdb 1726972) - no platform known anywhere
@@ -96,7 +98,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 
 ## Bengali
 
-- The Eken: Kerala-e Kurukshetra (2026-10-15, popularity 3, tmdb 1591522) - no platform known anywhere
+- The Eken: Kerala-e Kurukshetra (2026-10-15, popularity 4, tmdb 1591522) - no platform known anywhere
 - Sadhak Bamakhyapa (2026-11-20, popularity 3, tmdb 1441306) - no platform known anywhere
 - Maya Satya Bhram (2026-08-28, popularity 1, tmdb 1373504) - no platform known anywhere
 - Winkle Twinkle (2026-09-04, popularity 1, tmdb 1391798) - no platform known anywhere
@@ -107,7 +109,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Beporoya (2026-09-17, popularity 0, tmdb 1242197) - no platform known anywhere
 - Nazarbandi (2026-11-27, popularity 0, tmdb 1376592) - no platform known anywhere
 - Autobi (2026-09-25, popularity 0, tmdb 1736398) - no platform known anywhere
-- Ghun Gaon (2026-09-11, popularity 0, tmdb 1767365) - no platform known anywhere
+- Ghun Gaon (2026-09-11, popularity 1, tmdb 1767365) - no platform known anywhere
 - Begni Ronger Alo (2026-11-13, popularity 0, tmdb 1747153) - no platform known anywhere
 - Odhikar - The Right (2026-08-07, popularity 0, tmdb 1825838) - no platform known anywhere
 - Deep6 (2026-08-07, popularity 0, tmdb 874550) - no platform known anywhere
@@ -125,7 +127,7 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Janak (2026-11-13, popularity 1, tmdb 1839875) - no platform known anywhere
 - Aali Mothi Shahani (2026-10-02, popularity 1, tmdb 1783048) - no platform known anywhere
 - Tujhya Aai La (2026-09-25, popularity 1, tmdb 1747950) - no platform known anywhere
-- Sohla (2026-10-16, popularity 1, tmdb 1609047) - no platform known anywhere
+- Sohla (2026-10-16, popularity 0, tmdb 1609047) - no platform known anywhere
 - Maharashtra Epstein Files (2026-10-02, popularity 0, tmdb 1726314) - no platform known anywhere
 - Gana Dhav Re (2026-11-27, popularity 0, tmdb 1832028) - no platform known anywhere
 - Dilemma (2026-09-04, popularity 0, tmdb 1609031) - no platform known anywhere
@@ -136,9 +138,9 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Patakka Guddiyan (2026-10-30, popularity 1, tmdb 1803812) - no platform known anywhere
 - Har Maidan Fateh (2026-11-13, popularity 1, tmdb 1827431) - no platform known anywhere
 - Beparwah (2026-11-20, popularity 1, tmdb 1665741) - no platform known anywhere
-- Bardaasht (2026-08-21, popularity 1, tmdb 1756456) - no platform known anywhere
-- Kankaan De Ohle (2026-07-31, popularity 1, tmdb 1738641) - no platform known anywhere
-- Baggo (2026-08-28, popularity 1, tmdb 1650810) - no platform known anywhere
+- Bardaasht (2026-08-21, popularity 0, tmdb 1756456) - no platform known anywhere
+- Kankaan De Ohle (2026-07-31, popularity 0, tmdb 1738641) - no platform known anywhere
+- Baggo (2026-08-28, popularity 0, tmdb 1650810) - no platform known anywhere
 - Eh Din Roz Ni Aune (2026-10-09, popularity 0, tmdb 1651316) - no platform known anywhere
 - Kudiyan Shehar Diyan (2026-08-20, popularity 0, tmdb 1753066) - no platform known anywhere
 
@@ -148,7 +150,6 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Asambhauuu (2026-09-04, popularity 1, tmdb 1775289) - no platform known anywhere
 - Get Set Go (2026-08-07, popularity 1, tmdb 1739212) - no platform known anywhere
 - Maaran (2026-07-31, popularity 1, tmdb 1739294) - no platform known anywhere
-- Mitrata (2026-09-25, popularity 1, tmdb 1776954) - no platform known anywhere
-- Pidha Pachhi... (2026-09-11, popularity 0, tmdb 1766408) - no platform known anywhere
-- Hip Hip Hurray (2026-07-30, popularity 0, tmdb 1741858) - no platform known anywhere
+- Mitrata (2026-09-25, popularity 0, tmdb 1776954) - no platform known anywhere
+- Pidha Pachhi... (2026-09-11, popularity 1, tmdb 1766408) - no platform known anywhere
 - Chatni (2026-09-18, popularity 0, tmdb 1808613) - no platform known anywhere
