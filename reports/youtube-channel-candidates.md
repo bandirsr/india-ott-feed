@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-27. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-28. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -324,6 +324,7 @@ Checked 2026-12-27. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | ATWAL FILM PRODUCTION @atwalfilmproduction | pa | 5 | 900K | 80K | IN | Truck Driver Full Movie 2025; ਇੱਜਤ ਦਾ ਸੌਦਾ ਫੁੱਲ ਫਿਲਮ 2024; Dhee Da Faisla Punjabi Full Movie | UCIo8scGGYmwWK2JG9fXVPdg |
 | MARUTI ENTERPRISE @marutienterprise | gu | 5 | 10.1M | 408K | IN | Maa Ne Vahlo Dikaro Dikrane Vahali Maa; Maa Ne Vahlo Dikaro Dikrane Vahali Maa; વહલો આવજે મારા વીર | UCL0dYddNGMM6TCuThp43SoA |
 | Peacock Fun @peacockfunbd | bn | 5 | 24.4M | 401K | BD | Premer Lorai (প্রেমের লড়াই ) Full Natok; দিল বুঝে না; মেঘ হবো | UCSOxPY5jnnmBC6BRFIDvztw |
+| Tips Films @tipsfilms | pa | 5 | 1.9M | 4.0M | IN | MOH (ਮੋਹ) - Full Movie; Mel Karade Rabba - Punjabi Movie; Sarfarosh (1999) - Full Audio Cinema | UCqXO3ktBw0D0sw1z5hZFeDg |
 | MSB Entertainment @msbentertainmentbangla | bn | 4 | 6.0M | 8K | IN | Rangbaaz (রংবাজ); Shedin Dekha Hoyechilo (সেদিন দেখা হয়েছিলো); Sultan: The Saviour (2026) | UCh7NQurLmMoCEfUeVFWqSqw |
 | Rhythm Boyz @rhythmboyz | pa | 4 | 270.8M | 3.6M | IN | Angrej Full Movie (HD); Ashke Full Movie (HD); Daana Paani Full Movie (HD) | UC8KlAzFi-luP2jo_gRgQk7A |
 |  Apni Movies Rexsa @apnimoviesrexsa786 | pa | 4 | 946K | 727 | PK | Marriage Palace 2 Full Movie 2026  Punjabi Jaswind; Vadhaiyan Ji 2 2026 Jaswider Bhalla Punjabi Full M; Singh vs Kaur 2 (2026) | UCxM4A1kz3q5C4_VOe1QZRGA |
@@ -378,6 +379,7 @@ Checked 2026-12-27. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | CBitss Entertainment @cbitssentertainment | pa | 3 | 19.0M | 83K | IN | Bapu Ni Manda Mera (Full Movie) Karamjit Anmol; Jee Ve Sohneya Jee; The Error (Full Movie) | UCzsOF-a3OGgGq4OCAh8H_5g |
 | VidPlex Edits @vidplexedits | bn | 3 | 624K | 6K | IN | Devi 1960 FULL MOVIE; Aranyer Din Ratri 1970 FULL MOVIE; Bou Thakuranir Haat 1953 Full Movie | UC16zcvZJJ15K1_f_DHLJx2Q |
 | Sadda Punjab Movie Scenes @saddapunjabscenes | pa | 3 | 1.5M | 15K | IN | Sarbala Ji Movie - 2025; Sarbala Ji - 2025; Dil Apna Punjabi - 2006 | UCVAZgF86kH1K8x_35T3v7Ww |
+| KW  Movie house and  BLT  • 1M view's • 1 week ago @kwfoods1836 | mr | 3 | 796K | 1K | IN | नटसम्राट; dangerous Khiladi 1 Allu Arjun full movie in HD (u; New Released "Rowdy Rajkumar (2026)" Action Comedy | UCHgfTE0qUrxTjkKmkfMmWaw |
 | Bangla films @banglafilms-s8r | bn | 2 | 427K | 880 |  | Mon Je Kore Uru Uru (2010) Bengali full move Kolka; Prem amar bangla full move (2009) romantic move so | UCP-CpGwYAZiNyieYEYwf1yQ |
 | Habijabi Talkies @habijabitalkies | bn | 2 | 2.9M | 10K |  | Suryatapa (1965) - Bengali Cinema । Story, Context; Mayamriga (মায়ামৃগ) | UCaEXLZuvHdkKoLB8hderftQ |
 | EpicFlicks🎬 @illuminatii22 | mr | 2 | 55K | 46 |  | Ti Sadhya Kay Karte Marathi Full Movie; Chi Va Chi Sau Ka | UCP7Q7PtQUWIVlpjHayKWOrA |
