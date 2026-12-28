@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-12-28T06:56:45.721Z",
+  "kind": "language",
+  "title": "Cosmic Samson",
+  "language": "Telugu",
+  "platform": "",
+  "note": "",
+  "filmId": "movie:1179380",
+  "audio": "te",
+  "source": "android",
+  "appVersion": "1.0.2"
+ },
+ {
   "at": "2026-12-26T14:44:24.876Z",
   "kind": "language",
   "title": "Vrushakarma",

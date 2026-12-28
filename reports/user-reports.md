@@ -1,7 +1,8 @@
 # User reports - 2026-12-28
 
-162 reports, newest first.
+163 reports, newest first.
 
+- **Cosmic Samson** - Also in another language (2026-12-28; Telugu, android) [audio: te]
 - **Vrushakarma** - Also in another language (2026-12-26; Telugu, android) [audio: te]
 - **Vrushakarma** - Also in another language (2026-12-26; Telugu, android) [audio: te]
 - **Lambodhara 2.0** - Also in another language (2026-12-26; android) [audio: te]
