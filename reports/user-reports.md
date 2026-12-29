@@ -1,7 +1,9 @@
 # User reports - 2026-12-29
 
-163 reports, newest first.
+165 reports, newest first.
 
+- **Doosra** - Also in another language (2026-12-29; android) [audio: te]
+- **Aakasamlo Oka Tara** - Also in another language (2026-12-29; android) [audio: te]
 - **Cosmic Samson** - Also in another language (2026-12-28; Telugu, android) [audio: te]
 - **Vrushakarma** - Also in another language (2026-12-26; Telugu, android) [audio: te]
 - **Vrushakarma** - Also in another language (2026-12-26; Telugu, android) [audio: te]
