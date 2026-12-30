@@ -3,7 +3,7 @@
 106 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
-- Aakasamlo Oka Tara (movie:1322273) +te from 2 reports
+- none
 
 ## Waiting for more reports
 - Doosra (movie:1794929) +te: 1/2
