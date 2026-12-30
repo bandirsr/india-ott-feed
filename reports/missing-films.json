@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "languages": [
   {
    "code": "te",
@@ -18,7 +18,7 @@
      "id": 1620668,
      "title": "Mayookha",
      "released": "2026-10-09",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -89,7 +89,7 @@
      "id": 1510775,
      "title": "Gunmaaster G9",
      "released": "2026-11-27",
-     "popularity": 4,
+     "popularity": 5,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -113,7 +113,7 @@
      "id": 1783280,
      "title": "Party Animals",
      "released": "2026-11-20",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -153,7 +153,7 @@
      "id": 1878591,
      "title": "Pastt Tense",
      "released": "2026-08-21",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -169,7 +169,7 @@
      "id": 1453317,
      "title": "Om Ka Hari",
      "released": "2026-09-18",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -248,7 +248,7 @@
      "id": 1553480,
      "title": "Niram",
      "released": "2026-11-27",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -311,7 +311,7 @@
      "id": 1842602,
      "title": "Sidhu",
      "released": "2026-11-27",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -319,7 +319,7 @@
      "id": 1811490,
      "title": "Spring",
      "released": "2026-10-30",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -494,7 +494,7 @@
      "id": 1792171,
      "title": "Life Today",
      "released": "2026-08-06",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -510,7 +510,7 @@
      "id": 1187038,
      "title": "Manduka",
      "released": "2026-10-30",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -653,7 +653,7 @@
      "id": 1242197,
      "title": "Beporoya",
      "released": "2026-09-17",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -661,7 +661,7 @@
      "id": 1767365,
      "title": "Ghun Gaon",
      "released": "2026-09-11",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -899,7 +899,7 @@
      "id": 1756456,
      "title": "Bardaasht",
      "released": "2026-08-21",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -946,7 +946,7 @@
      "id": 1776954,
      "title": "Mitrata",
      "released": "2026-09-25",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -962,7 +962,7 @@
      "id": 1808613,
      "title": "Chatni",
      "released": "2026-09-18",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
