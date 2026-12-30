@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-29",
+ "_ran": "2026-12-30",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -8420,5 +8420,53 @@
    "Sarfarosh (1999) - Full Audio Cinema"
   ],
   "found": "2026-12-28"
+ },
+ "UC3AJWAPGMT0zXTwz1o_8T9Q": {
+  "id": "UC3AJWAPGMT0zXTwz1o_8T9Q",
+  "name": "DRJ Records Clips",
+  "handle": "@drjrecordsclips",
+  "subs": 4170000,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 28,
+  "views": 9018485,
+  "sample": [
+   "Ram Pothineni {HD} New Release Hindi Dubbed Full A",
+   "Allu Arjun (HD) - New Released Full Hindi Dubbed M",
+   "New South Blockbuster Hindi Dubbed Movie 2026"
+  ],
+  "found": "2026-12-30"
+ },
+ "UCEKWXRsfUHkan-D_ljU8Asw": {
+  "id": "UCEKWXRsfUHkan-D_ljU8Asw",
+  "name": "Rajshri",
+  "handle": "@rajshri",
+  "subs": 41700000,
+  "country": "IN",
+  "langs": "mr",
+  "movies": 63,
+  "views": 4453291,
+  "sample": [
+   "Bulandi Full Hindi Movie 4K",
+   "Anari (1993) Full Hindi Movie",
+   "Khiladi 786 Full Movie 4K"
+  ],
+  "found": "2026-12-30"
+ },
+ "UCtfto2dPhv228Xpyc1CXokA": {
+  "id": "UCtfto2dPhv228Xpyc1CXokA",
+  "name": "Barzora Max",
+  "handle": "@barzoramax",
+  "subs": 783,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 27,
+  "views": 435617,
+  "sample": [
+   "King 2026 Full Hindi",
+   "Irumudi 2026 Hindi",
+   "Jana Nayagan 2026 Hindi"
+  ],
+  "found": "2026-12-30"
  }
 }

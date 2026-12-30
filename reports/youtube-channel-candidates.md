@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-29. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-30. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -101,6 +101,7 @@ Checked 2026-12-29. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | PM Gujarati Film @pmgujarati | gu | 64 | 2.2M | 282K | IN | કિંગ ઓફ સાળંગપુર; માત્ર ૨ મિનિટનો સમય કાઢીને આ નાટક જરૂર નિહાળજો!; વહુના અસલી રંગ લગ્ન પછી દેખાયા! | UCzx5rwtEleocFyCxclbIdQw |
 | Bhalo Bashi @bhalobashi-y3n | bn | 63 | 13.2M | 21K | IN | PYAAR MEIN JHUKEGA NAHIN (প্যার মেইন ঝুকেগা নাহিন); যশ & প্রকাশ রাজ; হাইওয়ানিয়াত (HAIWANIYAT) | UCZnTD00Q12hZJQNgErMenWQ |
 | Movie Topic @moviietopic | pa | 63 | 74.9M | 275K | SG | VAJRA (2026) New Released Hindi Dubbed Movie; ROWDY 2 (2026) Full Action Movie; Peddi Full Movie In Hindi | UCqn0PcOplEf--P00fo8CXbA |
+| Rajshri @rajshri | mr | 63 | 4.5M | 41.7M | IN | Bulandi Full Hindi Movie 4K; Anari (1993) Full Hindi Movie; Khiladi 786 Full Movie 4K | UCEKWXRsfUHkan-D_ljU8Asw |
 | Marathi Shorts Katta  @marathishortskatta | mr | 62 | 2.1M | 265K | AU | 'सावित्री’ मधून पुन्हा अनुभवूया नाना पाटेकरांचा दम; गणपतीच्या आधी पाहा ही भन्नाट मराठी कॉमेडी  😂🔥; मनसोक्त हसवणारा मराठी चित्रपट 😂 | UCrxgon5YUQhjBfmSTusU3Hg |
 | Bhuli Gayeli Filmo (ભૂલી ગયેલી ફિલ્મો) @underrated_movies | gu | 62 | 105K | 323 |  | પાતળી પરમાર; કાદુ મકરાણી; મણિયારો | UCM3137S4yXFWX6IRs3pcLJA |
 | South Movie Anu @southmovieanu | gu | 61 | 1.9M | 4K | IN | Vishwanath And Sons Full Movie In Hindi Dubbed 202; The Raja Saab Full Movie Hindi Dubbed; Dridam Full Movie In Hindi Dubbed | UCTWYxvlBgMlFXXKAjF_pV5g |
@@ -169,9 +170,11 @@ Checked 2026-12-29. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Rajbhar Web Cinema @rajbharwebcinema | pa | 29 | 939K | 1K | IN | New Punjabi Movie; Humshakal Vinod Khanna & Meenakshi Seshadri & Rekh; आस्था Aastha Om Puri Rekha Navin Nischol Dinesh Th | UCMragv8QuTBHhIKHrOLeXfA |
 | Ultra Marathi @ultramarathi | mr | 28 | 1.7M | 4.3M | IN | ढ लेकाचा (Dhh Lekacha); काय आहे कळशेकरांच्या बंगल्यातील रहस्य?😱; आंबट-गोड | UCXv0AGtxxRzxJ7lP1M2l4jA |
 | Marathi Movie Hub @marathimovie_hub | mr | 28 | 74.4M | 193K | IN | Baban (बबन) Full Marathi Movie; Gavthi (गावठी) Full Marathi Movie; Guru (गुरु) Full Marathi Movie 2016 | UCCMep7XXgjlue4GoiB7IKmQ |
+| DRJ Records Clips @drjrecordsclips | bn | 28 | 9.0M | 4.2M | IN | Ram Pothineni {HD} New Release Hindi Dubbed Full A; Allu Arjun (HD) - New Released Full Hindi Dubbed M; New South Blockbuster Hindi Dubbed Movie 2026 | UC3AJWAPGMT0zXTwz1o_8T9Q |
 | Rangla Punjab @ranglapunjab | pa | 27 | 15.0M | 409K |  | DUKH BHANJAN TERA NAAM; Jatt Te Zameen; NEW ACTION PUNJABI MOVIE 2023 | UCEO-Jkf1C_ra_u6GX6-IIRQ |
 | RAJRISHIFILMS @rajrishifilms | mr | 27 | 1.8M | 1.5M | IN | Khooni Mahal; Sampoorna Ramayana; Roohani Taaqat | UCVr1IzZSVzOXi7WOrp2stXg |
 | IconicLollywood @iconiclollywood | pa | 27 | 6.3M | 266K | AE | ALLAH RAKHA (1987) - SULTAN RAHI, ANJUMAN, YOUSAF ; PEERA BADMASH (2002)  - SHAAN, SANA, NOOR, BABAR A; SONA CHANDI  (PUNJABI) ALI EJAZ, RANI, NANHA, RANG | UCO-d3twSv0L1dfKzPED2n5Q |
+| Barzora Max @barzoramax | gu | 27 | 436K | 783 | IN | King 2026 Full Hindi; Irumudi 2026 Hindi; Jana Nayagan 2026 Hindi | UCtfto2dPhv228Xpyc1CXokA |
 | Movies space  @moviesspacehd | mr | 26 | 2.8M | 4K |  | Raja Shivaji Full Movie 2026; Palang Tod: Aadha Adhura Pyaar 😱; Aakhri Sawal (2026) Full Movie HD | UCRfRpgnM0zzetegMZ8n1F8w |
 | The Cinema City @thecinemacity-p4b | gu | 26 | 7.7M | 11K | IN | Mookuthi Amman 2 Full Movie In Hindi Dubbed 2026; Gadar 2 Full Movie 2023; Mohabbatein Full Movie 2000 | UCM7kH2y_orlUKaOkyjCFKKA |
 | Zee Movies Marathi @zeemoviesmarathi3464 | mr | 25 | 6.3M | 244K | IN | Zombivli - Marathi Full Movie - Amey Wagh, Vaidehi; Manjha (मांजा) - Marathi Full Movie - Rohit Phalke; Sant Tukaram (1936) - Marathi Full Movie | UC8tNP23u9rokmWjsZW_H-0A |
