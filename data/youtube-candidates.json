@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-30",
+ "_ran": "2026-12-31",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -8468,5 +8468,97 @@
    "Jana Nayagan 2026 Hindi"
   ],
   "found": "2026-12-30"
+ },
+ "UC9nuJbEL-AMJLLqc2-ej8xQ": {
+  "id": "UC9nuJbEL-AMJLLqc2-ej8xQ",
+  "name": "Bongo",
+  "handle": "@bongo-bd",
+  "subs": 11600000,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 25,
+  "views": 20993001,
+  "sample": [
+   "Emoji",
+   "Master",
+   "Tajmahal"
+  ],
+  "found": "2026-12-31"
+ },
+ "UCZVRCyX4B4GkXqlW3sT0iYg": {
+  "id": "UCZVRCyX4B4GkXqlW3sT0iYg",
+  "name": "ফেলুদা ফেরত",
+  "handle": "@faluda01",
+  "subs": 841,
+  "country": "",
+  "langs": "bn",
+  "movies": 11,
+  "views": 114348,
+  "sample": [
+   "Faluda Perot - যত কান্ড কাঠমান্ডুতে (2025)",
+   "Kakababu - মিশর রহস্য (2013)",
+   "Kakababu O Santu New"
+  ],
+  "found": "2026-12-31"
+ },
+ "UCfnsho2vo88kCffrMI0pFEw": {
+  "id": "UCfnsho2vo88kCffrMI0pFEw",
+  "name": "Bluebell Films",
+  "handle": "@bluebellfilmsbd",
+  "subs": 1260000,
+  "country": "US",
+  "langs": "bn",
+  "movies": 11,
+  "views": 56769997,
+  "sample": [
+   "চাপাবাজ বউ",
+   "জামাই ৪২০",
+   "মন পাগল"
+  ],
+  "found": "2026-12-31"
+ },
+ "UCXPrhgonWNXij0Ck0n4AC0w": {
+  "id": "UCXPrhgonWNXij0Ck0n4AC0w",
+  "name": "DigiCinema Bengali",
+  "handle": "@digicinemabengali",
+  "subs": 86200,
+  "country": "IN",
+  "langs": "bn",
+  "movies": 0,
+  "views": 0,
+  "sample": [],
+  "found": "2026-12-31"
+ },
+ "UCnhxByLqG4VFKor7f2lDU6g": {
+  "id": "UCnhxByLqG4VFKor7f2lDU6g",
+  "name": "Pushpa Films",
+  "handle": "@pushpafilms32",
+  "subs": 83500,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 4,
+  "views": 1014409,
+  "sample": [
+   "Gamda Ni Chori Bani Saher Ni Vahu l ગામડાની છોરી બ",
+   "સમય આવે કર્મનો હિસાબ ચૂકવવો પડે",
+   "સાસરીયુ મારૂ સોના ની ખાણ l Sasariu Maru Sona Ni Kh"
+  ],
+  "found": "2026-12-31"
+ },
+ "UCV2M_bnGEWp4Tz5nT9qp_-w": {
+  "id": "UCV2M_bnGEWp4Tz5nT9qp_-w",
+  "name": "Eros Universe Film Factory",
+  "handle": "@erosuniversefilmfactory",
+  "subs": 12700,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 73,
+  "views": 14563388,
+  "sample": [
+   "Hum Tumhare Hain Sanam Full Movie",
+   "De Dana Dan Full Movie",
+   "Housefull 3 Full Movie HD"
+  ],
+  "found": "2026-12-31"
  }
 }

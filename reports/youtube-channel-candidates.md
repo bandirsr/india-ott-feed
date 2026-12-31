@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-30. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2026-12-31. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -86,6 +86,7 @@ Checked 2026-12-30. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | RAMESH G DANKHARA  @rameshdankhara3193 | gu | 76 | 6.9M | 26K | IN | Uajali meraman ઉજળી મેરામણ Full Gujarati HD નરેશ ક; Telai Garashani Full Gujarati Movie તેજલ ગરાસણી નર; Vir Mangdavalo વિર માંગડાળો Full Gujarati Movie HD | UCrkR97xlDTGw81N0qpAUufw |
 | NH Marathi @nhmarathi | mr | 75 | 7.2M | 1.1M | IN | राजकारणाचा डाव प्रेमाचा घाव -Thriller Marathi Movi; बोर्डिंग स्कूलमधून पळालेल्या अशोकची गावाकडे ओढ; मुलगी नसलेल्या गावात अली सुंदर मुलगी, काय होणार आत | UC0_YOGkM_A_muGaur_EXbTw |
 | Blockbuster PiKture @blockbusterpikture | gu | 75 | 6.8M | 203K | IN | ससुराल महल मायका झोपड़ी - SASURAL MAHAL MAYKA JHOP; DAHEJ KAAND - दहेज कांड; KAJAL RAGHWANI की २०२६ की दिल देहेला देने वाली नई  | UC9G_b_1FTl2NVLoSz5jDCKg |
+| Eros Universe Film Factory @erosuniversefilmfactory | gu | 73 | 14.6M | 13K | IN | Hum Tumhare Hain Sanam Full Movie; De Dana Dan Full Movie; Housefull 3 Full Movie HD | UCV2M_bnGEWp4Tz5nT9qp_-w |
 | TOLLYWOOD BANGLA MOVIES @tollywoodbanglamovies | bn | 72 | 13.0M | 3.4M | IN | Saat Pake Badha (সাত পাকে বাঁধা) Bengali Dubbed Fu; Moner Manush (মনের মানুষ); Maha Prithibi (মহা পৃথিবী) Bengali Full Movie | UCyoNuLIIw4wtJ5zkSNwJoyQ |
 | Bengali Entertainment @bengalientertainmenmt | bn | 71 | 3.5M | 1.1M | IN | প্রতারক; দেবীপক্ষ ধামাকা; Ei Ghar Ei Sansar | UCwUeUkUg4i1Jtl9pkP7P_Ig |
 | Movies Pitara @moviespitara-v8c | pa | 71 | 2.8M | 4K | CR | (Pind Da Sherni -2)  Diljit Dosanjh, Neeru Bajwa G; New Punjabi Movie 2026; New Punjabi Movie - Singh vs Kaur 2 - Gippy Grewal | UCTquCQ0cFA1iaLSMTLf5LZg |
@@ -182,6 +183,7 @@ Checked 2026-12-30. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Bhojpuriya Parivaar @bhojpuriyaparivaarofficial | gu | 25 | 13.3M | 1.1M | IN | TULSI VIVAH I तुलसी विवाह I FULL MOVIE 2026 I SANJ; बहन हो तो ऐसी; PIYARI | UCIaFwo77Ten60Mw8n-IrnkQ |
 | HT Punjabi @htpanjaabi | pa | 25 | 246K | 219K | IN | New Punjabi Movie 2026; 🎬Chalaak Sajaan; New Punjabi Movie 2026 | UCM7r45Fr_w-hGOMoOuwcrAQ |
 | Desi Manoranjan @desimanoranjanmovies | gu | 25 | 1.3M | 244K | IN | घर आँगना Ghar Angana l भोजपुरी सुपरहिट Full Movie ; एक माँ की ममता और आखिरी लड़ाई – सुपरहिट राजस्थानी ; Phoolan Devi As Bandit Queen ( फूलन देवी ऐज़ बैंडि | UCXm7vTj8Rt0kRKCtrX4NMmw |
+| Bongo @bongo-bd | bn | 25 | 21.0M | 11.6M | BD | Emoji; Master; Tajmahal | UC9nuJbEL-AMJLLqc2-ej8xQ |
 | BENGALI SUPERHIT DUB CINEMA @bengalisuperhitdubcinema | bn | 24 | 2.3M | 2.2M |  | Manasa Amar Maa (মনসা আমার মা); Force (ফোর্স); Subhakamona (শুভকামনা) | UC7OWffiMiw-UpmzNkCywU8w |
 | Orion Music @orionmusicofficial1 | pa | 24 | 10.1M | 20K | IN | New Punjabi Comedy Film 2026; Vadda Ghar Full Movie; Dev Kharoud Latest Punjabi Full Movie 2026 | UC4jvVzTfVUNchp3zjkCoKNQ |
 | Marathi Filmy Duniya @marathifilmyduniya1 | mr | 24 | 988K | 81K | IN | Shapit Wada (शापित वाडा); Kairee (कैरी); नवरात्री विशेष 🌺 कुलस्वामिनी | UCfoqFJx6iomG5cF9EwU176A |
@@ -259,6 +261,8 @@ Checked 2026-12-30. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | MY Bollywood Media . 2.4M views.3 hours ago… @mybollymedia2025 | mr | 11 | 109K | 459 | IN | Ved Marathi Movie; Krantijyoti Vidyalay full Marathi Movie; Jayanti 2 Marathi Movie | UCHQ9wTdjnOjgVMwTnMwVlDA |
 | iCinema @icinemashows | bn | 11 | 591K | 3K | BD | আলতা বানু (২০১৮); বিউটি সার্কাস; ডুবসাঁতার | UCAB13cUmGfoTFUG-dHAireg |
 | Jaaz Multimedia Movie @jaazmultimediamovie-b6j | bn | 11 | 18.3M | 47K | BD | Onek dame kena; Mona Jinn 2 Full movie; New Bangla Full Movie | UCGq6LpUZo1MdTAibR2dKxLA |
+| ফেলুদা ফেরত @faluda01 | bn | 11 | 114K | 841 |  | Faluda Perot - যত কান্ড কাঠমান্ডুতে (2025); Kakababu - মিশর রহস্য (2013); Kakababu O Santu New | UCZVRCyX4B4GkXqlW3sT0iYg |
+| Bluebell Films @bluebellfilmsbd | bn | 11 | 56.8M | 1.3M | US | চাপাবাজ বউ; জামাই ৪২০; মন পাগল | UCfnsho2vo88kCffrMI0pFEw |
 | CamelliaFilms Production @camelliafilmsproduction | bn | 10 | 1.2M | 137K | IN | Kirtaner Por Kirtan I Full Movie I Abhimanyu M I P; Kiriti O Kalo Bhromo I Full Movie I Indraneil Seng; Subho Parinoy (শুভ পরিণয়) I Full Movie | UCW0jQbSacOuH5fWfNTwr4Sg |
 | Just Punjabi Flix @justpunjabi-das | pa | 10 | 378K | 1K | IN | Jattan Da Raule - Gippy Grewal; Manje Bistra 3; Daaru Peela De - Ammy Virk & Sonam Bajwa | UCp62txvcJ3wQOV33dSHafJw |
 | Ultra Punjabi @ultrapunjabi | pa | 10 | 991K | 177K | IN | ਯਾਰੀ, ਪਿਆਰ ਤੇ ਜ਼ਿੰਦਗੀ ਦੇ ਰੰਗਾਂ ਨਾਲ ਸਜੀ ਇੱਕ ਅਨੋਖੀ ਕ; ਰਾਜ ਬੱਬਰ ,ਪ੍ਰੀਤੀ ਸਪਰੂ ਅਤੇ ਕਿਰਨ ਖੇਰ ਦੀ ਜ਼ਬਰਦਸਤ ਪੰਜਾਬ; ਇਸ਼ਕ ਦੀ ਉਹ ਕਹਾਣੀ ਜੋ ਸਦੀਆਂ ਤੱਕ ਯਾਦ ਰਹੇਗੀ❤️Heer Ranj | UCh1dt4diI5nbXYcKwkGbL8Q |
@@ -350,6 +354,7 @@ Checked 2026-12-30. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Ashwin davipujak  @ashwin.devipujak | gu | 4 | 1.1M | 5K | IN | Manvi Ni Bhavai 1993; Vir Mangdavalo 1976; વિજય સંઘ કિરણ ભાગ 2 | UC00X_f9HIxNrbWGmiyWwAjQ |
 | MapLine History  @maplinehistury | pa | 4 | 264K | 185 | US | Oye Bhole Oye 2 Full Movie; Singh VS Kaur 2 Full movie 2026; Mitti De Putt Full Movie (4K Ultra HD) | UCLAzw3MIwerIhjC4r6NWN7w |
 | movie& song @moviesong-c5f | bn | 4 | 70K | 248 |  | Rakhi Purnima  Bengali AT Ronjitmorlik,Tapos Pul.C; Bidhilipi; The Ancient Power Awakens  Bengali Dubbed Movie OR | UCYDJaXd2-w2tFJt882SJTUA |
+| Pushpa Films @pushpafilms32 | gu | 4 | 1.0M | 84K | IN | Gamda Ni Chori Bani Saher Ni Vahu l ગામડાની છોરી બ; સમય આવે કર્મનો હિસાબ ચૂકવવો પડે; સાસરીયુ મારૂ સોના ની ખાણ l Sasariu Maru Sona Ni Kh | UCnhxByLqG4VFKor7f2lDU6g |
 | Grey Matter. @nobody6377 | bn | 3 | 243K | 191 | IN | Meghnadbodh Rohoshyo (2017) 720p HDRip Full movie; Byomkesh Bakshi - Kohen Kobi Kalidas (Full Movie); Kapurush 1965 Movie of Satyajit Ray   কাপুরুষ ১৯৬৫ | UCE64nTPTHOwCH5yO7Kd8zOg |
 | Faijan Cinema Zone @faijan_payak | gu | 3 | 74K | 182 | IN | Locha Lapsi; SAHEB Gujarati Best Movie; JAAT ~ Sunny Deol New Released Action Hindi Movies | UCYWZMtU_iMawMvJJwjsvvXA |
 | Zio Recaps @ziorecaps | bn | 3 | 4.8M | 8K | BD | তিন বন্ধু প্রেম করতে গিয়ে জড়িয়ে পড়ল বিয়ের মহা; Born in a Magical World With No Magic? His Story W; Rimuru vs Eastern Empire! The Biggest War in Tensu | UC5CniiDQEWWCWU36wp8zrTQ |
