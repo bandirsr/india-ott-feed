@@ -1,7 +1,8 @@
 # User reports - 2026-12-31
 
-165 reports, newest first.
+166 reports, newest first.
 
+- **Alias Rukmini** - Also in another language (2026-12-31; ios) [audio: hi]
 - **Doosra** - Also in another language (2026-12-29; android) [audio: te]
 - **Aakasamlo Oka Tara** - Also in another language (2026-12-29; android) [audio: te]
 - **Cosmic Samson** - Also in another language (2026-12-28; Telugu, android) [audio: te]
