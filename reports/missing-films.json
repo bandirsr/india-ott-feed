@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "languages": [
   {
    "code": "te",
@@ -10,7 +10,7 @@
      "id": 1688459,
      "title": "KillR",
      "released": "2026-10-30",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -34,7 +34,7 @@
      "id": 1417808,
      "title": "Haindava",
      "released": "2026-11-27",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -50,7 +50,7 @@
      "id": 1849432,
      "title": "Hey  Kannamma",
      "released": "2026-11-27",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -113,7 +113,7 @@
      "id": 1715215,
      "title": "Almari",
      "released": "2026-10-07",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -264,7 +264,7 @@
      "id": 1618539,
      "title": "Pulse",
      "released": "2026-11-20",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -272,7 +272,7 @@
      "id": 1886493,
      "title": "Flag",
      "released": "2026-08-21",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -295,7 +295,7 @@
      "id": 1555984,
      "title": "Prempaatta",
      "released": "2026-11-27",
-     "popularity": 4,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -319,7 +319,7 @@
      "id": 1842602,
      "title": "Sidhu",
      "released": "2026-11-27",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -375,7 +375,7 @@
      "id": 1776596,
      "title": "Izhakalkkappuram",
      "released": "2026-10-02",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -391,7 +391,7 @@
      "id": 1766084,
      "title": "Gandharva",
      "released": "2026-09-12",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -502,7 +502,7 @@
      "id": 1744541,
      "title": "Picture",
      "released": "2026-08-07",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -653,7 +653,7 @@
      "id": 1736398,
      "title": "Autobi",
      "released": "2026-09-25",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -661,7 +661,7 @@
      "id": 1767365,
      "title": "Ghun Gaon",
      "released": "2026-09-11",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -804,7 +804,7 @@
      "id": 1808505,
      "title": "Lagna Ani Barach Kahi",
      "released": "2026-10-23",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -812,7 +812,7 @@
      "id": 1832028,
      "title": "Gana Dhav Re",
      "released": "2026-11-27",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -883,7 +883,7 @@
      "id": 1650810,
      "title": "Baggo",
      "released": "2026-08-28",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -891,7 +891,7 @@
      "id": 1651316,
      "title": "Eh Din Roz Ni Aune",
      "released": "2026-10-09",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -922,7 +922,7 @@
      "id": 1793713,
      "title": "Andhkar",
      "released": "2026-10-16",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -962,7 +962,7 @@
      "id": 1766408,
      "title": "Pidha Pachhi...",
      "released": "2026-09-11",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     }
