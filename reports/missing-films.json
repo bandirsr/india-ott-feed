@@ -39,10 +39,10 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1631306,
-     "title": "High",
+     "id": 1842641,
+     "title": "Bala 369 (Atajani Kaanche)",
      "released": "2026-11-27",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -51,6 +51,14 @@
      "title": "Hey  Kannamma",
      "released": "2026-11-27",
      "popularity": 2,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1631306,
+     "title": "High",
+     "released": "2026-11-27",
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -78,17 +86,17 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1510775,
-     "title": "Gunmaaster G9",
-     "released": "2026-11-27",
+     "id": 1169537,
+     "title": "Batwara 1947",
+     "released": "2026-08-13",
      "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1169537,
-     "title": "Batwara 1947",
-     "released": "2026-08-13",
+     "id": 1510775,
+     "title": "Gunmaaster G9",
+     "released": "2026-11-27",
      "popularity": 4,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -229,17 +237,17 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1590380,
-     "title": "Ram and Leela",
-     "released": "2026-08-21",
+     "id": 954445,
+     "title": "Yezhu Kadal Yezhu Malai",
+     "released": "2026-10-01",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 954445,
-     "title": "Yezhu Kadal Yezhu Malai",
-     "released": "2026-10-01",
+     "id": 1590380,
+     "title": "Ram and Leela",
+     "released": "2026-08-21",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -249,14 +257,6 @@
      "title": "Cold Call",
      "released": "2026-09-18",
      "popularity": 2,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1010608,
-     "title": "Thaainilam",
-     "released": "2026-10-09",
-     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -280,6 +280,14 @@
      "id": 1553480,
      "title": "Niram",
      "released": "2026-11-27",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1010608,
+     "title": "Thaainilam",
+     "released": "2026-10-09",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -372,22 +380,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1776596,
-     "title": "Izhakalkkappuram",
-     "released": "2026-10-02",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1813865,
-     "title": "Jennifer",
-     "released": "2026-10-30",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1766084,
      "title": "Gandharva",
      "released": "2026-09-12",
@@ -396,9 +388,25 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1776596,
+     "title": "Izhakalkkappuram",
+     "released": "2026-10-02",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1791863,
      "title": "Aarambham Oru Albaniyo Katha",
      "released": "2026-10-09",
+     "popularity": 0,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1813865,
+     "title": "Jennifer",
+     "released": "2026-10-30",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -602,6 +610,30 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1373504,
+     "title": "Maya Satya Bhram",
+     "released": "2026-08-28",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1391798,
+     "title": "Winkle Twinkle",
+     "released": "2026-09-04",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 917372,
+     "title": "Daktar Kaku",
+     "released": "2026-09-18",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1607833,
      "title": "Bohurupi: The Golden Daku",
      "released": "2026-10-15",
@@ -618,25 +650,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1373504,
-     "title": "Maya Satya Bhram",
-     "released": "2026-08-28",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 917372,
-     "title": "Daktar Kaku",
-     "released": "2026-09-18",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1391798,
-     "title": "Winkle Twinkle",
-     "released": "2026-09-04",
+     "id": 1767365,
+     "title": "Ghun Gaon",
+     "released": "2026-09-11",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -658,14 +674,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1767365,
-     "title": "Ghun Gaon",
-     "released": "2026-09-11",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1242197,
      "title": "Beporoya",
      "released": "2026-09-17",
@@ -682,17 +690,17 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1747153,
-     "title": "Begni Ronger Alo",
-     "released": "2026-11-13",
+     "id": 874550,
+     "title": "Deep6",
+     "released": "2026-08-07",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1376592,
-     "title": "Nazarbandi",
-     "released": "2026-11-27",
+     "id": 1747153,
+     "title": "Begni Ronger Alo",
+     "released": "2026-11-13",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -706,9 +714,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 874550,
-     "title": "Deep6",
-     "released": "2026-08-07",
+     "id": 1376592,
+     "title": "Nazarbandi",
+     "released": "2026-11-27",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -737,17 +745,17 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1774540,
-     "title": "MANJAR",
-     "released": "2026-09-18",
+     "id": 1808744,
+     "title": "Dashami",
+     "released": "2026-10-23",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1808744,
-     "title": "Dashami",
-     "released": "2026-10-23",
+     "id": 1774540,
+     "title": "MANJAR",
+     "released": "2026-09-18",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -761,17 +769,17 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1728425,
-     "title": "Magazine",
-     "released": "2026-10-23",
+     "id": 1780846,
+     "title": "Bandkhor",
+     "released": "2026-09-24",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1780846,
-     "title": "Bandkhor",
-     "released": "2026-09-24",
+     "id": 1728425,
+     "title": "Magazine",
+     "released": "2026-10-23",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -801,14 +809,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1808505,
-     "title": "Lagna Ani Barach Kahi",
-     "released": "2026-10-23",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1832028,
      "title": "Gana Dhav Re",
      "released": "2026-11-27",
@@ -817,10 +817,10 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1609047,
-     "title": "Sohla",
-     "released": "2026-10-16",
-     "popularity": 0,
+     "id": 1808505,
+     "title": "Lagna Ani Barach Kahi",
+     "released": "2026-10-23",
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -833,9 +833,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1608281,
-     "title": "Gaman",
-     "released": "2026-10-02",
+     "id": 1609047,
+     "title": "Sohla",
+     "released": "2026-10-16",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -844,6 +844,14 @@
      "id": 1609031,
      "title": "Dilemma",
      "released": "2026-09-04",
+     "popularity": 0,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1608281,
+     "title": "Gaman",
+     "released": "2026-10-02",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -864,12 +872,42 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1657464,
+     "title": "The Great Punjab Robbery",
+     "released": "2026-08-07",
+     "popularity": 1,
+     "tmdb": "streaming",
+     "tmdbPlatforms": [
+      "KableOne"
+     ]
+    },
+    {
+     "id": 1650834,
+     "title": "Chakkven",
+     "released": "2026-11-20",
+     "popularity": 1,
+     "tmdb": "streaming",
+     "tmdbPlatforms": [
+      "KableOne"
+     ]
+    },
+    {
      "id": 1827431,
      "title": "Har Maidan Fateh",
      "released": "2026-11-13",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
+    },
+    {
+     "id": 1771989,
+     "title": "Mitti De Putt",
+     "released": "2026-09-18",
+     "popularity": 1,
+     "tmdb": "streaming",
+     "tmdbPlatforms": [
+      "KableOne"
+     ]
     },
     {
      "id": 1665741,
@@ -888,6 +926,14 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1753066,
+     "title": "Kudiyan Shehar Diyan",
+     "released": "2026-08-20",
+     "popularity": 0,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1651316,
      "title": "Eh Din Roz Ni Aune",
      "released": "2026-10-09",
@@ -899,14 +945,6 @@
      "id": 1756456,
      "title": "Bardaasht",
      "released": "2026-08-21",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1753066,
-     "title": "Kudiyan Shehar Diyan",
-     "released": "2026-08-20",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -927,22 +965,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1739212,
-     "title": "Get Set Go",
-     "released": "2026-08-07",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1808613,
-     "title": "Chatni",
-     "released": "2026-09-18",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1775289,
      "title": "Asambhauuu",
      "released": "2026-09-04",
@@ -951,9 +973,25 @@
      "tmdbPlatforms": []
     },
     {
+     "id": 1739212,
+     "title": "Get Set Go",
+     "released": "2026-08-07",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
      "id": 1776954,
      "title": "Mitrata",
      "released": "2026-09-25",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1808613,
+     "title": "Chatni",
+     "released": "2026-09-18",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
