@@ -30,20 +30,20 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Gunmaaster G9 (2026-11-27, popularity 4, tmdb 1510775) - no platform known anywhere
 - Batwara 1947 (2026-08-13, popularity 4, tmdb 1169537) - no platform known anywhere
 - Kaali Kheti (2026-11-20, popularity 3, tmdb 1698932) - no platform known anywhere
-- Jeevan Ya Bheema Con? (2026-09-04, popularity 3, tmdb 1389153) - no platform known anywhere
 - Almari (2026-10-07, popularity 3, tmdb 1715215) - no platform known anywhere
+- Jeevan Ya Bheema Con? (2026-09-04, popularity 3, tmdb 1389153) - no platform known anywhere
 - Little Thomas (2026-10-23, popularity 2, tmdb 1416312) - no platform known anywhere
-- Pastt Tense (2026-08-21, popularity 2, tmdb 1878591) - no platform known anywhere
 - Party Animals (2026-11-20, popularity 2, tmdb 1783280) - no platform known anywhere
-- Pyre (2026-10-30, popularity 2, tmdb 1374689) - no platform known anywhere
+- Pastt Tense (2026-08-21, popularity 2, tmdb 1878591) - no platform known anywhere
 - Nanhey Dil (2026-11-20, popularity 2, tmdb 1836066) - no platform known anywhere
 - Om Ka Hari (2026-09-18, popularity 2, tmdb 1453317) - no platform known anywhere
-- Mahaprabhu Jagannath (2026-08-28, popularity 1, tmdb 1765342) - no platform known anywhere
-- Aryabhatt Ka Zero (2026-08-07, popularity 1, tmdb 1714993) - no platform known anywhere
-- Mahakavya: Shri Ramayan Katha (2026-09-25, popularity 1, tmdb 1285815) - no platform known anywhere
+- Pyre (2026-10-30, popularity 2, tmdb 1374689) - no platform known anywhere
 - Pratap (2026-11-20, popularity 1, tmdb 1808244) - no platform known anywhere
-- Tum Mere Ho (2026-10-23, popularity 1, tmdb 1806232) - no platform known anywhere
+- Mahaprabhu Jagannath (2026-08-28, popularity 1, tmdb 1765342) - no platform known anywhere
+- Mahakavya: Shri Ramayan Katha (2026-09-25, popularity 1, tmdb 1285815) - no platform known anywhere
+- Aryabhatt Ka Zero (2026-08-07, popularity 1, tmdb 1714993) - no platform known anywhere
 - Dhood (Sandstorm) (2026-10-23, popularity 1, tmdb 1799668) - no platform known anywhere
+- Lakadbaggha 2: The Monkey Business (2026-11-06, popularity 1, tmdb 1495662) - no platform known anywhere
 
 ## Tamil
 
@@ -77,10 +77,10 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 
 - Toxic (2026-08-26, popularity 12, tmdb 1213243) - no platform known anywhere
 - Maarige Daari (2026-11-20, popularity 3, tmdb 1830175) - no platform known anywhere
-- Shankarabharanna (2026-11-20, popularity 1, tmdb 1733594) - no platform known anywhere
 - Lakshmiputhra (2026-11-27, popularity 1, tmdb 1837212) - no platform known anywhere
-- Brindavihari (2026-11-20, popularity 1, tmdb 1735403) - no platform known anywhere
+- Shankarabharanna (2026-11-20, popularity 1, tmdb 1733594) - no platform known anywhere
 - Ananthapayana (2026-11-27, popularity 1, tmdb 1847770) - no platform known anywhere
+- Brindavihari (2026-11-20, popularity 1, tmdb 1735403) - no platform known anywhere
 - Bail (2026-10-02, popularity 1, tmdb 1703067) - no platform known anywhere
 - Relax (2026-11-27, popularity 1, tmdb 1847055) - no platform known anywhere
 - Life Today (2026-08-06, popularity 1, tmdb 1792171) - no platform known anywhere
@@ -90,9 +90,9 @@ Films that opened in Indian cinemas 30-150 days ago (top 40 by popularity per or
 - Detective Teekshanaa (2026-08-07, popularity 0, tmdb 1093467) - no platform known anywhere
 - Mr. Lucky (2026-10-30, popularity 0, tmdb 1806780) - no platform known anywhere
 - Bhāvāntara (2026-11-06, popularity 0, tmdb 1820073) - no platform known anywhere
-- Nee Nange Allava (2026-11-13, popularity 0, tmdb 1727517) - no platform known anywhere
-- Pinaka (2026-10-02, popularity 0, tmdb 1726972) - no platform known anywhere
 - Star (2026-11-20, popularity 0, tmdb 1876354) - no platform known anywhere
+- Pinaka (2026-10-02, popularity 0, tmdb 1726972) - no platform known anywhere
+- Nee Nange Allava (2026-11-13, popularity 0, tmdb 1727517) - no platform known anywhere
 - Sumaa the Flower (2026-10-02, popularity 0, tmdb 1788984) - no platform known anywhere
 - Amalaamrutha (2026-11-13, popularity 0, tmdb 1827272) - no platform known anywhere
 - Kakhandaki Sri Mahipati Dasaru (2026-11-27, popularity 0, tmdb 1851167) - no platform known anywhere

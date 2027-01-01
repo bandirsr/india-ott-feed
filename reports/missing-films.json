@@ -102,17 +102,17 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1389153,
-     "title": "Jeevan Ya Bheema Con?",
-     "released": "2026-09-04",
+     "id": 1715215,
+     "title": "Almari",
+     "released": "2026-10-07",
      "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1715215,
-     "title": "Almari",
-     "released": "2026-10-07",
+     "id": 1389153,
+     "title": "Jeevan Ya Bheema Con?",
+     "released": "2026-09-04",
      "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -126,14 +126,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1878591,
-     "title": "Pastt Tense",
-     "released": "2026-08-21",
-     "popularity": 2,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1783280,
      "title": "Party Animals",
      "released": "2026-11-20",
@@ -142,9 +134,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1374689,
-     "title": "Pyre",
-     "released": "2026-10-30",
+     "id": 1878591,
+     "title": "Pastt Tense",
+     "released": "2026-08-21",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -166,17 +158,25 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1765342,
-     "title": "Mahaprabhu Jagannath",
-     "released": "2026-08-28",
+     "id": 1374689,
+     "title": "Pyre",
+     "released": "2026-10-30",
+     "popularity": 2,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1808244,
+     "title": "Pratap",
+     "released": "2026-11-20",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1714993,
-     "title": "Aryabhatt Ka Zero",
-     "released": "2026-08-07",
+     "id": 1765342,
+     "title": "Mahaprabhu Jagannath",
+     "released": "2026-08-28",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -190,17 +190,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1808244,
-     "title": "Pratap",
-     "released": "2026-11-20",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1806232,
-     "title": "Tum Mere Ho",
-     "released": "2026-10-23",
+     "id": 1714993,
+     "title": "Aryabhatt Ka Zero",
+     "released": "2026-08-07",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -209,6 +201,14 @@
      "id": 1799668,
      "title": "Dhood (Sandstorm)",
      "released": "2026-10-23",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1495662,
+     "title": "Lakadbaggha 2: The Monkey Business",
+     "released": "2026-11-06",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -427,14 +427,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1733594,
-     "title": "Shankarabharanna",
-     "released": "2026-11-20",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1837212,
      "title": "Lakshmiputhra",
      "released": "2026-11-27",
@@ -443,8 +435,8 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1735403,
-     "title": "Brindavihari",
+     "id": 1733594,
+     "title": "Shankarabharanna",
      "released": "2026-11-20",
      "popularity": 1,
      "tmdb": "nothing",
@@ -454,6 +446,14 @@
      "id": 1847770,
      "title": "Ananthapayana",
      "released": "2026-11-27",
+     "popularity": 1,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
+    {
+     "id": 1735403,
+     "title": "Brindavihari",
+     "released": "2026-11-20",
      "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -531,9 +531,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1727517,
-     "title": "Nee Nange Allava",
-     "released": "2026-11-13",
+     "id": 1876354,
+     "title": "Star",
+     "released": "2026-11-20",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -547,9 +547,9 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1876354,
-     "title": "Star",
-     "released": "2026-11-20",
+     "id": 1727517,
+     "title": "Nee Nange Allava",
+     "released": "2026-11-13",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []

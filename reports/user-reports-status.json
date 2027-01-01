@@ -17,7 +17,7 @@
   "checkedOn": "2027-01-01",
   "fixedOn": "2026-10-25",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedAt": "2026-10-25T18:21:11.373Z"
  },
  "2026-10-25T12:21:29.253Z|Movie": {
@@ -37,7 +37,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T18:46:04.432Z"
  },
@@ -59,7 +59,7 @@
   "checkedOn": "2027-01-01",
   "fixedOn": "2026-10-25",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedAt": "2026-10-25T18:21:11.373Z"
  },
  "2026-10-25T09:22:45.581Z|Radbali": {
@@ -79,7 +79,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T18:46:14.586Z"
  },
@@ -101,7 +101,7 @@
   "checkedOn": "2027-01-01",
   "fixedOn": "2026-10-25",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedAt": "2026-10-25T18:21:11.373Z"
  },
  "2026-10-25T02:10:36.229Z|Insidious": {
@@ -121,7 +121,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T18:46:04.432Z"
  },
@@ -142,7 +142,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T19:08:57.929Z"
  },
@@ -163,7 +163,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-23T17:11:34.071Z|2026": {
   "key": "2026-10-23T17:11:34.071Z|2026",
@@ -182,7 +182,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T18:46:04.432Z"
  },
@@ -203,7 +203,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T18:46:04.432Z"
  },
@@ -224,7 +224,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T18:46:04.432Z"
  },
@@ -245,7 +245,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T18:46:14.586Z"
  },
@@ -266,7 +266,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-25",
   "fixedAt": "2026-10-25T19:09:21.748Z"
  },
@@ -287,7 +287,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-17T14:00:40.537Z|Testtest": {
   "key": "2026-10-17T14:00:40.537Z|Testtest",
@@ -306,7 +306,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-17T03:32:01.179Z|Browser test film (ignore)": {
   "key": "2026-10-17T03:32:01.179Z|Browser test film (ignore)",
@@ -325,7 +325,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-17T03:31:31.428Z|Test film (ignore)": {
   "key": "2026-10-17T03:31:31.428Z|Test film (ignore)",
@@ -344,7 +344,7 @@
   "firstSeen": "2026-10-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-25T18:21:11.373Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-27T07:38:25.064Z|Jaialr2": {
   "key": "2026-10-27T07:38:25.064Z|Jaialr2",
@@ -363,7 +363,7 @@
   "firstSeen": "2026-10-27",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-27T08:58:12.086Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -384,7 +384,7 @@
   "firstSeen": "2026-10-27",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-27T08:58:12.086Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -396,16 +396,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "TMDB has 418 (Telugu, 2026, movie:1606527) but no India streaming platform yet; it will list once TMDB or a roundup names one.",
-  "tmdb": null,
-  "matched": null,
-  "cert": null,
+  "status": "FIXED",
+  "verdict": "ALREADY LISTED",
+  "why": "it is in the live feed",
+  "tmdb": "movie:1606527",
+  "matched": "418",
+  "cert": "A",
   "firstSeen": "2026-10-27",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-27T15:21:05.543Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-27T13:06:46.776Z|Mani": {
   "key": "2026-10-27T13:06:46.776Z|Mani",
@@ -424,7 +426,7 @@
   "firstSeen": "2026-10-27",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-27T15:21:05.543Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-27T12:03:15.248Z|All": {
   "key": "2026-10-27T12:03:15.248Z|All",
@@ -443,7 +445,7 @@
   "firstSeen": "2026-10-27",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-27T15:21:05.543Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -464,7 +466,7 @@
   "firstSeen": "2026-10-27",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-27T15:21:05.543Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -478,14 +480,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no matching Indian-language title on TMDB. Web news: nothing found",
+  "why": "Several Hindi films named Pardesi (1941, 1957, 1993). Waiting for a year.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-10-27",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-27T15:21:05.543Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-27T17:41:43.054Z|Mounamelanoyi": {
   "key": "2026-10-27T17:41:43.054Z|Mounamelanoyi",
@@ -497,14 +499,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no matching Indian-language title on TMDB. Web news: nothing found",
+  "why": "Not found on TMDB.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T00:31:51.755Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-27T17:31:40.057Z|Chenni express": {
   "key": "2026-10-27T17:31:40.057Z|Chenni express",
@@ -523,7 +525,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T00:31:51.755Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -544,7 +546,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T00:31:51.755Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -565,7 +567,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T00:31:51.755Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -586,7 +588,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T09:38:40.436Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -600,14 +602,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Prem Adda (kn, yt:ZGPSgEwqtCs, in the app); Premalu (ml, movie:1149791, in the app); Premam (hi, movie:409255, in the app); Premada Oorali (2026, kn, movie:1735270); Premada Kanike (1976, kn, movie:301665). Web news: Premada Oorali OTT release: Kannada blockbuster arrives online after Rs 139 crore run - India Today (2026-11-17) | Premada Oorali gets OTT premiere date - Cinema Express (2026-11-16) | Premada Oorali: This little film has taken the Kannada film industry by storm - The Hindu (2026-10-08)",
+  "why": "Several Kannada titles start with this word; Premada Oorali (2026) is in the app.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T09:38:40.436Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-28T17:11:44.780Z|Viswanath and sons": {
   "key": "2026-10-28T17:11:44.780Z|Viswanath and sons",
@@ -626,7 +628,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -647,7 +649,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -661,14 +663,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Raja (ta, movie:69418, in the app); Raja (te, movie:267779, in the app); Raja (hi, movie:205075, in the app); Rajan Vagaiyaraa (, ta, movie:1700973); Michael Madana Kama Rajan (1990, ta, movie:14445). Web news: Itllu Arjuna OTT Release Date: When and Where to Watch Aniesh Reddy, Anaswara Rajan's Telugu Romantic Thr... - Gadgets 360 (2026-12-10) | ‘Itllu Arjuna’ OTT release: Find out where to watch Aniesh Reddy and Anaswara Rajan’s romantic comedy onl - The Times of India (2026-12-08) | Champion OTT review: Roshan Meka and Anaswara Rajan starer could have worked if the execution was better - Moneycontrol.com (2026-01-29)",
+  "why": "Unclear which film. Waiting for a clearer report.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-28T16:13:43.460Z|Telugu": {
   "key": "2026-10-28T16:13:43.460Z|Telugu",
@@ -687,7 +689,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -708,7 +710,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -720,16 +722,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Zwigato (hi, movie:1014060, in the app); Nadigai (ta, movie:1184102, in the app); Nadikar (ml, movie:893591, in the app). Web news: Flight Of The Navigator kids: Then and now - Yahoo News UK (2016-12-01)",
+  "status": "CLOSED",
+  "verdict": "CLOSED",
+  "why": "No Indian-language film by this name; the app lists Indian-language titles only.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-28T13:51:23.466Z|Na wife missing": {
   "key": "2026-10-28T13:51:23.466Z|Na wife missing",
@@ -741,14 +745,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no matching Indian-language title on TMDB. Web news: Na Wife Missing: Cast, Crew, Movie Review, Release Date, Teaser, Trailer - Filmy Focus (2026-10-15) | Na Wife Missing Aha Movie Review: Is It Worth Watching? - https://entertainment.catchynewsworld.com/ (2026-10-23) | Na Wife Missing Review: Recycled Plot, Wasted Pair - M9.news (2026-10-25)",
+  "why": "Announced Telugu film, not on TMDB yet; it will list once it has a streaming platform.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-10-28T13:28:15.672Z|I'm game": {
   "key": "2026-10-28T13:28:15.672Z|I'm game",
@@ -767,7 +771,7 @@
   "firstSeen": "2026-10-28",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-28T20:15:47.492Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -788,7 +792,7 @@
   "firstSeen": "2026-10-29",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-29T20:17:00.689Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-01",
   "fixedAt": "2026-11-01T10:26:16.437Z"
  },
@@ -809,7 +813,7 @@
   "firstSeen": "2026-10-30",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-10-30T19:56:10.720Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-10-30",
   "fixedAt": "2026-10-30T19:56:10.720Z"
  },
@@ -821,16 +825,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: South Movies (hi, yt:n_y6qHDkNwg, in the app); Shruti Movies (hi, yt:1p1j5AsZ0ak, in the app); TAMIL MOVIES (ta, yt:UGLPdrglOjc, in the app). Web news: Netflix Pandaga 2026: From Ustaad Bhagat Singh to Peddi – Netflix Bags OTT Rights of Big Telugu Movies - Filmibeat (2026-01-16) | New Telugu OTT Releases This Week (December 2026): Movies & Series Streaming Now | Latest Telugu Movies & Web Series on OTT – December 2026 Streaming Guide | Telugu OTT Premieres This Week: December 2026 Movies on Prime, Netflix, Aha & Z - Filmibeat (2025-12-30)",
+  "status": "CLOSED",
+  "verdict": "CLOSED",
+  "why": "No film name given. Latest releases are under This week and Coming soon.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-02",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-02T11:02:25.067Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-08T02:30:41.163Z|Telugu": {
   "key": "2026-11-08T02:30:41.163Z|Telugu",
@@ -849,7 +855,7 @@
   "firstSeen": "2026-11-08",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-08T10:19:13.338Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z",
+  "checkedAt": "2027-01-01T15:26:48.228Z",
   "fixedOn": "2026-11-08",
   "fixedAt": "2026-11-08T10:19:13.338Z"
  },
@@ -863,14 +869,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Datta (bn, movie:1024969, in the app); Satta (hi, movie:423694, in the app); Datta (bn, movie:984849, in the app). Web news: nothing found",
+  "why": "Unclear which film. Waiting for a clearer report.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-08",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-08T19:40:52.319Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-11T02:55:10.952Z|Ramana": {
   "key": "2026-11-11T02:55:10.952Z|Ramana",
@@ -882,14 +888,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: RAANA (hi, yt:BObc8nzflyw, in the app); Zamana (hi, movie:604188, in the app); Ramanaa (ta, movie:78955, in the app); Ramana Avatara (2024, kn, movie:1289558); Ramanaa (2002, ta, movie:78955). Web news: Romanchakam | Song - Radha Ramana (Lyrical) - The Times of India (2026-07-23) | Romanchakam | Song - Radha Ramana - The Times of India (2026-09-19) | Ameer Log Director Ramana Reddy Soma Promises a Complete Family Entertainer - Tupaki English (2026-08-17)",
+  "why": "Unclear which film (Ramanaa, Tamil 2002, is in the app under Tamil). Waiting for a clearer report.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-11",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-11T10:55:26.765Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-13T11:48:40.031Z|VINOD": {
   "key": "2026-11-13T11:48:40.031Z|VINOD",
@@ -901,14 +907,14 @@
   "note": "VINOD",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: Agent Vinod (2012, hi, movie:85050); Agent Vinod (1977, hi, movie:303726); Vinodayathra (2007, ml, movie:234833). Web news: nothing found",
+  "why": "Unclear which film (Agent Vinod and others). Waiting for a clearer report.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-13",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-13T21:25:53.468Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-16T09:17:23.140Z|Nadhina": {
   "key": "2026-11-16T09:17:23.140Z|Nadhina",
@@ -920,14 +926,14 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Naina (hi, movie:15978, in the app); Sadhna (hi, movie:1408635, in the app); Nagina (hi, movie:143889, in the app). Web news: nothing found",
+  "why": "Unclear which film. Waiting for a clearer report.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-16",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-16T11:14:25.902Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-16T13:59:45.471Z|new movies": {
   "key": "2026-11-16T13:59:45.471Z|new movies",
@@ -937,16 +943,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Memories (ta, movie:945106, in the app); Memories (ml, movie:217389, in the app); New Movie 2026 (hi, yt:7TcXOlikMz4, in the app). Web news: Latest OTT releases of the week (December 28 - January 3, 2027): 10 new movies and shows to watch on Netfl - The Economic Times (2026-12-31) | OTT Releases This Week: Mayan: Chapter 1, Frankenstein and more new movies and series to watch on leading... - Moneycontrol.com (2026-12-29) | New OTT releases to watch this weekend: 9 new movies & shows on Netflix, SonyLIV & more - GQ India (2026-12-25)",
+  "status": "CLOSED",
+  "verdict": "CLOSED",
+  "why": "No film name given. Latest releases are under This week and Coming soon.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-16",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-16T23:44:56.215Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-16T13:51:50.989Z|adult": {
   "key": "2026-11-16T13:51:50.989Z|adult",
@@ -956,16 +964,18 @@
   "appPlatform": "ios",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: #Cult (te, movie:1637705, in the app); Arul (ta, movie:63674, in the app); Adalat (hi, movie:107964, in the app). Web news: Liked Vijay Sethupathi's Baththa? 5 Other Movies Featuring Adult-Child Protagonist Duos To Watch On OTT - ETV Bharat (2026-11-03) | Mrunal Thakur, Huma Qureshi's 'adult only' movie Pooja Meri Jaan set for OTT release: When and where to wa - The Economic Times (2026-09-25) | What to watch: 7 adult romantic movies streaming on ZEE5, Netflix and more - GQ India (2026-02-19)",
+  "status": "CLOSED",
+  "verdict": "CLOSED",
+  "why": "Not a film title.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-16",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-16T23:44:56.215Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-18T16:16:00.806Z|Premada urali": {
   "key": "2026-11-18T16:16:00.806Z|Premada urali",
@@ -975,16 +985,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Premada Oorali (kn, movie:1735270, in the app); Prema Kavali (te, movie:99354, in the app); Prematho Raa (te, yt:qUh-PR-xJLA, in the app). Web news: nothing found",
-  "tmdb": null,
-  "matched": null,
-  "cert": null,
+  "status": "FIXED",
+  "verdict": "ALREADY LISTED",
+  "why": "it is in the live feed",
+  "tmdb": "movie:1735270",
+  "matched": "Premada Oorali",
+  "cert": "U/A 16+",
   "firstSeen": "2026-11-18",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-18T22:36:24.643Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-18T16:15:11.711Z|Premada urali": {
   "key": "2026-11-18T16:15:11.711Z|Premada urali",
@@ -994,16 +1006,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Premada Oorali (kn, movie:1735270, in the app); Prema Kavali (te, movie:99354, in the app); Prematho Raa (te, yt:qUh-PR-xJLA, in the app). Web news: nothing found",
-  "tmdb": null,
-  "matched": null,
-  "cert": null,
+  "status": "FIXED",
+  "verdict": "ALREADY LISTED",
+  "why": "it is in the live feed",
+  "tmdb": "movie:1735270",
+  "matched": "Premada Oorali",
+  "cert": "U/A 16+",
   "firstSeen": "2026-11-18",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-18T22:36:24.643Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-24T15:03:47.639Z|Telugu move new": {
   "key": "2026-11-24T15:03:47.639Z|Telugu move new",
@@ -1013,16 +1027,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no matching Indian-language title on TMDB. Web news: nothing found",
+  "status": "CLOSED",
+  "verdict": "CLOSED",
+  "why": "No film name given. Latest releases are under This week and Coming soon.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-24",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-24T23:53:36.317Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-25T10:28:36.025Z|T mallikharjunarao": {
   "key": "2026-11-25T10:28:36.025Z|T mallikharjunarao",
@@ -1032,16 +1048,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no matching Indian-language title on TMDB. Web news: nothing found",
+  "status": "CLOSED",
+  "verdict": "CLOSED",
+  "why": "A person's name, not a film title.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-25",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-25T12:51:52.660Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-11-29T13:46:26.833Z|Mahesh Babu all movie": {
   "key": "2026-11-29T13:46:26.833Z|Mahesh Babu all movie",
@@ -1051,16 +1069,18 @@
   "appPlatform": "android",
   "onPlatform": "",
   "note": "",
-  "status": "REVIEW",
-  "verdict": "NEEDS REVIEW",
-  "why": "no matching Indian-language title on TMDB. Web news: nothing found",
+  "status": "CLOSED",
+  "verdict": "CLOSED",
+  "why": "Asks for an actor's films, not one title.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-11-29",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-11-29T22:09:44.182Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z",
+  "fixedOn": "2027-01-01",
+  "fixedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-12-01T13:48:21.567Z|Rajes": {
   "key": "2026-12-01T13:48:21.567Z|Rajes",
@@ -1072,14 +1092,14 @@
   "note": "37732736",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Raees (hi, movie:363343, in the app); Race (te, movie:528055, in the app); Raja (ta, movie:69418, in the app); Sri Rajeshwari Vilas Coffee Club (1976, te, movie:307623); Sri Raja Rajeshwari (2001, ta, movie:305860). Web news: nothing found",
+  "why": "Unclear which film. Waiting for a clearer report.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-12-02",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-12-02T06:54:09.753Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  },
  "2026-12-15T12:37:17.499Z|Jance": {
   "key": "2026-12-15T12:37:17.499Z|Jance",
@@ -1091,13 +1111,13 @@
   "note": "",
   "status": "REVIEW",
   "verdict": "NEEDS REVIEW",
-  "why": "no exact match; similar: looks like a misspelling of: Jack (te, movie:1241725, in the app); Kanche (te, movie:364795, in the app); Race (te, movie:528055, in the app). Web news: nothing found",
+  "why": "Unclear spelling; several possible films. Waiting for a clearer report.",
   "tmdb": null,
   "matched": null,
   "cert": null,
   "firstSeen": "2026-12-15",
   "checkedOn": "2027-01-01",
   "firstCheckedAt": "2026-12-15T15:25:49.352Z",
-  "checkedAt": "2027-01-01T11:00:50.982Z"
+  "checkedAt": "2027-01-01T15:26:48.228Z"
  }
 }
