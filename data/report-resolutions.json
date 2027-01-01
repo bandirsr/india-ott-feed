@@ -1,4 +1,7 @@
 {
+  "2026": {
+    "close": "No film name given (a year only)."
+  },
   "_note": "Reports checked by hand. A string is the film's feed id (typed in another script or misspelt). {close} ends the report with a reason; {note} keeps it open with a note. Add a line and the next vetting run uses it.",
   "మండాడి మూవీ": "movie:1465943",
   "Husar pittalu": "movie:1742434",
@@ -8,9 +11,6 @@
   },
   "Movie": {
     "close": "No film name given."
-  },
-  "2026": {
-    "close": "No film name given (a year only)."
   },
   "New movies": {
     "close": "No film name given. Latest releases are under This week and Coming soon."
@@ -51,7 +51,60 @@
   "Prakash": {
     "close": "No film name given."
   },
-  "418 movie": {
-    "note": "TMDB has 418 (Telugu, 2026, movie:1606527) but no India streaming platform yet; it will list once TMDB or a roundup names one."
+  "418 movie": "movie:1606527",
+  "Premada urali": "movie:1735270",
+  "Mahesh Babu all movie": {
+    "close": "Asks for an actor's films, not one title."
+  },
+  "T mallikharjunarao": {
+    "close": "A person's name, not a film title."
+  },
+  "Telugu move new": {
+    "close": "No film name given. Latest releases are under This week and Coming soon."
+  },
+  "new movies": {
+    "close": "No film name given. Latest releases are under This week and Coming soon."
+  },
+  "Telugu movies": {
+    "close": "No film name given. Latest releases are under This week and Coming soon."
+  },
+  "adult": {
+    "close": "Not a film title."
+  },
+  "The navigator": {
+    "close": "No Indian-language film by this name; the app lists Indian-language titles only."
+  },
+  "Jance": {
+    "note": "Unclear spelling; several possible films. Waiting for a clearer report."
+  },
+  "Rajes": {
+    "note": "Unclear which film. Waiting for a clearer report."
+  },
+  "VINOD": {
+    "note": "Unclear which film (Agent Vinod and others). Waiting for a clearer report."
+  },
+  "Nadhina": {
+    "note": "Unclear which film. Waiting for a clearer report."
+  },
+  "Ramana": {
+    "note": "Unclear which film (Ramanaa, Tamil 2002, is in the app under Tamil). Waiting for a clearer report."
+  },
+  "Batta": {
+    "note": "Unclear which film. Waiting for a clearer report."
+  },
+  "Rajan": {
+    "note": "Unclear which film. Waiting for a clearer report."
+  },
+  "Premada": {
+    "note": "Several Kannada titles start with this word; Premada Oorali (2026) is in the app."
+  },
+  "Pardesi movie": {
+    "note": "Several Hindi films named Pardesi (1941, 1957, 1993). Waiting for a year."
+  },
+  "Na wife missing": {
+    "note": "Announced Telugu film, not on TMDB yet; it will list once it has a streaming platform."
+  },
+  "Mounamelanoyi": {
+    "note": "Not found on TMDB."
   }
 }
