@@ -1,11 +1,12 @@
-# Language reports - 2026-12-31
+# Language reports - 2027-01-01
 
-106 "also in another language" reports; 2 agreeing reports add a language.
+107 "also in another language" reports; 2 agreeing reports add a language.
 
 ## Added this run
 - none
 
 ## Waiting for more reports
+- Alias Rukmini (movie:1713050) +hi: 1/2
 - Doosra (movie:1794929) +te: 1/2
 - Cosmic Samson (movie:1179380) +te: 1/2
 - Lambodhara 2.0 (movie:1805816) +te: 1/2
