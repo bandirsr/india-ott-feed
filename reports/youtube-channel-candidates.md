@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2026-12-31. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2027-01-01. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -437,6 +437,7 @@ Checked 2026-12-31. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Govind sinojiya  @govindsinojiya | gu | 2 | 100K | 805 |  | Amba full  movie 2026 અંબા ગુજરાતી મુવી; Amba ful movie Gujarati 2026/અંબા ગુજરાતી મુવી ચાર | UCzL3bxu_3nWWc3huAylSuZg |
 | BanglaMovie-38 @banglamovie-38 | bn | 2 | 4.3M | 10K |  | full movieLe Halua Le(লে হালুয়া লে) Full movie; ফানি মুভি ভারতি বাংলা মুভি তামিল বাংলা মুভি | UCrLKLljlryfEI1G68oEXOqg |
 | ABHYAA CREATION  @abhyaa_creation | mr | 2 | 1.1M | 4K | IN | UNAAD FULL MOVIE; Killa (किल्ला) Full Movie | UCmvAIxycyzVPaB9qdou2QhA |
+| INDIAN MUVI @indianmuvi2409 | bn | 2 | 48K | 563 |  | Brotacharini ব্রতচারিনী 1955 HD Old bangla movi Ut; Cheley Kaar কার ছেলে 1975 HD Bangla Old Movi   Bik | UCTbDYBB04wJlCebpVQyL0ww |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |

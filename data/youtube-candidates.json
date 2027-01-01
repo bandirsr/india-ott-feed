@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2026-12-31",
+ "_ran": "2027-01-01",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -8560,5 +8560,20 @@
    "Housefull 3 Full Movie HD"
   ],
   "found": "2026-12-31"
+ },
+ "UCTbDYBB04wJlCebpVQyL0ww": {
+  "id": "UCTbDYBB04wJlCebpVQyL0ww",
+  "name": "INDIAN MUVI",
+  "handle": "@indianmuvi2409",
+  "subs": 563,
+  "country": "",
+  "langs": "bn",
+  "movies": 2,
+  "views": 48049,
+  "sample": [
+   "Brotacharini ব্রতচারিনী 1955 HD Old bangla movi Ut",
+   "Cheley Kaar কার ছেলে 1975 HD Bangla Old Movi   Bik"
+  ],
+  "found": "2027-01-01"
  }
 }
