@@ -1,6 +1,6 @@
 # YouTube channels posting free full movies
 
-Checked 2027-01-01. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
+Checked 2027-01-02. Full movie = 60+ minutes, not a clip, not age-restricted, among the latest 200 uploads. Approve a channel only if it is the official owner or a licensed distributor.
 
 | Channel | Language | Full movies | Total views | Subscribers | Country | Top titles | channelId |
 |---|---|---|---|---|---|---|---|
@@ -115,6 +115,7 @@ Checked 2027-01-01. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Movie Pitaara @moivepitaarareview | gu | 55 | 3.1M | 5K | IN | Jana Nayagan Full Movie Hindi Dubbed 2026; Thukara Ke Mera Pyar Full Movie In Hindi; Mookuthi Amman 2 Full Movie In Hindi 2026 | UCip7ipXs0b1lLq7mi2PX0kg |
 | Bengali Movies- Angel Digital @bengalimoviesangeldigital | bn | 54 | 10.6M | 8.3M | IN | Bhoy Peona - Bengali Full Movie; Sunday Double Dhamaka; Annaya Attayachar - Bengali Full Movie | UCiCnPY--pbn5S8JkJdV2PbQ |
 | Web Flix @webflixshows | mr | 54 | 1.8M | 143K | IN | The Hunter 2026 Latest Hindi Dubbed Movie In Hindi; Safarchand; Dharavi Bank | UCRB2DEi2T3M-oLQGnT2l98Q |
+| Dhallywood Cineplex @dhallywoodcineplex | bn | 54 | 134.9M | 472K | BD | প্রিয়তমা; Nabab LLB (নবাব এলএলবি); Rajkumar (রাজকুমার) | UCgPUBXXPV7V_ckmXzK9-EDg |
 | ScreenSaga @screensaga00 | mr | 53 | 443K | 533 |  | পরিবার Bangla Paribar Bengali Movie; আমার মায়ের শপথ; Ram Ram Gangaram (1977)Marathi Movie | UCOIBP8pWnSq_T4a_1sUeybg |
 | Sankhnath Entertainment @sankhnathentertainment-yf8sh | pa | 52 | 34.6M | 107K | IN | New Punjabi Movie 2021; PANGE; New Punjabi Movie 2021 | UCzO64opxtObtdbTZLVCcMHw |
 | Anupam Movies @anupammovies | bn | 50 | 65.7M | 6.8M | BD | Deadbody; Sukher Ghore Dukher Agun; Jodi Bou Sajogo | UCBkBeEMx8lGmqhTpZgx_a2w |
@@ -298,6 +299,7 @@ Checked 2027-01-01. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | Vid Evolution Originals @banglatelefilms | bn | 7 | 329K | 338K | US | নিষিদ্ধ সম্পর্ক(Nishiddho Shomporko) Bangla Horror; প্রেমের শেষ রায় (Premer Shesh Ray) Bangla Dubbed ; ভৌতিক মহল - Bhoutik Mahal | UCrGBklCrVnu5h_REDJsoJeQ |
 | AkPrs A New  Movies 1 @akprsnewmovies1 | mr | 7 | 167K | 610 | IN | KHO-KHO 🏃🔥; Shaandaar full movie(1080P_HD); 🎬 Chhota Chetan Movie – YouTube Description | UChnxHwfqoK2SyFvtUR9W-OA |
 | SJ Retro Vault @shanijuttthenameofbrand | pa | 7 | 580K | 29K | PK | Wehshi Dogar; Chahat 1992; Ibra 1993 - Pakistani Punjabi Film | UCv-VhysciULHAE5hsYlXtJw |
+| Filmy Ki Kahaniyan  @filmykikahaniyan | gu | 7 | 158K | 482 | IN | Alpha Full Movie Hindi dubbed 2026; KING Full Movie 2026; Batwara 1947 Full Movie In Hindi 2026 | UCPq6C-HZ9bJgvWVHqzFHwDQ |
 | Marathi Movie World @marathimovieworld1 | mr | 6 | 92K | 688 |  | Bin Lagnachi Goshta (2025) Full Marathi Movie HD; Shikari (2018) Full Marathi Movie HD; Sant Dnyaneshwar Muktai (2026) Full Marathi Movie  | UCp_OXCIlgEgZNotbFLfXhmg |
 | MB Films India @mbfilms_india | gu | 6 | 25K | 236K | IN | ભવ ભવ ના ભેરુ   Bhav Bhav Na Bheru   Superhit Guja; Dada Khetarpal   દાદા ખેતરપાલ   ક્લાસિક ગુજરાતી ફિ; Jai Khodiyar Maa   જય ખોડિયાર મા   Classic Gujarat | UCLcuaEjSzPa34Wx3lzUv7XQ |
 | GOD MOVIE PREMIER @godanil2026 | gu | 6 | 462K | 1K | IN | Duniya Jale To Jale HD Movies 2025; Maa Baap Na Aashirwad; O Gori Meto Dil Thi Bandhi Preet Full Movie | UCh2VPfABovJwmajiPANRnPw |
@@ -355,6 +357,7 @@ Checked 2027-01-01. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | MapLine History  @maplinehistury | pa | 4 | 264K | 185 | US | Oye Bhole Oye 2 Full Movie; Singh VS Kaur 2 Full movie 2026; Mitti De Putt Full Movie (4K Ultra HD) | UCLAzw3MIwerIhjC4r6NWN7w |
 | movie& song @moviesong-c5f | bn | 4 | 70K | 248 |  | Rakhi Purnima  Bengali AT Ronjitmorlik,Tapos Pul.C; Bidhilipi; The Ancient Power Awakens  Bengali Dubbed Movie OR | UCYDJaXd2-w2tFJt882SJTUA |
 | Pushpa Films @pushpafilms32 | gu | 4 | 1.0M | 84K | IN | Gamda Ni Chori Bani Saher Ni Vahu l ગામડાની છોરી બ; સમય આવે કર્મનો હિસાબ ચૂકવવો પડે; સાસરીયુ મારૂ સોના ની ખાણ l Sasariu Maru Sona Ni Kh | UCnhxByLqG4VFKor7f2lDU6g |
+| ALL MOVIES  @mhking-ue1sn | mr | 4 | 248K | 327 |  | Pachadlela Full Movie; PREMACHE NAATE; Mission Raniganj Full Movie HD | UC3nQRKJFe9FqRBDQPJ95_Pg |
 | Grey Matter. @nobody6377 | bn | 3 | 243K | 191 | IN | Meghnadbodh Rohoshyo (2017) 720p HDRip Full movie; Byomkesh Bakshi - Kohen Kobi Kalidas (Full Movie); Kapurush 1965 Movie of Satyajit Ray   কাপুরুষ ১৯৬৫ | UCE64nTPTHOwCH5yO7Kd8zOg |
 | Faijan Cinema Zone @faijan_payak | gu | 3 | 74K | 182 | IN | Locha Lapsi; SAHEB Gujarati Best Movie; JAAT ~ Sunny Deol New Released Action Hindi Movies | UCYWZMtU_iMawMvJJwjsvvXA |
 | Zio Recaps @ziorecaps | bn | 3 | 4.8M | 8K | BD | তিন বন্ধু প্রেম করতে গিয়ে জড়িয়ে পড়ল বিয়ের মহা; Born in a Magical World With No Magic? His Story W; Rimuru vs Eastern Empire! The Biggest War in Tensu | UC5CniiDQEWWCWU36wp8zrTQ |
@@ -438,6 +441,7 @@ Checked 2027-01-01. Full movie = 60+ minutes, not a clip, not age-restricted, am
 | BanglaMovie-38 @banglamovie-38 | bn | 2 | 4.3M | 10K |  | full movieLe Halua Le(লে হালুয়া লে) Full movie; ফানি মুভি ভারতি বাংলা মুভি তামিল বাংলা মুভি | UCrLKLljlryfEI1G68oEXOqg |
 | ABHYAA CREATION  @abhyaa_creation | mr | 2 | 1.1M | 4K | IN | UNAAD FULL MOVIE; Killa (किल्ला) Full Movie | UCmvAIxycyzVPaB9qdou2QhA |
 | INDIAN MUVI @indianmuvi2409 | bn | 2 | 48K | 563 |  | Brotacharini ব্রতচারিনী 1955 HD Old bangla movi Ut; Cheley Kaar কার ছেলে 1975 HD Bangla Old Movi   Bik | UCTbDYBB04wJlCebpVQyL0ww |
+| Pollywood Movies PB @pollywoodmovies-g5z | pa | 2 | 406K | 417 |  | Aaja Mexico Challiye; Tabaah Full Movie | UC5R_pXjg_q9y2lDorGRfaqQ |
 | Maharashtra Marathi cinema @marathicinema-p5x | mr | 1 | 310K | 180 |  | Ek daav dhobi pachad full Marathi movie in hd | UCIrFcMh9fnFEyxyr6Qca02Q |
 | Bartoon Movies @bartoonmovies9184 | mr | 1 | 3.4M | 7K |  | Bhetli Tu Punha | UC8-mv96Bhyqa60a0f1-Cd7w |
 | Ghuggi Junction @ghuggijunction | pa | 1 | 11.8M | 39K | IN | FURLOW (Full Movie) Gurpreet Ghuggi | UCTtkFUBCoksHlZnIxC555dw |

@@ -1656,7 +1656,7 @@
   ],
   "found": "2026-11-10"
  },
- "_ran": "2027-01-01",
+ "_ran": "2027-01-02",
  "UCiVpICcqzCJsWMexdMrJhxw": {
   "id": "UCiVpICcqzCJsWMexdMrJhxw",
   "name": "Bengali Movies - Channel B Entertainment",
@@ -8575,5 +8575,80 @@
    "Cheley Kaar কার ছেলে 1975 HD Bangla Old Movi   Bik"
   ],
   "found": "2027-01-01"
+ },
+ "UCgPUBXXPV7V_ckmXzK9-EDg": {
+  "id": "UCgPUBXXPV7V_ckmXzK9-EDg",
+  "name": "Dhallywood Cineplex",
+  "handle": "@dhallywoodcineplex",
+  "subs": 472000,
+  "country": "BD",
+  "langs": "bn",
+  "movies": 54,
+  "views": 134923178,
+  "sample": [
+   "প্রিয়তমা",
+   "Nabab LLB (নবাব এলএলবি)",
+   "Rajkumar (রাজকুমার)"
+  ],
+  "found": "2027-01-02"
+ },
+ "UC3nQRKJFe9FqRBDQPJ95_Pg": {
+  "id": "UC3nQRKJFe9FqRBDQPJ95_Pg",
+  "name": "ALL MOVIES ",
+  "handle": "@mhking-ue1sn",
+  "subs": 327,
+  "country": "",
+  "langs": "mr",
+  "movies": 4,
+  "views": 247788,
+  "sample": [
+   "Pachadlela Full Movie",
+   "PREMACHE NAATE",
+   "Mission Raniganj Full Movie HD"
+  ],
+  "found": "2027-01-02"
+ },
+ "UC5R_pXjg_q9y2lDorGRfaqQ": {
+  "id": "UC5R_pXjg_q9y2lDorGRfaqQ",
+  "name": "Pollywood Movies PB",
+  "handle": "@pollywoodmovies-g5z",
+  "subs": 417,
+  "country": "",
+  "langs": "pa",
+  "movies": 2,
+  "views": 405621,
+  "sample": [
+   "Aaja Mexico Challiye",
+   "Tabaah Full Movie"
+  ],
+  "found": "2027-01-02"
+ },
+ "UCg3S2D-90mTnTwlmg9aJWdQ": {
+  "id": "UCg3S2D-90mTnTwlmg9aJWdQ",
+  "name": "Shani Kosri Family",
+  "handle": "@shanikosrifamily",
+  "subs": 35900,
+  "country": "PK",
+  "langs": "pa",
+  "movies": 0,
+  "views": 0,
+  "sample": [],
+  "found": "2027-01-02"
+ },
+ "UCPq6C-HZ9bJgvWVHqzFHwDQ": {
+  "id": "UCPq6C-HZ9bJgvWVHqzFHwDQ",
+  "name": "Filmy Ki Kahaniyan ",
+  "handle": "@filmykikahaniyan",
+  "subs": 482,
+  "country": "IN",
+  "langs": "gu",
+  "movies": 7,
+  "views": 158422,
+  "sample": [
+   "Alpha Full Movie Hindi dubbed 2026",
+   "KING Full Movie 2026",
+   "Batwara 1947 Full Movie In Hindi 2026"
+  ],
+  "found": "2027-01-02"
  }
 }
