@@ -1,11 +1,19 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "languages": [
   {
    "code": "te",
    "name": "Telugu",
    "checked": 40,
    "missing": [
+    {
+     "id": 1516092,
+     "title": "Sahaa - Life of Sanju",
+     "released": "2026-09-04",
+     "popularity": 3,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
     {
      "id": 1688459,
      "title": "KillR",
@@ -23,14 +31,6 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1516092,
-     "title": "Sahaa - Life of Sanju",
-     "released": "2026-09-04",
-     "popularity": 2,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
      "id": 1417808,
      "title": "Haindava",
      "released": "2026-11-27",
@@ -39,16 +39,16 @@
      "tmdbPlatforms": []
     },
     {
-     "id": 1842641,
-     "title": "Bala 369 (Atajani Kaanche)",
+     "id": 1849432,
+     "title": "Hey  Kannamma",
      "released": "2026-11-27",
      "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
     {
-     "id": 1849432,
-     "title": "Hey  Kannamma",
+     "id": 1842641,
+     "title": "Bala 369 (Atajani Kaanche)",
      "released": "2026-11-27",
      "popularity": 2,
      "tmdb": "nothing",
@@ -97,7 +97,7 @@
      "id": 1510775,
      "title": "Gunmaaster G9",
      "released": "2026-11-27",
-     "popularity": 4,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -121,7 +121,7 @@
      "id": 1389153,
      "title": "Jeevan Ya Bheema Con?",
      "released": "2026-09-04",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -145,7 +145,7 @@
      "id": 1878591,
      "title": "Pastt Tense",
      "released": "2026-08-21",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -177,7 +177,7 @@
      "id": 1808244,
      "title": "Pratap",
      "released": "2026-11-20",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -232,7 +232,7 @@
      "id": 1563192,
      "title": "Lenin Pandiyan",
      "released": "2026-09-25",
-     "popularity": 2,
+     "popularity": 3,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -256,7 +256,7 @@
      "id": 1773328,
      "title": "Cold Call",
      "released": "2026-09-18",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -264,7 +264,7 @@
      "id": 1618539,
      "title": "Pulse",
      "released": "2026-11-20",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -280,7 +280,7 @@
      "id": 1553480,
      "title": "Niram",
      "released": "2026-11-27",
-     "popularity": 1,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -299,6 +299,14 @@
    "name": "Malayalam",
    "checked": 39,
    "missing": [
+    {
+     "id": 1654912,
+     "title": "Mayan: Chapter 1",
+     "released": "2026-12-03",
+     "popularity": 20,
+     "tmdb": "nothing",
+     "tmdbPlatforms": []
+    },
     {
      "id": 1555984,
      "title": "Prempaatta",
@@ -327,7 +335,7 @@
      "id": 1842602,
      "title": "Sidhu",
      "released": "2026-11-27",
-     "popularity": 2,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -383,7 +391,7 @@
      "id": 1766084,
      "title": "Gandharva",
      "released": "2026-09-12",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -402,14 +410,6 @@
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
-    },
-    {
-     "id": 1813865,
-     "title": "Jennifer",
-     "released": "2026-10-30",
-     "popularity": 0,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
     }
    ]
   },
@@ -422,7 +422,7 @@
      "id": 1213243,
      "title": "Toxic",
      "released": "2026-08-26",
-     "popularity": 12,
+     "popularity": 13,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -430,7 +430,7 @@
      "id": 1830175,
      "title": "Maarige Daari",
      "released": "2026-11-20",
-     "popularity": 3,
+     "popularity": 2,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -653,7 +653,7 @@
      "id": 1767365,
      "title": "Ghun Gaon",
      "released": "2026-09-11",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -677,7 +677,7 @@
      "id": 1242197,
      "title": "Beporoya",
      "released": "2026-09-17",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -726,7 +726,7 @@
   {
    "code": "mr",
    "name": "Marathi",
-   "checked": 18,
+   "checked": 17,
    "missing": [
     {
      "id": 1747479,
@@ -812,7 +812,7 @@
      "id": 1832028,
      "title": "Gana Dhav Re",
      "released": "2026-11-27",
-     "popularity": 1,
+     "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
@@ -820,14 +820,6 @@
      "id": 1808505,
      "title": "Lagna Ani Barach Kahi",
      "released": "2026-10-23",
-     "popularity": 1,
-     "tmdb": "nothing",
-     "tmdbPlatforms": []
-    },
-    {
-     "id": 1726314,
-     "title": "Maharashtra Epstein Files",
-     "released": "2026-10-02",
      "popularity": 0,
      "tmdb": "nothing",
      "tmdbPlatforms": []
@@ -937,7 +929,7 @@
      "id": 1651316,
      "title": "Eh Din Roz Ni Aune",
      "released": "2026-10-09",
-     "popularity": 0,
+     "popularity": 1,
      "tmdb": "nothing",
      "tmdbPlatforms": []
     },
