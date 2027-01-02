@@ -1,7 +1,9 @@
 # User reports - 2027-01-02
 
-166 reports, newest first.
+168 reports, newest first.
 
+- **Alias Rukmini** - Also in another language (2027-01-02; ios) [audio: te]
+- **Mayan** - Also in another language (2027-01-02; ios) [audio: te]
 - **Alias Rukmini** - Also in another language (2026-12-31; ios) [audio: hi]
 - **Doosra** - Also in another language (2026-12-29; android) [audio: te]
 - **Aakasamlo Oka Tara** - Also in another language (2026-12-29; android) [audio: te]
